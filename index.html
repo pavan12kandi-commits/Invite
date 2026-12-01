@@ -6,11 +6,11 @@
   <title>Kandi Pavan Kumar &amp; Oragala Twinkle Yadav — Wedding Invitation</title>
   <meta name="description" content="With the grace of God, join us in celebrating the Wedding (11 Feb 2027, Hyderabad) and Reception (12 Feb 2027, Karimnagar) of Kandi Pavan Kumar and Oragala Twinkle Yadav." />
 
-  <!-- Open Graph Meta Tags for Rich Link Previews -->
+  <!-- Open Graph Meta Tags for Rich WhatsApp & Social Sharing -->
   <meta property="og:title" content="Pavan &amp; Twinkle — Wedding &amp; Reception Invitation" />
   <meta property="og:description" content="Wedding: 11 Feb 2027 (Hyderabad) • Reception: 12 Feb 2027 (Karimnagar). Tap for schedule, maps, and RSVP." />
   <meta property="og:type" content="website" />
-  <!-- HOST NOTE: Replace this placeholder URL with your hosted 1200x630 floral preview card image (JPG/PNG) -->
+  <!-- HOST NOTE: Replace this placeholder URL with your hosted 1200x630 floral preview card image (JPG/PNG) for rich WhatsApp previews -->
   <meta property="og:image" content="https://your-wedding-link.vercel.app/og-preview-1200x630.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -42,6 +42,10 @@
       --blush-mid: #EBCACA;
       --blush-soft: #F5E3E3;
       --peach-soft: #F6DFD2;
+      --wa-green: #1D6E3D;
+      --wa-green-dark: #15552E;
+      --wa-soft: #EBF7EF;
+      --wa-border: #B9DEC5;
       --border-subtle: rgba(181, 154, 109, 0.36);
       --border-grand: rgba(181, 154, 109, 0.58);
       --border-card: rgba(43, 40, 38, 0.08);
@@ -427,6 +431,7 @@
     .curtain-panel-left .curtain-panel-line { right: 14px; }
     .curtain-panel-right .curtain-panel-line { left: 14px; }
 
+    /* Draping Top Garland across Welcome Curtain */
     .curtain-top-garland {
       position: absolute;
       top: -4px;
@@ -439,6 +444,7 @@
       transition: opacity 0.36s ease;
     }
 
+    /* Phase 1: Fade & gently scale down center tile & overlay decor (~380ms) */
     #welcomeCurtain.is-fading-tile .curtain-center-wrap {
       opacity: 0;
       transform: scale(0.94) translateY(8px);
@@ -451,6 +457,7 @@
       opacity: 0;
     }
 
+    /* Phase 2: Slide left & right linen panels apart (~920ms) */
     #welcomeCurtain.is-sliding {
       pointer-events: none;
     }
@@ -484,6 +491,7 @@
       transition: opacity 0.34s ease;
     }
 
+    /* Grand Center Tile (NO P&T Monogram — Christian Cross + Rings & Floral Crest) */
     .curtain-center-wrap {
       position: relative;
       z-index: 3;
@@ -701,6 +709,7 @@
 
     .host-share-btn.is-visible { display: inline-flex; }
 
+    /* Single Unified Sticky Bottom Navigation Dock */
     .sticky-bottom-nav {
       position: fixed;
       bottom: 16px;
@@ -939,6 +948,7 @@
       color: var(--gold-text);
     }
 
+    /* Prominent Two-Pill Ceremony Strip Directly ABOVE Countdown */
     .hero-glance-strip {
       display: flex;
       flex-wrap: wrap;
@@ -1077,6 +1087,7 @@
       flex-direction: column;
     }
 
+    /* Grand Ceremonial Header Crowning Each Card */
     .ceremony-crown-header {
       text-align: center;
       margin-bottom: 14px;
@@ -1162,6 +1173,7 @@
       gap: 11px;
     }
 
+    /* Streamlined Clickable Action Tiles */
     .action-tile {
       width: 100%;
       display: flex;
@@ -1293,6 +1305,7 @@
       color: var(--text-primary);
     }
 
+    /* Compact Single-Row Meal / Parking Strip */
     .meal-strip {
       margin-top: auto;
       display: flex;
@@ -1471,19 +1484,16 @@
       border-color: var(--gold);
     }
 
-    .chip-btn.is-sage {
-      background: var(--sage-soft);
-      border-color: rgba(103, 123, 98, 0.42);
-      color: var(--sage-dark);
+    .chip-btn.is-wa {
+      background: var(--wa-soft);
+      border-color: var(--wa-border);
+      color: var(--wa-green);
     }
 
-    .chip-btn.is-sage:hover {
-      background: #E1EAE0;
-      border-color: var(--sage);
-    }
+    .chip-btn.is-wa:hover { background: #DCF0E3; }
 
     /* =========================================================================
-       12. GOOGLE SHEETS SMART RSVP (DEFAULT COUNTS = 0)
+       12. GOOGLE SHEETS DIRECT SMART RSVP (DEFAULT COUNTS = 0)
        ========================================================================= */
     .rsvp-card {
       border-radius: 28px;
@@ -1493,18 +1503,6 @@
     .rsvp-inner {
       position: relative;
       z-index: 3;
-    }
-
-    .field-row-2 {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 14px;
-    }
-
-    @media (min-width: 580px) {
-      .field-row-2 {
-        grid-template-columns: 1.3fr 1fr;
-      }
     }
 
     .field-group {
@@ -1676,16 +1674,17 @@
       align-items: center;
       justify-content: center;
       gap: 10px;
-      box-shadow: 0 10px 22px -8px rgba(79, 97, 75, 0.48);
+      box-shadow: 0 10px 22px -8px rgba(79, 97, 75, 0.45);
       transition: transform 0.15s ease, filter 0.2s ease, opacity 0.2s ease;
     }
 
     .rsvp-submit-btn:hover { filter: brightness(1.06); }
     .rsvp-submit-btn:active { transform: scale(0.99); }
     .rsvp-submit-btn:disabled {
-      opacity: 0.72;
-      cursor: wait;
+      opacity: 0.7;
+      cursor: not-allowed;
       transform: none;
+      filter: none;
     }
 
     .rsvp-routing-hint {
@@ -1895,6 +1894,12 @@
       color: #FFFFFF;
     }
 
+    .btn-sm.is-whatsapp {
+      background: var(--wa-soft);
+      border-color: var(--wa-border);
+      color: var(--wa-green);
+    }
+
     .host-config-banner {
       padding: 12px 14px;
       border-radius: 12px;
@@ -2018,10 +2023,12 @@
         </g>
       </g>
 
-      <!-- Draping Floral & Eucalyptus Garland Swag -->
+      <!-- Draping Floral & Eucalyptus Garland Swag (White/Rose/Pink/Peach + Gold Threads) -->
       <g id="drapingFloralGarland">
+        <!-- Double Suspended Curved Gold Threads -->
         <path d="M12 10 Q145 78 278 24 Q400 84 522 24 Q655 78 788 10" stroke="#B59A6D" stroke-width="1.4" fill="none" opacity="0.72" />
         <path d="M12 18 Q145 92 278 34 Q400 98 522 34 Q655 92 788 18" stroke="#B59A6D" stroke-width="0.9" stroke-dasharray="3 4" fill="none" opacity="0.48" />
+        <!-- Eucalyptus Leaves Draped Along Swags -->
         <g fill="#677B62" opacity="0.68">
           <ellipse cx="76" cy="38" rx="13" ry="5" transform="rotate(22 76 38)" />
           <ellipse cx="122" cy="52" rx="14" ry="5.2" transform="rotate(6 122 52)" />
@@ -2041,6 +2048,7 @@
           <ellipse cx="400" cy="66" rx="12" ry="4.5" />
           <ellipse cx="652" cy="60" rx="11" ry="4.4" transform="rotate(6 652 60)" />
         </g>
+        <!-- Left Swag Blossoms (Rose + White + Peach) -->
         <g transform="translate(145 50) scale(0.68)">
           <circle cx="-10" cy="-3" r="11" fill="#F5E3E3" />
           <circle cx="10" cy="-3" r="11" fill="#F6DFD2" />
@@ -2053,6 +2061,7 @@
           <circle cx="0" cy="8" r="10" fill="#EBCACA" />
           <circle cx="0" cy="1" r="3.6" fill="#B59A6D" />
         </g>
+        <!-- Center Swag Focal Rose Cluster + Tiny Gold Drops -->
         <g transform="translate(400 54) scale(0.80)">
           <circle cx="-13" cy="-4" r="13" fill="#FFFFFF" stroke="#EBCACA" stroke-width="1" />
           <circle cx="13" cy="-4" r="13" fill="#F6DFD2" />
@@ -2063,6 +2072,7 @@
         </g>
         <path d="M400 68 L400 84" stroke="#B59A6D" stroke-width="1" opacity="0.65" />
         <circle cx="400" cy="86" r="2.6" fill="#B59A6D" opacity="0.82" />
+        <!-- Right Swag Blossoms -->
         <g transform="translate(522 26) scale(0.62)">
           <circle cx="-9" cy="-3" r="11" fill="#F5E3E3" />
           <circle cx="9" cy="-3" r="11" fill="#FFFFFF" stroke="#EBCACA" stroke-width="1" />
@@ -2075,6 +2085,7 @@
           <circle cx="0" cy="8" r="11" fill="#D8A7A7" />
           <circle cx="0" cy="0" r="4" fill="#B59A6D" />
         </g>
+        <!-- Subtle Gold Pearl Beads along Garland -->
         <circle cx="96" cy="44" r="2.2" fill="#B59A6D" opacity="0.72" />
         <circle cx="204" cy="44" r="2.2" fill="#B59A6D" opacity="0.72" />
         <circle cx="348" cy="52" r="2.2" fill="#B59A6D" opacity="0.72" />
@@ -2105,14 +2116,18 @@
         <circle cx="374" cy="26" r="2" fill="#B59A6D" opacity="0.7" />
       </g>
 
-      <!-- Fine Line-Art Intertwined Gold Wedding Rings -->
+      <!-- Fine Line-Art Intertwined Gold Wedding Rings with Diamond & Star Sparkles -->
       <g id="intertwinedRingsArt">
+        <!-- Left Band (Double Contour for Luxury Bevel) -->
         <circle cx="62" cy="68" r="34" stroke="#B59A6D" stroke-width="2.4" fill="none" />
         <circle cx="62" cy="68" r="29.5" stroke="#B59A6D" stroke-width="0.9" fill="none" opacity="0.65" />
+        <!-- Right Band with Diamond Setting -->
         <circle cx="102" cy="68" r="34" stroke="#B59A6D" stroke-width="2.4" fill="none" />
         <circle cx="102" cy="68" r="29.5" stroke="#D8A7A7" stroke-width="0.9" fill="none" opacity="0.65" />
+        <!-- Diamond Crown atop Right Ring -->
         <polygon points="102,22 110,30 102,38 94,30" fill="#FAF8F5" stroke="#B59A6D" stroke-width="1.4" />
         <line x1="94" y1="30" x2="110" y2="30" stroke="#B59A6D" stroke-width="0.9" />
+        <!-- Delicate Four-Point Star Sparkles -->
         <path d="M126 16 L128 22 L134 24 L128 26 L126 32 L124 26 L118 24 L124 22 Z" fill="#B59A6D" opacity="0.85" />
         <path d="M32 30 L33.5 34 L37.5 35.5 L33.5 37 L32 41 L30.5 37 L26.5 35.5 L30.5 34 Z" fill="#B59A6D" opacity="0.72" />
         <circle cx="82" cy="24" r="2.2" fill="#D8A7A7" opacity="0.82" />
@@ -2128,7 +2143,7 @@
         <circle cx="11" cy="22" r="1.2" fill="#B59A6D" opacity="0.8" />
       </g>
 
-      <!-- Subtle Static Pastel Blossom Cluster -->
+      <!-- Subtle Static Pastel Blossom Cluster (White / Rose / Pink / Peach) -->
       <g id="softPastelCluster">
         <g transform="translate(36 36)">
           <circle cx="-12" cy="-5" r="14" fill="#FFFFFF" stroke="#EBCACA" stroke-width="1" />
@@ -2169,20 +2184,25 @@
     </defs>
   </svg>
 
-  <!-- AMBIENT FIXED BACKGROUND LAYER -->
+  <!-- ====================================================================== -->
+  <!-- AMBIENT FIXED BACKGROUND LAYER: SUBTLE INTERTWINED WEDDING RINGS       -->
+  <!-- ====================================================================== -->
   <div class="ambient-wedding-bg" aria-hidden="true">
     <svg class="ambient-rings-mark ambient-rings-tl" viewBox="0 0 164 120"><use href="#intertwinedRingsArt" /></svg>
     <svg class="ambient-rings-mark ambient-rings-mr" viewBox="0 0 164 120"><use href="#intertwinedRingsArt" /></svg>
     <svg class="ambient-rings-mark ambient-rings-bl" viewBox="0 0 164 120"><use href="#intertwinedRingsArt" /></svg>
   </div>
 
-  <!-- FOREGROUND MARGIN-LANED FLOATING PETALS CANVAS -->
+  <!-- ====================================================================== -->
+  <!-- FOREGROUND MARGIN-LANED FLOATING PETALS CANVAS                         -->
+  <!-- ====================================================================== -->
   <canvas id="petalCanvas" aria-hidden="true"></canvas>
 
   <!-- ====================================================================== -->
-  <!-- 1. GRAND SPLIT-LINEN ENVELOPE CURTAIN                                  -->
+  <!-- 1. GRAND SPLIT-LINEN ENVELOPE CURTAIN (FIRST PAGE)                     -->
   <!-- ====================================================================== -->
   <div id="welcomeCurtain" role="dialog" aria-modal="true" aria-labelledby="curtainTeaserTitle">
+    <!-- Left Linen Panel: Damask Arch, Intertwined Rings Watermark & Butterflies -->
     <div class="curtain-panel curtain-panel-left" aria-hidden="true">
       <div class="curtain-panel-line"></div>
       <svg class="curtain-panel-decor" viewBox="0 0 400 900" preserveAspectRatio="xMidYMid slice">
@@ -2194,6 +2214,7 @@
       </svg>
     </div>
 
+    <!-- Right Linen Panel: Mirrored Damask Arch, Rings Watermark & Butterflies -->
     <div class="curtain-panel curtain-panel-right" aria-hidden="true">
       <div class="curtain-panel-line"></div>
       <svg class="curtain-panel-decor" viewBox="0 0 400 900" preserveAspectRatio="xMidYMid slice">
@@ -2205,10 +2226,12 @@
       </svg>
     </div>
 
+    <!-- Draping Top Floral & Eucalyptus Garland across Curtain -->
     <svg class="curtain-top-garland" viewBox="0 0 800 105" aria-hidden="true">
       <use href="#drapingFloralGarland" />
     </svg>
 
+    <!-- Corner Rose & Eucalyptus Bouquets on Curtain -->
     <div class="curtain-corner-wrap" aria-hidden="true">
       <svg class="floral-corner curtain-corner-tl floral-sway" viewBox="0 0 180 180">
         <use href="#floralCornerBouquet" />
@@ -2224,6 +2247,7 @@
       </svg>
     </div>
 
+    <!-- Drifting Margin Petals on Entry Curtain -->
     <svg class="curtain-drift-petal" style="top:16%; left:8%; width:22px; animation-delay:0s;" viewBox="0 0 24 24" aria-hidden="true">
       <path d="M12 2 C18 7, 19 16, 12 22 C5 16, 6 7, 12 2 Z" fill="#D8A7A7" opacity="0.72" />
     </svg>
@@ -2237,6 +2261,7 @@
       <path d="M12 2 C18 7, 19 16, 12 22 C5 16, 6 7, 12 2 Z" fill="#D8A7A7" opacity="0.68" />
     </svg>
 
+    <!-- Grand Redesigned Center Tile (NO P&T Monogram — Christian Cross + Rings & Floral Crest) -->
     <div class="curtain-center-wrap">
       <div class="curtain-arch-frame" aria-hidden="true"></div>
 
@@ -2245,6 +2270,7 @@
       <svg class="ornate-corner ornate-bl" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
       <svg class="ornate-corner ornate-br" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
 
+      <!-- Subtle Static Florals, Rings & Butterfly inside Curtain Tile -->
       <div class="tile-static-art" aria-hidden="true">
         <svg class="static-rings-watermark" style="top:34%; left:50%; transform:translateX(-50%); width:210px; opacity:0.10;" viewBox="0 0 164 120"><use href="#intertwinedRingsArt" /></svg>
         <svg class="static-blossom" style="top:-8px; right:-8px; width:92px;" viewBox="0 0 100 100"><use href="#softPastelCluster" /></svg>
@@ -2252,6 +2278,7 @@
         <svg class="static-butterfly" style="top:54px; left:24px; width:34px; transform:rotate(-16deg);" viewBox="0 0 48 48"><use href="#delicateButterfly" /></svg>
       </div>
 
+      <!-- Gold Christian Cross & Intertwined Rings / Floral Crest -->
       <div class="curtain-crest" aria-hidden="true">
         <div class="curtain-crest-medallion">
           <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
@@ -2262,6 +2289,7 @@
           <path d="M6 15 C24 15, 38 9, 59 9 C80 9, 94 15, 112 15" stroke="#B59A6D" stroke-width="1.15" stroke-linecap="round" />
           <ellipse cx="28" cy="12" rx="6.5" ry="2.5" transform="rotate(-14 28 12)" fill="#677B62" opacity="0.68" />
           <ellipse cx="90" cy="12" rx="6.5" ry="2.5" transform="rotate(14 90 12)" fill="#677B62" opacity="0.68" />
+          <!-- Miniature Intertwined Gold Rings Centerpiece -->
           <circle cx="55.5" cy="11" r="5" stroke="#83693E" stroke-width="1.25" fill="#FAF8F5" />
           <circle cx="62.5" cy="11" r="5" stroke="#B59A6D" stroke-width="1.25" fill="none" />
         </svg>
@@ -2316,6 +2344,7 @@
     </div>
   </header>
 
+  <!-- Gracefully Draped Floral & Eucalyptus Garland Framing Top of Main Page -->
   <div class="page-top-garland-wrap" aria-hidden="true">
     <svg viewBox="0 0 800 105">
       <use href="#drapingFloralGarland" />
@@ -2327,7 +2356,7 @@
   <!-- ====================================================================== -->
   <main id="top" class="page-main">
 
-    <!-- 3. HERO SECTION -->
+    <!-- 3. HERO SECTION WITH TWO CEREMONY PILLS ABOVE LIVE COUNTDOWN -->
     <section id="hero" class="invite-section reveal-section is-visible" style="padding-top:10px;">
       <div class="hero-card grand-tile">
         <svg class="ornate-corner ornate-tl" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
@@ -2335,6 +2364,7 @@
         <svg class="ornate-corner ornate-bl" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
         <svg class="ornate-corner ornate-br" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
 
+        <!-- Subtle Static Pastels, Butterflies & Intertwined Wedding Rings Watermark -->
         <div class="tile-static-art" aria-hidden="true">
           <svg class="static-rings-watermark" style="top:92px; left:50%; transform:translateX(-50%); width:230px; opacity:0.11;" viewBox="0 0 164 120"><use href="#intertwinedRingsArt" /></svg>
           <svg class="static-butterfly" style="top:96px; left:10%; width:38px; transform:rotate(-18deg);" viewBox="0 0 48 48"><use href="#delicateButterfly" /></svg>
@@ -2343,6 +2373,7 @@
           <svg class="static-blossom" style="top:44%; right:-18px; width:96px; transform:scaleX(-1);" viewBox="0 0 100 100"><use href="#softPastelCluster" /></svg>
         </div>
 
+        <!-- GPU-Composited Parallax Corner Bouquets -->
         <div class="parallax-wrap hero-corner-tl" data-parallax="0.04" aria-hidden="true">
           <svg class="floral-sway" viewBox="0 0 180 180"><use href="#floralCornerBouquet" /></svg>
         </div>
@@ -2386,6 +2417,7 @@
             <span class="hero-scripture-ref">Mark 10:9</span>
           </blockquote>
 
+          <!-- Two-Pill Ceremony Strip Explicitly Naming Wedding & Reception ABOVE Countdown -->
           <div class="hero-glance-strip" aria-label="Wedding and Reception dates and cities">
             <a href="#schedule" class="glance-pill">
               <span class="glance-pill-dot" aria-hidden="true"></span>
@@ -2397,6 +2429,7 @@
             </a>
           </div>
 
+          <!-- Ornate Double-Gold Bordered Live Countdown Box -->
           <div class="countdown-box grand-tile grand-tile-ivory" aria-live="polite">
             <svg class="ornate-corner is-sm ornate-tl" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
             <svg class="ornate-corner is-sm ornate-tr" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
@@ -2431,11 +2464,12 @@
       </div>
     </section>
 
+    <!-- Soft Decorative Floral Garland Divider -->
     <div class="section-garland-divider" aria-hidden="true">
       <svg viewBox="0 0 440 48"><use href="#sectionGarlandDivider" /></svg>
     </div>
 
-    <!-- 4. SCHEDULE SECTION -->
+    <!-- 4. GRAND, CONCISE & SCANNABLE SCHEDULE SECTION (HEADERS ABOVE EACH CARD) -->
     <section id="schedule" class="invite-section reveal-section">
       <div class="parallax-wrap margin-vine-left" data-parallax="0.05" aria-hidden="true">
         <svg class="floral-sway" viewBox="0 0 70 290"><use href="#floralMarginVine" /></svg>
@@ -2452,8 +2486,9 @@
         </div>
 
         <div class="schedule-grid">
-          <!-- COLUMN 1: THE WEDDING -->
+          <!-- COLUMN 1: THE WEDDING (DAY 1 • HYDERABAD) -->
           <div class="event-column">
+            <!-- Grand Ceremonial Header Crowning Wedding Card -->
             <div class="ceremony-crown-header">
               <span class="ceremony-eyebrow">Day 1 &bull; Hyderabad</span>
               <h3 class="ceremony-grand-title">The Wedding</h3>
@@ -2462,6 +2497,7 @@
                   <path d="M8 11 H78 M132 11 H202" stroke="#B59A6D" stroke-width="1.15" stroke-linecap="round" opacity="0.82" />
                   <circle cx="84" cy="11" r="1.8" fill="#B59A6D" />
                   <circle cx="126" cy="11" r="1.8" fill="#B59A6D" />
+                  <!-- Intertwined Wedding Rings Filigree Ornament -->
                   <circle cx="100.5" cy="11" r="6.5" stroke="#83693E" stroke-width="1.4" />
                   <circle cx="109.5" cy="11" r="6.5" stroke="#B59A6D" stroke-width="1.4" />
                   <polygon points="105,1.5 107.2,4.2 105,6.8 102.8,4.2" fill="#B59A6D" />
@@ -2476,6 +2512,7 @@
               <svg class="ornate-corner is-sm ornate-bl" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
               <svg class="ornate-corner is-sm ornate-br" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
 
+              <!-- Contextual Low-Opacity Wedding Backdrop: Sanctuary Arch, Intertwined Rings & Unity Candles -->
               <svg class="tile-backdrop-scene" viewBox="0 0 360 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
                 <radialGradient id="sanctuaryGlow" cx="50%" cy="25%" r="65%">
                   <stop offset="0%" stop-color="#F4EDE0" stop-opacity="0.95" />
@@ -2485,9 +2522,11 @@
                 <rect width="360" height="360" fill="url(#sanctuaryGlow)" />
                 <path d="M40 350 L40 148 C40 76, 112 24, 180 14 C248 24, 320 76, 320 148 L320 350" stroke="#B59A6D" stroke-width="2" fill="none" opacity="0.62" />
                 <path d="M58 350 L58 156 C58 92, 122 44, 180 34 C238 44, 302 92, 302 156 L302 350" stroke="#B59A6D" stroke-width="1.1" stroke-dasharray="5 5" fill="none" opacity="0.48" />
+                <!-- Intertwined Wedding Rings Watermark -->
                 <g transform="translate(212 224) scale(0.84)" opacity="0.62">
                   <use href="#intertwinedRingsArt" />
                 </g>
+                <!-- Glowing Unity Candles -->
                 <g transform="translate(36 226)" opacity="0.58">
                   <rect x="10" y="28" width="12" height="38" rx="2" stroke="#B59A6D" stroke-width="1.5" fill="#FAF8F5" />
                   <rect x="28" y="18" width="14" height="48" rx="2" stroke="#B59A6D" stroke-width="1.5" fill="#FAF8F5" />
@@ -2502,6 +2541,7 @@
               </div>
 
               <div class="event-card-inner">
+                <!-- Clickable Date & Time Tile -> Calendar Modal -->
                 <button
                   type="button"
                   class="action-tile"
@@ -2525,6 +2565,7 @@
                   <span class="tile-chip">Add to Calendar &rsaquo;</span>
                 </button>
 
+                <!-- Clickable Location Tile -> Google Maps -->
                 <a
                   href="https://maps.app.goo.gl/yYFjJq9xHwWuAnBG7?g_st=ac"
                   target="_blank"
@@ -2560,6 +2601,7 @@
                   </button>
                 </div>
 
+                <!-- Compact Single-Row Meal Note -->
                 <div class="meal-strip">
                   <span class="meal-strip-icon" aria-hidden="true">
                     <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
@@ -2577,8 +2619,9 @@
             </article>
           </div>
 
-          <!-- COLUMN 2: THE RECEPTION -->
+          <!-- COLUMN 2: THE RECEPTION (DAY 2 • KARIMNAGAR) -->
           <div class="event-column">
+            <!-- Grand Ceremonial Header Crowning Reception Card -->
             <div class="ceremony-crown-header">
               <span class="ceremony-eyebrow is-sage">Day 2 &bull; Karimnagar</span>
               <h3 class="ceremony-grand-title">The Reception</h3>
@@ -2587,6 +2630,7 @@
                   <path d="M8 11 H80 M130 11 H202" stroke="#B59A6D" stroke-width="1.15" stroke-linecap="round" opacity="0.82" />
                   <circle cx="86" cy="11" r="1.8" fill="#B59A6D" />
                   <circle cx="124" cy="11" r="1.8" fill="#B59A6D" />
+                  <!-- Festive Gold Diamond & Botanical Filigree Ornament -->
                   <path d="M105 3 L107.6 8.4 L113 11 L107.6 13.6 L105 19 L102.4 13.6 L97 11 L102.4 8.4 Z" fill="#B59A6D" opacity="0.92" />
                   <circle cx="94" cy="11" r="1.3" fill="#677B62" />
                   <circle cx="116" cy="11" r="1.3" fill="#677B62" />
@@ -2601,6 +2645,7 @@
               <svg class="ornate-corner is-sm ornate-bl" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
               <svg class="ornate-corner is-sm ornate-br" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
 
+              <!-- Contextual Low-Opacity Reception Backdrop: Banquet Chandelier, Glowing Lanterns/Candles & Garland -->
               <svg class="tile-backdrop-scene" viewBox="0 0 360 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
                 <radialGradient id="banquetGlow" cx="50%" cy="22%" r="68%">
                   <stop offset="0%" stop-color="#F6DFD2" stop-opacity="0.92" />
@@ -2608,12 +2653,14 @@
                   <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
                 </radialGradient>
                 <rect width="360" height="360" fill="url(#banquetGlow)" />
+                <!-- Draped Banquet String Lights & Floral Garland Accent -->
                 <path d="M0 32 Q90 80 180 44 Q270 80 360 32" stroke="#B59A6D" stroke-width="1.35" fill="none" opacity="0.65" />
                 <path d="M0 54 Q90 100 180 64 Q270 100 360 54" stroke="#B59A6D" stroke-width="0.9" fill="none" opacity="0.45" />
                 <circle cx="56" cy="54" r="6" fill="#F4EDE0" stroke="#B59A6D" stroke-width="1" opacity="0.72" />
                 <circle cx="118" cy="66" r="8" fill="#F6DFD2" stroke="#B59A6D" stroke-width="1" opacity="0.65" />
                 <circle cx="242" cy="66" r="8" fill="#F6DFD2" stroke="#B59A6D" stroke-width="1" opacity="0.65" />
                 <circle cx="304" cy="54" r="6" fill="#F4EDE0" stroke="#B59A6D" stroke-width="1" opacity="0.72" />
+                <!-- Banquet Chandelier Silhouette -->
                 <g transform="translate(180 12)" stroke="#B59A6D" fill="none" opacity="0.60">
                   <line x1="0" y1="0" x2="0" y2="28" stroke-width="1.4" />
                   <path d="M-34 38 Q0 54 34 38" stroke-width="1.35" />
@@ -2622,6 +2669,7 @@
                   <circle cx="0" cy="42" r="3.2" fill="#D8A7A7" />
                   <circle cx="32" cy="34" r="2.8" fill="#B59A6D" />
                 </g>
+                <!-- Glowing Lantern & Celebration Candles -->
                 <g transform="translate(274 226)" opacity="0.58">
                   <rect x="8" y="24" width="12" height="36" rx="2" stroke="#B59A6D" stroke-width="1.4" fill="#FAF8F5" />
                   <rect x="26" y="16" width="14" height="44" rx="2" stroke="#B59A6D" stroke-width="1.4" fill="#FAF8F5" />
@@ -2636,6 +2684,7 @@
               </div>
 
               <div class="event-card-inner">
+                <!-- Clickable Date & Time Tile -> Calendar Modal -->
                 <button
                   type="button"
                   class="action-tile"
@@ -2659,6 +2708,7 @@
                   <span class="tile-chip">Add to Calendar &rsaquo;</span>
                 </button>
 
+                <!-- Clickable Location Tile -> Google Maps -->
                 <a
                   href="https://maps.app.goo.gl/EaS7psJhNyTDz65f9"
                   target="_blank"
@@ -2694,6 +2744,7 @@
                   </button>
                 </div>
 
+                <!-- Compact Single-Row Meal & Parking Note -->
                 <div class="meal-strip">
                   <span class="meal-strip-icon" aria-hidden="true">
                     <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
@@ -2721,6 +2772,7 @@
           </div>
 
           <div class="gtk-grid">
+            <!-- Block 1: Attire -->
             <div class="gtk-block">
               <span class="gtk-icon" aria-hidden="true">
                 <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
@@ -2735,6 +2787,7 @@
               </div>
             </div>
 
+            <!-- Block 2: Travel Note -->
             <div class="gtk-block gtk-divider">
               <span class="gtk-icon gold-tint" aria-hidden="true">
                 <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
@@ -2752,6 +2805,7 @@
               </div>
             </div>
 
+            <!-- Block 3: Need Help? -->
             <div class="gtk-block gtk-divider">
               <span class="gtk-icon sage-tint" aria-hidden="true">
                 <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
@@ -2764,8 +2818,8 @@
                   Contact <strong data-slot="coordName">[Groom Coordinator Name]</strong>.
                 </p>
                 <div class="coord-actions">
-                  <a id="coordCallLink" href="tel:+919999999991" class="chip-btn is-sage"><span>Call</span></a>
-                  <button type="button" id="coordCopyPhoneBtn" class="chip-btn"><span>Copy Number</span></button>
+                  <a id="coordCallLink" href="tel:+919999999991" class="chip-btn"><span>Call</span></a>
+                  <a id="coordWaHelpLink" href="#" target="_blank" rel="noopener noreferrer" class="chip-btn is-wa"><span>WhatsApp</span></a>
                 </div>
               </div>
             </div>
@@ -2774,11 +2828,12 @@
       </div>
     </section>
 
+    <!-- Soft Decorative Floral Garland Divider -->
     <div class="section-garland-divider" aria-hidden="true">
       <svg viewBox="0 0 440 48"><use href="#sectionGarlandDivider" /></svg>
     </div>
 
-    <!-- 6. GOOGLE SHEETS SMART RSVP (DEFAULT COUNTS = 0) -->
+    <!-- 6. GOOGLE SHEETS DIRECT SMART RSVP (DEFAULT COUNTS = 0) -->
     <section id="rsvp" class="invite-section reveal-section" style="padding-top:16px;">
       <div class="parallax-wrap margin-vine-left" data-parallax="0.04" aria-hidden="true">
         <svg class="floral-sway" viewBox="0 0 70 290"><use href="#floralMarginVine" /></svg>
@@ -2791,7 +2846,7 @@
         <div class="section-header">
           <div class="eyebrow-label">Kindly Respond</div>
           <h2 class="section-title">Confirm Your Presence</h2>
-          <p class="section-subtitle">Share your household headcount so we can welcome you warmly.</p>
+          <p class="section-subtitle">Share your household headcount below.</p>
         </div>
 
         <div class="rsvp-card grand-tile">
@@ -2808,31 +2863,29 @@
 
           <div class="rsvp-inner">
             <form id="rsvpForm" novalidate>
-              <div class="field-row-2">
-                <div class="field-group">
-                  <label for="guestName" class="field-label">Full Name / Family Name *</label>
-                  <input
-                    id="guestName"
-                    name="guestName"
-                    type="text"
-                    class="field-input"
-                    placeholder="e.g., Mr. & Mrs. Samuel Rao"
-                    autocomplete="name"
-                    required
-                  />
-                </div>
+              <div class="field-group">
+                <label for="guestName" class="field-label">Full Name / Family Name *</label>
+                <input
+                  id="guestName"
+                  name="guestName"
+                  type="text"
+                  class="field-input"
+                  placeholder="e.g., Mr. & Mrs. Samuel Rao"
+                  autocomplete="name"
+                  required
+                />
+              </div>
 
-                <div class="field-group">
-                  <label for="guestPhone" class="field-label">Phone Number (Optional)</label>
-                  <input
-                    id="guestPhone"
-                    name="guestPhone"
-                    type="tel"
-                    class="field-input"
-                    placeholder="e.g., 98480 12345"
-                    autocomplete="tel"
-                  />
-                </div>
+              <div class="field-group" style="margin-top:14px;">
+                <label for="guestPhone" class="field-label">Phone Number (Optional)</label>
+                <input
+                  id="guestPhone"
+                  name="guestPhone"
+                  type="tel"
+                  class="field-input"
+                  placeholder="e.g., +91 98765 43210"
+                  autocomplete="tel"
+                />
               </div>
 
               <div class="field-group" style="margin-top:16px;">
@@ -2892,18 +2945,18 @@
               <div id="formErrorMsg" class="form-error-msg" role="alert"></div>
 
               <button type="submit" id="rsvpSubmitBtn" class="rsvp-submit-btn">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <polyline points="20 6 9 17 4 12"></polyline>
                 </svg>
-                <span id="rsvpSubmitLabel">Confirm RSVP</span>
+                <span>Submit RSVP</span>
               </button>
 
               <p class="rsvp-routing-hint">
-                Recorded under the <strong data-slot="sideLabel">Groom Side</strong> guest list.
+                Recorded directly for the <strong data-slot="sideLabel">Groom Side</strong> guest list.
               </p>
             </form>
 
-            <!-- Confirmation State after Saving to Google Sheets -->
+            <!-- Warm Confirmation State after RSVP Saves to Google Sheets -->
             <div id="rsvpConfirmation" class="rsvp-confirmation" aria-live="polite">
               <div class="confirm-badge" aria-hidden="true">
                 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -2912,15 +2965,12 @@
               </div>
               <h3 class="font-serif" style="font-size:32px; line-height:1.15;">RSVP Confirmed</h3>
               <p id="confirmSubtitle" style="margin-top:8px; color:var(--text-secondary);">
-                Thank you! Your response has been saved to our guest list.
+                Thank you! Your response has been saved.
               </p>
               <div id="confirmSummary" class="confirm-summary"></div>
               <div class="confirm-btn-row">
-                <button type="button" id="copyRsvpMsgBtn" class="btn-secondary">
-                  <span>Copy Summary</span>
-                </button>
                 <button type="button" id="editRsvpBtn" class="btn-secondary">
-                  <span>Submit Another / Update</span>
+                  <span>Submit Another Response</span>
                 </button>
               </div>
             </div>
@@ -2929,11 +2979,12 @@
       </div>
     </section>
 
+    <!-- Soft Decorative Floral Garland Divider -->
     <div class="section-garland-divider" aria-hidden="true">
       <svg viewBox="0 0 440 48"><use href="#sectionGarlandDivider" /></svg>
     </div>
 
-    <!-- 7. FOOTER -->
+    <!-- 7. FOOTER (CORNER FLORAL BOUQUETS + SUBTLE RINGS & GARLAND ACCENTS) -->
     <footer class="invite-footer grand-tile reveal-section">
       <svg class="ornate-corner ornate-tl" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
       <svg class="ornate-corner ornate-tr" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
@@ -2968,7 +3019,9 @@
     </footer>
   </main>
 
-  <!-- SINGLE UNIFIED STICKY BOTTOM DOCK -->
+  <!-- ====================================================================== -->
+  <!-- SINGLE UNIFIED STICKY BOTTOM DOCK (SCHEDULE | RSVP | MUSIC TOGGLE)     -->
+  <!-- ====================================================================== -->
   <nav class="sticky-bottom-nav" aria-label="Quick navigation and music controls">
     <a href="#schedule" id="navScheduleLink" class="bottom-nav-link is-active">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -3004,7 +3057,9 @@
     </button>
   </nav>
 
-  <!-- ADD TO CALENDAR MODAL -->
+  <!-- ====================================================================== -->
+  <!-- ADD TO CALENDAR MODAL (GOOGLE CALENDAR + .ICS DOWNLOAD)                -->
+  <!-- ====================================================================== -->
   <div id="calendarModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="calendarModalTitle">
     <div class="modal-dialog compact">
       <div class="modal-header">
@@ -3028,7 +3083,9 @@
     </div>
   </div>
 
-  <!-- HOST-ONLY SHARE DRAWER (OPEN VIA ?host=true OR TRIPLE-TAP MONOGRAM) -->
+  <!-- ====================================================================== -->
+  <!-- HOST-ONLY SHARE DRAWER (OPEN VIA ?host=true OR TRIPLE-TAP MONOGRAM)    -->
+  <!-- ====================================================================== -->
   <div id="hostModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="hostModalTitle">
     <div class="modal-dialog">
       <div class="modal-header">
@@ -3040,7 +3097,7 @@
       </div>
 
       <div id="placeholderReminder" class="host-config-banner" style="margin-bottom:16px; display:none;">
-        <strong>Quick Host Reminder:</strong> Update <code>googleSheetsWebhookUrl</code> and coordinator phone numbers inside <code>INVITE_CONFIG</code> at the top of the <code>&lt;script&gt;</code> block before sharing.
+        <strong>Quick Host Reminder:</strong> Your Google Sheets webhook URL or coordinator contact details are still set to placeholders. Update <code>INVITE_CONFIG</code> at the top of the <code>&lt;script&gt;</code> block before sharing.
       </div>
 
       <div class="share-card">
@@ -3048,7 +3105,7 @@
           <div>
             <strong style="font-size:16px;">Groom Side Link</strong>
             <div style="font-size:13.5px; color:var(--text-muted);">
-              Kandi Pavan Kumar &amp; Oragala Twinkle Yadav &bull; Contact: <span id="hostGroomCoord"></span>
+              Kandi Pavan Kumar &amp; Oragala Twinkle Yadav &bull; RSVP to <span id="hostGroomCoord"></span>
             </div>
           </div>
           <button type="button" class="btn-sm" id="previewGroomBtn">Preview</button>
@@ -3056,7 +3113,7 @@
         <div id="groomShareUrl" class="share-url-box"></div>
         <div class="share-btn-row">
           <button type="button" class="btn-sm is-sage" id="copyGroomUrlBtn">Copy Link</button>
-          <button type="button" class="btn-sm" id="copyGroomMsgBtn">Copy Invite Message</button>
+          <button type="button" class="btn-sm is-whatsapp" id="waGroomBtn">Share on WhatsApp</button>
         </div>
       </div>
 
@@ -3065,7 +3122,7 @@
           <div>
             <strong style="font-size:16px;">Bride Side Link</strong>
             <div style="font-size:13.5px; color:var(--text-muted);">
-              Oragala Twinkle Yadav &amp; Kandi Pavan Kumar &bull; Contact: <span id="hostBrideCoord"></span>
+              Oragala Twinkle Yadav &amp; Kandi Pavan Kumar &bull; RSVP to <span id="hostBrideCoord"></span>
             </div>
           </div>
           <button type="button" class="btn-sm" id="previewBrideBtn">Preview</button>
@@ -3073,12 +3130,12 @@
         <div id="brideShareUrl" class="share-url-box"></div>
         <div class="share-btn-row">
           <button type="button" class="btn-sm is-sage" id="copyBrideUrlBtn">Copy Link</button>
-          <button type="button" class="btn-sm" id="copyBrideMsgBtn">Copy Invite Message</button>
+          <button type="button" class="btn-sm is-whatsapp" id="waBrideBtn">Share on WhatsApp</button>
         </div>
       </div>
 
       <p style="font-size:12.5px; color:var(--text-muted); margin-top:12px;">
-        Tip: Guests never see this drawer. Open it anytime by adding <code>?host=true</code> to the URL or tapping the top-left monogram 3 times. All RSVPs are logged to your Google Sheet with their family side tag.
+        Tip: Guests never see this drawer. Open it anytime by adding <code>?host=true</code> to the URL or tapping the top-left monogram 3 times.
       </p>
     </div>
   </div>
@@ -3097,19 +3154,19 @@
          1. QUICK-EDIT HOST CONFIGURATION (EDIT ALL PLACEHOLDERS HERE!)
          ===================================================================== */
       const INVITE_CONFIG = {
-        // Paste your deployed Google Apps Script Web App URL here (ends with /exec)
-        googleSheetsWebhookUrl: "YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL",
-
+        // Paste your deployed Google Apps Script Web App URL here:
+        googleSheetsWebhookUrl: "https://script.google.com/macros/s/YOUR_DEPLOYMENT_ID/exec",
         coordinators: {
           groom: {
             name: "[Groom Coordinator Name]",
-            // Country code + 10-digit phone number with NO '+' or spaces (e.g., "919848012345")
-            phoneNumber: "919999999991",
+            // Country code + 10-digit WhatsApp number with NO '+' or spaces (e.g., "919848012345")
+            whatsappNumber: "919999999991",
             displayPhone: "+91 99999 99991",
           },
           bride: {
             name: "[Bride Coordinator Name]",
-            phoneNumber: "919999999992",
+            // Country code + 10-digit WhatsApp number with NO '+' or spaces (e.g., "919848054321")
+            whatsappNumber: "919999999992",
             displayPhone: "+91 99999 99992",
           },
         },
@@ -3119,7 +3176,7 @@
           mapUrl: "",
           pendingNote: "Fellowship Lunch follows nearby (venue TBA)",
         },
-        // Optional: Paste a direct MP3/M4A instrumental URL here. Leave blank to use built-in harp/piano music.
+        // Optional: Paste a direct MP3/M4A instrumental URL here. Leave blank to use the built-in harp/piano music.
         customAudioUrl: "",
       };
 
@@ -3178,10 +3235,8 @@
         isHostMode: false,
         curtainOpened: false,
         isAttending: true,
-        isSubmitting: false,
-        counts: { wedding: 0, reception: 0 },
+        counts: { wedding: 0, reception: 0 }, // Default 0 prevents accidental double-headcount
         selectedCalendarEvent: "wedding",
-        lastRsvpText: "",
         lastFocusedElement: null,
       };
 
@@ -3278,7 +3333,7 @@
         return "https://your-wedding-link.vercel.app/?side=" + sideKey;
       }
 
-      function buildShareInviteMessage(sideKey) {
+      function buildWhatsAppInviteMessage(sideKey) {
         const cfg = SIDE_CONFIG[sideKey] || SIDE_CONFIG.groom;
         const link = buildShareUrl(sideKey);
         return (
@@ -3323,8 +3378,14 @@
         document.querySelectorAll('[data-slot="sideLabel"]').forEach(function (el) { el.textContent = cfg.label; });
 
         const callLink = document.getElementById("coordCallLink");
-        const cleanDigits = String(coord.phoneNumber || "").replace(/\D/g, "");
+        const waHelpLink = document.getElementById("coordWaHelpLink");
+        const cleanDigits = String(coord.whatsappNumber || "").replace(/\D/g, "");
+
         if (callLink) callLink.href = "tel:+" + cleanDigits;
+        if (waHelpLink) {
+          const helpMsg = "Hello " + coord.name + ", I have a question regarding " + cfg.shortPair + "'s wedding.";
+          waHelpLink.href = "https://wa.me/" + cleanDigits + "?text=" + encodeURIComponent(helpMsg);
+        }
 
         const groomUrlEl = document.getElementById("groomShareUrl");
         const brideUrlEl = document.getElementById("brideShareUrl");
@@ -3341,13 +3402,13 @@
           hostBrideCoord.textContent = INVITE_CONFIG.coordinators.bride.name + " (" + INVITE_CONFIG.coordinators.bride.displayPhone + ")";
         }
         if (placeholderBanner) {
-          const webhookMissing =
-            !INVITE_CONFIG.googleSheetsWebhookUrl ||
-            INVITE_CONFIG.googleSheetsWebhookUrl === "https://script.google.com/macros/s/AKfycbz5CJsZYwmgz6uCDZNWCj70YBnlHfLKe6TZiK1T-XUoCEZ_sDAdjV3gxXNO5m9mLrbR6w/exec";
-          const phonePlaceholder =
-            INVITE_CONFIG.coordinators.groom.phoneNumber === "919999999991" ||
-            INVITE_CONFIG.coordinators.bride.phoneNumber === "919999999992";
-          placeholderBanner.style.display = (webhookMissing || phonePlaceholder) ? "block" : "none";
+          const webhook = (INVITE_CONFIG.googleSheetsWebhookUrl || "").trim();
+          const hasPlaceholder =
+            !webhook ||
+            webhook.indexOf("https://script.google.com/macros/s/AKfycbzSk8LTaTeI5mIt0PcXzrON38BS9ZjrT_mZHlUEfwKx3hbowUSzOopenafqEXJUPZ1Y7Q/exec") !== -1 ||
+            INVITE_CONFIG.coordinators.groom.whatsappNumber === "919999999991" ||
+            INVITE_CONFIG.coordinators.bride.whatsappNumber === "919999999992";
+          placeholderBanner.style.display = hasPlaceholder ? "block" : "none";
         }
 
         if (updateHistory) {
@@ -3551,6 +3612,7 @@
           else start();
         }
 
+        // Auto-pause cleanly when user switches apps/tabs, and resume on return
         document.addEventListener("visibilitychange", function () {
           if (document.hidden) {
             if (isPlaying) {
@@ -3607,14 +3669,17 @@
           return;
         }
 
+        // Phase 1: Fade out & gently scale down center tile (~380ms)
         curtain.classList.add("is-fading-tile");
 
+        // Phase 2: Slide left & right linen curtain panels apart (~920ms)
         setTimeout(function () {
           curtain.classList.add("is-sliding");
           document.body.classList.remove("curtain-locked");
           const hero = document.getElementById("hero");
           if (hero) hero.classList.add("is-visible");
 
+          // Phase 3: Remove curtain from GPU compositing once slide finishes
           setTimeout(function () {
             curtain.style.display = "none";
             curtain.setAttribute("aria-hidden", "true");
@@ -4025,22 +4090,14 @@
         }
       }
 
-      function setSubmitLoading(isLoading) {
-        state.isSubmitting = isLoading;
-        const btn = document.getElementById("rsvpSubmitBtn");
-        const label = document.getElementById("rsvpSubmitLabel");
-        if (btn) btn.disabled = isLoading;
-        if (label) label.textContent = isLoading ? "Saving RSVP..." : "Confirm RSVP";
-      }
-
       async function handleRsvpSubmit(event) {
         event.preventDefault();
-        if (state.isSubmitting) return;
         showFormError("");
 
         const nameInput = document.getElementById("guestName");
         const phoneInput = document.getElementById("guestPhone");
         const msgInput = document.getElementById("guestMessage");
+        const submitBtn = document.getElementById("rsvpSubmitBtn");
 
         const name = nameInput ? nameInput.value.trim() : "";
         const phone = phoneInput ? phoneInput.value.trim() : "";
@@ -4061,48 +4118,51 @@
         }
 
         const webhookUrl = (INVITE_CONFIG.googleSheetsWebhookUrl || "").trim();
-        if (!webhookUrl || webhookUrl === "https://script.google.com/macros/s/AKfycbz5CJsZYwmgz6uCDZNWCj70YBnlHfLKe6TZiK1T-XUoCEZ_sDAdjV3gxXNO5m9mLrbR6w/exec") {
-          showFormError("RSVP sheet is not connected yet. Host: please set googleSheetsWebhookUrl in INVITE_CONFIG.");
+        if (!webhookUrl || webhookUrl.indexOf("https://script.google.com/macros/s/AKfycbzSk8LTaTeI5mIt0PcXzrON38BS9ZjrT_mZHlUEfwKx3hbowUSzOopenafqEXJUPZ1Y7Q/exec") !== -1) {
+          showFormError("RSVP endpoint is not configured yet. Please contact the host.");
           return;
         }
 
         const cfg = SIDE_CONFIG[state.activeSide];
         const statusText = state.isAttending ? "Joyfully Attending" : "Unable to Attend";
-
-        const payload = {
+        const payload = new URLSearchParams({
+          timestamp: new Date().toISOString(),
           side: cfg.label,
-          name: name,
+          guestName: name,
           phone: phone,
           status: statusText,
-          weddingGuests: weddingCount,
-          receptionGuests: receptionCount,
+          weddingGuests: String(weddingCount),
+          receptionGuests: String(receptionCount),
           note: note,
-        };
+        });
 
-        const lines = [
-          "Wedding RSVP — " + cfg.shortPair + " (" + cfg.label + ")",
-          "Guest: " + name,
-        ];
-        if (phone) lines.push("Phone: " + phone);
-        lines.push("Status: " + statusText);
-        if (state.isAttending) {
-          lines.push("Wedding & Lunch (11 Feb): " + weddingCount + (weddingCount === 1 ? " guest" : " guests"));
-          lines.push("Reception & Lunch (12 Feb): " + receptionCount + (receptionCount === 1 ? " guest" : " guests"));
+        const originalBtnHtml = submitBtn ? submitBtn.innerHTML : "";
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = "Submitting...";
         }
-        if (note) lines.push("Note: " + note);
-        const summaryText = lines.join("\n");
 
-        setSubmitLoading(true);
         try {
-          // Uses text/plain + no-cors to avoid Apps Script 302 redirect CORS preflight issues
-          await fetch(webhookUrl, {
+          const response = await fetch(webhookUrl, {
             method: "POST",
-            mode: "no-cors",
-            headers: { "Content-Type": "text/plain;charset=utf-8" },
-            body: JSON.stringify(payload),
+            body: payload,
           });
 
-          state.lastRsvpText = summaryText;
+          if (!response.ok) {
+            throw new Error("HTTP " + response.status);
+          }
+
+          const lines = [
+            "Side: " + cfg.label,
+            "Guest: " + name,
+          ];
+          if (phone) lines.push("Phone: " + phone);
+          lines.push("Status: " + statusText);
+          if (state.isAttending) {
+            lines.push("Wedding & Lunch (11 Feb): " + weddingCount + (weddingCount === 1 ? " guest" : " guests"));
+            lines.push("Reception & Lunch (12 Feb): " + receptionCount + (receptionCount === 1 ? " guest" : " guests"));
+          }
+          if (note) lines.push("Note: " + note);
 
           const formEl = document.getElementById("rsvpForm");
           const confirmEl = document.getElementById("rsvpConfirmation");
@@ -4110,13 +4170,16 @@
 
           if (formEl) formEl.style.display = "none";
           if (confirmEl) confirmEl.classList.add("is-visible");
-          if (summaryEl) summaryEl.textContent = summaryText;
+          if (summaryEl) summaryEl.textContent = lines.join("\n");
 
           showToast("RSVP saved! Thank you.");
         } catch (err) {
-          showFormError("Could not reach the server. Please check your internet connection and try again.");
+          showFormError("Could not save your RSVP right now. Please check your internet connection and try again.");
         } finally {
-          setSubmitLoading(false);
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = originalBtnHtml;
+          }
         }
       }
 
@@ -4153,17 +4216,6 @@
 
         const hostBtn = document.getElementById("openHostModalBtn");
         if (hostBtn) hostBtn.addEventListener("click", openHostModal);
-
-        const copyCoordPhoneBtn = document.getElementById("coordCopyPhoneBtn");
-        if (copyCoordPhoneBtn) {
-          copyCoordPhoneBtn.addEventListener("click", function () {
-            const coord = getActiveCoordinator();
-            if (coord && coord.displayPhone) {
-              copyTextSafely(coord.displayPhone);
-              showToast("Coordinator number copied!");
-            }
-          });
-        }
 
         document.querySelectorAll("[data-calendar-event]").forEach(function (btn) {
           btn.addEventListener("click", function () {
@@ -4208,8 +4260,8 @@
         const previewBrideBtn = document.getElementById("previewBrideBtn");
         const copyGroomBtn = document.getElementById("copyGroomUrlBtn");
         const copyBrideBtn = document.getElementById("copyBrideUrlBtn");
-        const copyGroomMsgBtn = document.getElementById("copyGroomMsgBtn");
-        const copyBrideMsgBtn = document.getElementById("copyBrideMsgBtn");
+        const waGroomBtn = document.getElementById("waGroomBtn");
+        const waBrideBtn = document.getElementById("waBrideBtn");
 
         if (previewGroomBtn) {
           previewGroomBtn.addEventListener("click", function () {
@@ -4237,16 +4289,14 @@
             showToast("Bride side link copied!");
           });
         }
-        if (copyGroomMsgBtn) {
-          copyGroomMsgBtn.addEventListener("click", function () {
-            copyTextSafely(buildShareInviteMessage("groom"));
-            showToast("Groom invite message copied!");
+        if (waGroomBtn) {
+          waGroomBtn.addEventListener("click", function () {
+            window.open("https://wa.me/?text=" + encodeURIComponent(buildWhatsAppInviteMessage("groom")), "_blank", "noopener,noreferrer");
           });
         }
-        if (copyBrideMsgBtn) {
-          copyBrideMsgBtn.addEventListener("click", function () {
-            copyTextSafely(buildShareInviteMessage("bride"));
-            showToast("Bride invite message copied!");
+        if (waBrideBtn) {
+          waBrideBtn.addEventListener("click", function () {
+            window.open("https://wa.me/?text=" + encodeURIComponent(buildWhatsAppInviteMessage("bride")), "_blank", "noopener,noreferrer");
           });
         }
 
@@ -4266,22 +4316,22 @@
         const rsvpForm = document.getElementById("rsvpForm");
         if (rsvpForm) rsvpForm.addEventListener("submit", handleRsvpSubmit);
 
-        const copyRsvpBtn = document.getElementById("copyRsvpMsgBtn");
-        if (copyRsvpBtn) {
-          copyRsvpBtn.addEventListener("click", function () {
-            if (state.lastRsvpText) {
-              copyTextSafely(state.lastRsvpText);
-              showToast("RSVP summary copied!");
-            }
-          });
-        }
-
         const editRsvpBtn = document.getElementById("editRsvpBtn");
         if (editRsvpBtn) {
           editRsvpBtn.addEventListener("click", function () {
             const formEl = document.getElementById("rsvpForm");
             const confirmEl = document.getElementById("rsvpConfirmation");
-            if (formEl) formEl.style.display = "block";
+            if (formEl) {
+              formEl.reset();
+              formEl.style.display = "block";
+            }
+            state.counts.wedding = 0;
+            state.counts.reception = 0;
+            const cw = document.getElementById("countWedding");
+            const cr = document.getElementById("countReception");
+            if (cw) cw.textContent = "0";
+            if (cr) cr.textContent = "0";
+            setAttendanceMode(true);
             if (confirmEl) confirmEl.classList.remove("is-visible");
             showFormError("");
           });
