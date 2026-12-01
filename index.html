@@ -4061,7 +4061,7 @@
         }
 
         const webhookUrl = (INVITE_CONFIG.googleSheetsWebhookUrl || "").trim();
-        if (!webhookUrl || webhookUrl === "YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL") {
+        if (!webhookUrl || webhookUrl === "https://script.google.com/macros/s/AKfycbz5CJsZYwmgz6uCDZNWCj70YBnlHfLKe6TZiK1T-XUoCEZ_sDAdjV3gxXNO5m9mLrbR6w/exec") {
           showFormError("RSVP sheet is not connected yet. Host: please set googleSheetsWebhookUrl in INVITE_CONFIG.");
           return;
         }
