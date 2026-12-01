@@ -1,0 +1,4329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kandi Pavan Kumar &amp; Oragala Twinkle Yadav — Wedding Invitation</title>
+  <meta name="description" content="With the grace of God, join us in celebrating the Wedding (11 Feb 2027, Hyderabad) and Reception (12 Feb 2027, Karimnagar) of Kandi Pavan Kumar and Oragala Twinkle Yadav." />
+
+  <!-- Open Graph Meta Tags for Rich WhatsApp & Social Sharing -->
+  <meta property="og:title" content="Pavan &amp; Twinkle — Wedding &amp; Reception Invitation" />
+  <meta property="og:description" content="Wedding: 11 Feb 2027 (Hyderabad) • Reception: 12 Feb 2027 (Karimnagar). Tap for schedule, maps, and WhatsApp RSVP." />
+  <meta property="og:type" content="website" />
+  <!-- HOST NOTE: Replace this placeholder URL with your hosted 1200x630 floral preview card image (JPG/PNG) for rich WhatsApp previews -->
+  <meta property="og:image" content="https://your-wedding-link.vercel.app/og-preview-1200x630.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Elegant Editorial Serif & Clean Sans-Serif with System Fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* =========================================================================
+       1. DESIGN TOKENS & RESET (100% SELF-CONTAINED — ZERO EXTERNAL CSS)
+       ========================================================================= */
+    :root {
+      --bg-ivory: #FAF8F5;
+      --bg-ivory-soft: #F4EFE7;
+      --surface-white: #FFFFFF;
+      --text-primary: #2B2826;
+      --text-secondary: #524C48;
+      --text-muted: #69625D;
+      --sage: #677B62;
+      --sage-dark: #4F614B;
+      --sage-soft: #EDF2EB;
+      --gold: #B59A6D;          /* Decorative hairlines & filigree */
+      --gold-light: #D5C19B;
+      --gold-text: #83693E;     /* WCAG AA compliant gold for readable text */
+      --gold-soft: #F4EDE0;
+      --blush-deep: #D8A7A7;
+      --blush-mid: #EBCACA;
+      --blush-soft: #F5E3E3;
+      --peach-soft: #F6DFD2;
+      --wa-green: #1D6E3D;
+      --wa-green-dark: #15552E;
+      --wa-soft: #EBF7EF;
+      --wa-border: #B9DEC5;
+      --border-subtle: rgba(181, 154, 109, 0.36);
+      --border-grand: rgba(181, 154, 109, 0.58);
+      --border-card: rgba(43, 40, 38, 0.08);
+      --shadow-card: 0 14px 36px -14px rgba(43, 40, 38, 0.10), 0 2px 8px rgba(43, 40, 38, 0.03);
+      --shadow-float: 0 12px 30px -8px rgba(43, 40, 38, 0.20);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --radius-pill: 999px;
+      --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+      overflow-x: hidden;
+      background-color: var(--bg-ivory);
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--text-primary);
+      background-color: var(--bg-ivory);
+      background-image:
+        radial-gradient(circle at 10% 8%, rgba(245, 227, 227, 0.48), transparent 36%),
+        radial-gradient(circle at 90% 22%, rgba(237, 242, 235, 0.60), transparent 38%),
+        radial-gradient(circle at 12% 68%, rgba(246, 223, 210, 0.48), transparent 40%),
+        radial-gradient(circle at 88% 88%, rgba(245, 227, 227, 0.40), transparent 38%);
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    body.curtain-locked,
+    body.modal-open {
+      overflow: hidden;
+      height: 100vh;
+    }
+
+    h1, h2, h3, h4, .font-serif {
+      font-family: var(--font-serif);
+      margin: 0;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    p { margin: 0; }
+    a { color: inherit; text-decoration: none; }
+    button, input, textarea { font-family: inherit; }
+    button { cursor: pointer; }
+
+    :focus-visible {
+      outline: 2px solid var(--sage);
+      outline-offset: 2px;
+    }
+
+    /* =========================================================================
+       2. AMBIENT WEDDING BACKGROUND LAYER (INTERTWINED RINGS & GARLANDS)
+       ========================================================================= */
+    .ambient-wedding-bg {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      user-select: none;
+      z-index: 2;
+      overflow: hidden;
+    }
+
+    .ambient-rings-mark {
+      position: absolute;
+      opacity: 0.14;
+    }
+
+    .ambient-rings-tl {
+      top: 11%;
+      left: -24px;
+      width: clamp(130px, 20vw, 220px);
+      transform: rotate(-14deg);
+    }
+
+    .ambient-rings-mr {
+      top: 44%;
+      right: -28px;
+      width: clamp(140px, 22vw, 240px);
+      transform: rotate(16deg);
+    }
+
+    .ambient-rings-bl {
+      bottom: 10%;
+      left: -16px;
+      width: clamp(120px, 18vw, 200px);
+      transform: rotate(10deg);
+    }
+
+    /* Draping Floral Garland Below Sticky Header */
+    .page-top-garland-wrap {
+      position: relative;
+      z-index: 12;
+      max-width: 820px;
+      margin: -4px auto -22px;
+      padding: 0 6px;
+      pointer-events: none;
+      user-select: none;
+      opacity: 0.92;
+    }
+
+    .page-top-garland-wrap svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    /* Soft Decorative Garland Divider Between Sections */
+    .section-garland-divider {
+      position: relative;
+      z-index: 10;
+      max-width: 440px;
+      margin: 4px auto 0;
+      padding: 0 12px;
+      pointer-events: none;
+      user-select: none;
+      opacity: 0.85;
+    }
+
+    .section-garland-divider svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    /* =========================================================================
+       3. GRAND ORNATE TILE SYSTEM & STATIC BOTANICAL/BUTTERFLY LAYERS
+       ========================================================================= */
+    .grand-tile {
+      position: relative;
+      background: var(--surface-white);
+      border: 1.5px solid var(--border-grand);
+      box-shadow:
+        var(--shadow-card),
+        inset 0 0 0 4px rgba(255, 255, 255, 0.94),
+        inset 0 0 0 5px rgba(181, 154, 109, 0.30);
+      overflow: hidden;
+    }
+
+    .grand-tile-ivory {
+      background: linear-gradient(180deg, #FCFBF8 0%, var(--bg-ivory) 100%);
+      box-shadow:
+        inset 0 0 0 4px rgba(250, 248, 245, 0.95),
+        inset 0 0 0 5px rgba(181, 154, 109, 0.28);
+    }
+
+    .ornate-corner {
+      position: absolute;
+      width: 30px;
+      height: 30px;
+      pointer-events: none;
+      user-select: none;
+      z-index: 2;
+      opacity: 0.76;
+    }
+
+    .ornate-corner.is-sm {
+      width: 22px;
+      height: 22px;
+      opacity: 0.66;
+    }
+
+    .ornate-tl { top: 8px; left: 8px; }
+    .ornate-tr { top: 8px; right: 8px; transform: scaleX(-1); }
+    .ornate-bl { bottom: 8px; left: 8px; transform: scaleY(-1); }
+    .ornate-br { bottom: 8px; right: 8px; transform: scale(-1, -1); }
+
+    .tile-static-art {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      user-select: none;
+      z-index: 1;
+      overflow: hidden;
+    }
+
+    .static-blossom {
+      position: absolute;
+      opacity: 0.16;
+    }
+
+    .static-butterfly {
+      position: absolute;
+      opacity: 0.19;
+    }
+
+    .static-rings-watermark {
+      position: absolute;
+      opacity: 0.12;
+    }
+
+    .tile-backdrop-scene {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      user-select: none;
+      z-index: 1;
+      opacity: 0.21;
+    }
+
+    /* =========================================================================
+       4. PROGRESSIVE REVEAL & GPU-COMPOSITED PARALLAX WRAPPERS
+       ========================================================================= */
+    .reveal-section {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.72s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    body.js-animations-ready .reveal-section:not(.is-visible) {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+
+    body.js-animations-ready .reveal-section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .parallax-wrap {
+      position: absolute;
+      pointer-events: none;
+      user-select: none;
+      z-index: 1;
+      will-change: transform;
+    }
+
+    .parallax-wrap svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    /* =========================================================================
+       5. DYNAMIC FLORAL ANIMATIONS & MARGIN-LANED PETAL CANVAS
+       ========================================================================= */
+    #petalCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 40;
+    }
+
+    @keyframes gentleSway {
+      0%, 100% { transform: rotate(0deg) translate3d(0, 0, 0); }
+      50% { transform: rotate(2.4deg) translate3d(3px, 4px, 0); }
+    }
+
+    @keyframes gentleSwayReverse {
+      0%, 100% { transform: rotate(0deg) translate3d(0, 0, 0); }
+      50% { transform: rotate(-2.4deg) translate3d(-3px, 4px, 0); }
+    }
+
+    @keyframes softPulseGlow {
+      0%, 100% { box-shadow: 0 10px 26px -6px rgba(103, 123, 98, 0.42), 0 0 0 0 rgba(103, 123, 98, 0.25); }
+      50% { box-shadow: 0 12px 30px -6px rgba(103, 123, 98, 0.56), 0 0 0 10px rgba(103, 123, 98, 0); }
+    }
+
+    @keyframes shimmerSweep {
+      0% { transform: translateX(-140%) skewX(-20deg); }
+      45%, 100% { transform: translateX(240%) skewX(-20deg); }
+    }
+
+    @keyframes eqBar {
+      0%, 100% { transform: scaleY(0.32); }
+      50% { transform: scaleY(1); }
+    }
+
+    @keyframes curtainPetalDrift {
+      0% { transform: translate3d(0, -10px, 0) rotate(0deg); opacity: 0; }
+      18% { opacity: 0.68; }
+      84% { opacity: 0.60; }
+      100% { transform: translate3d(18px, 110px, 0) rotate(68deg); opacity: 0; }
+    }
+
+    .floral-corner {
+      position: absolute;
+      pointer-events: none;
+      user-select: none;
+      z-index: 1;
+      opacity: 0.88;
+      will-change: transform;
+    }
+
+    .floral-sway {
+      animation: gentleSway 7.5s ease-in-out infinite;
+      transform-origin: top left;
+    }
+
+    .floral-sway-rev {
+      animation: gentleSwayReverse 8.2s ease-in-out infinite;
+      transform-origin: top right;
+    }
+
+    .floral-sway-bottom {
+      animation: gentleSway 8.6s ease-in-out infinite;
+      transform-origin: bottom left;
+    }
+
+    .floral-sway-bottom-rev {
+      animation: gentleSwayReverse 7.9s ease-in-out infinite;
+      transform-origin: bottom right;
+    }
+
+    /* =========================================================================
+       6. GRAND SPLIT-LINEN WELCOME CURTAIN (SEQUENCED FADE -> ROLL)
+       ========================================================================= */
+    #welcomeCurtain {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 18px;
+      overflow: hidden;
+      visibility: visible;
+    }
+
+    .curtain-panel {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 50.6%;
+      background-color: var(--bg-ivory);
+      transition: transform 0.92s cubic-bezier(0.76, 0, 0.24, 1);
+      z-index: 1;
+      overflow: hidden;
+    }
+
+    .curtain-panel-left {
+      left: 0;
+      background-image:
+        radial-gradient(circle at 18% 18%, rgba(245, 227, 227, 0.68), transparent 56%),
+        radial-gradient(circle at 26% 84%, rgba(246, 223, 210, 0.56), transparent 52%),
+        linear-gradient(90deg, #F5EFE6 0%, #FAF8F5 88%, #EFE5D5 100%);
+      border-right: 1.5px solid rgba(181, 154, 109, 0.44);
+    }
+
+    .curtain-panel-right {
+      right: 0;
+      background-image:
+        radial-gradient(circle at 82% 20%, rgba(237, 242, 235, 0.72), transparent 56%),
+        radial-gradient(circle at 76% 82%, rgba(245, 227, 227, 0.58), transparent 52%),
+        linear-gradient(270deg, #F5EFE6 0%, #FAF8F5 88%, #EFE5D5 100%);
+      border-left: 1.5px solid rgba(181, 154, 109, 0.44);
+    }
+
+    .curtain-panel-decor {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    .curtain-panel-line {
+      position: absolute;
+      top: 24px;
+      bottom: 24px;
+      width: 1px;
+      background: linear-gradient(180deg, transparent, rgba(181, 154, 109, 0.45) 18%, rgba(181, 154, 109, 0.45) 82%, transparent);
+    }
+
+    .curtain-panel-left .curtain-panel-line { right: 14px; }
+    .curtain-panel-right .curtain-panel-line { left: 14px; }
+
+    /* Draping Top Garland across Welcome Curtain */
+    .curtain-top-garland {
+      position: absolute;
+      top: -4px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(940px, 108vw);
+      pointer-events: none;
+      z-index: 2;
+      opacity: 0.90;
+      transition: opacity 0.36s ease;
+    }
+
+    /* Phase 1: Fade & gently scale down center tile & overlay decor (~380ms) */
+    #welcomeCurtain.is-fading-tile .curtain-center-wrap {
+      opacity: 0;
+      transform: scale(0.94) translateY(8px);
+      pointer-events: none;
+    }
+
+    #welcomeCurtain.is-fading-tile .curtain-drift-petal,
+    #welcomeCurtain.is-fading-tile .curtain-corner-wrap,
+    #welcomeCurtain.is-fading-tile .curtain-top-garland {
+      opacity: 0;
+    }
+
+    /* Phase 2: Slide left & right linen panels apart (~920ms) */
+    #welcomeCurtain.is-sliding {
+      pointer-events: none;
+    }
+
+    #welcomeCurtain.is-sliding .curtain-panel-left {
+      transform: translateX(-103%);
+    }
+
+    #welcomeCurtain.is-sliding .curtain-panel-right {
+      transform: translateX(103%);
+    }
+
+    .curtain-corner-wrap {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 2;
+      transition: opacity 0.36s ease;
+    }
+
+    .curtain-corner-tl { top: -8px; left: -10px; width: clamp(120px, 30vw, 225px); }
+    .curtain-corner-tr { top: -8px; right: -10px; width: clamp(120px, 30vw, 225px); }
+    .curtain-corner-bl { bottom: -10px; left: -10px; width: clamp(124px, 31vw, 230px); }
+    .curtain-corner-br { bottom: -10px; right: -10px; width: clamp(124px, 31vw, 230px); }
+
+    .curtain-drift-petal {
+      position: absolute;
+      pointer-events: none;
+      z-index: 2;
+      animation: curtainPetalDrift 6.5s ease-in-out infinite;
+      transition: opacity 0.34s ease;
+    }
+
+    /* Grand Center Tile (NO P&T Monogram — Christian Cross + Rings & Floral Crest) */
+    .curtain-center-wrap {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+      max-width: 400px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.97) 0%, rgba(252, 249, 244, 0.96) 100%);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 2px solid var(--border-grand);
+      border-radius: 30px;
+      padding: 40px 26px 32px;
+      text-align: center;
+      box-shadow:
+        0 28px 64px -20px rgba(43, 40, 38, 0.22),
+        0 0 0 6px rgba(250, 248, 245, 0.78),
+        0 0 0 7.5px rgba(181, 154, 109, 0.44),
+        inset 0 0 0 6px rgba(255, 255, 255, 0.94),
+        inset 0 0 0 7px rgba(181, 154, 109, 0.34);
+      transition: opacity 0.38s cubic-bezier(0.4, 0, 0.2, 1),
+                  transform 0.38s cubic-bezier(0.4, 0, 0.2, 1);
+      overflow: hidden;
+    }
+
+    .curtain-arch-frame {
+      position: absolute;
+      inset: 14px;
+      border: 1px solid rgba(181, 154, 109, 0.32);
+      border-radius: 170px 170px 20px 20px;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .curtain-crest {
+      position: relative;
+      z-index: 2;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .curtain-crest-medallion {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, #FFFFFF 0%, var(--gold-soft) 72%, #E8D7B9 100%);
+      border: 1.5px solid rgba(181, 154, 109, 0.72);
+      box-shadow: inset 0 0 0 3px rgba(255, 255, 255, 0.80), 0 8px 20px -8px rgba(131, 105, 62, 0.36);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .curtain-crest-sprig {
+      margin-top: -5px;
+      opacity: 0.92;
+    }
+
+    .eyebrow-label {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--sage-dark);
+    }
+
+    .curtain-teaser-title {
+      position: relative;
+      z-index: 2;
+      font-family: var(--font-serif);
+      font-size: clamp(34px, 8.2vw, 44px);
+      line-height: 1.10;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin: 8px 0 4px;
+    }
+
+    .curtain-dates {
+      position: relative;
+      z-index: 2;
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin: 14px 0 22px;
+      padding: 7px 16px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-ivory);
+      border: 1px solid var(--border-grand);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .open-invite-btn {
+      position: relative;
+      z-index: 2;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      max-width: 256px;
+      min-height: 52px;
+      padding: 14px 26px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: var(--radius-pill);
+      background: linear-gradient(135deg, var(--sage) 0%, var(--sage-dark) 100%);
+      color: #FFFFFF;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      animation: softPulseGlow 2.8s ease-in-out infinite;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .open-invite-btn::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 42%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+      animation: shimmerSweep 3.4s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    .open-invite-btn:hover { transform: translateY(-1px); }
+    .open-invite-btn:active { transform: scale(0.98); }
+
+    .curtain-music-note {
+      position: relative;
+      z-index: 2;
+      margin-top: 12px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* =========================================================================
+       7. STICKY TOP BAR & SINGLE UNIFIED BOTTOM DOCK (SCHEDULE | RSVP | MUSIC)
+       ========================================================================= */
+    .sticky-header {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: rgba(250, 248, 245, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .header-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .brand-monogram {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 4px 6px;
+      border-radius: 10px;
+      font-family: var(--font-serif);
+      font-size: 23px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: var(--text-primary);
+      user-select: none;
+    }
+
+    .brand-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    .header-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .header-date-pill {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--surface-white);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .host-share-btn {
+      display: none; /* Hidden from guests; shown only when ?host=true */
+      align-items: center;
+      gap: 6px;
+      min-height: 38px;
+      padding: 6px 13px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--sage);
+      background: var(--sage-soft);
+      color: var(--sage-dark);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .host-share-btn.is-visible { display: inline-flex; }
+
+    /* Single Unified Sticky Bottom Navigation Dock */
+    .sticky-bottom-nav {
+      position: fixed;
+      bottom: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 60;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1.5px solid var(--border-grand);
+      box-shadow: var(--shadow-float);
+      max-width: calc(100vw - 24px);
+    }
+
+    .bottom-nav-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      min-height: 44px;
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--text-primary);
+      transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .bottom-nav-link:hover { background: var(--sage-soft); }
+
+    .bottom-nav-link.is-active {
+      background: var(--sage);
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px -4px rgba(79, 97, 75, 0.55);
+    }
+
+    .bottom-nav-link.is-active:hover { background: var(--sage-dark); }
+
+    .dock-divider {
+      width: 1px;
+      height: 24px;
+      background: var(--border-subtle);
+      margin: 0 2px;
+      flex-shrink: 0;
+    }
+
+    .dock-music-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-width: 44px;
+      min-height: 44px;
+      padding: 0 13px;
+      border: 1px solid transparent;
+      border-radius: var(--radius-pill);
+      background: var(--bg-ivory);
+      color: var(--text-primary);
+      font-size: 13.5px;
+      font-weight: 600;
+      transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .dock-music-btn[aria-pressed="true"] {
+      background: var(--sage-soft);
+      border-color: rgba(103, 123, 98, 0.45);
+      color: var(--sage-dark);
+    }
+
+    .dock-music-btn:hover { background: var(--gold-soft); }
+
+    .dock-music-label { display: none; }
+    @media (min-width: 420px) {
+      .dock-music-label { display: inline; }
+    }
+
+    .music-bars {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 2.5px;
+      height: 14px;
+    }
+
+    .music-bars.is-hidden { display: none; }
+
+    .music-bar {
+      width: 2.5px;
+      height: 100%;
+      border-radius: 2px;
+      background: var(--sage-dark);
+      transform-origin: bottom;
+      animation: eqBar 1.1s ease-in-out infinite;
+    }
+
+    .music-bar:nth-child(2) { animation-delay: 0.22s; }
+    .music-bar:nth-child(3) { animation-delay: 0.44s; }
+
+    /* =========================================================================
+       8. MAIN CONTAINER & SECTION LAYOUT
+       ========================================================================= */
+    .page-main {
+      position: relative;
+      z-index: 10;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 16px 116px;
+    }
+
+    .invite-section {
+      position: relative;
+      padding: 26px 0;
+      scroll-margin-top: 76px;
+    }
+
+    .section-content {
+      position: relative;
+      z-index: 3;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 540px;
+      margin: 0 auto 24px;
+    }
+
+    .section-title {
+      font-size: clamp(30px, 6.2vw, 40px);
+      line-height: 1.15;
+      margin-top: 6px;
+    }
+
+    .section-subtitle {
+      margin-top: 6px;
+      font-size: 15px;
+      color: var(--text-secondary);
+    }
+
+    .cross-emblem {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--gold-soft);
+      border: 1.5px solid rgba(181, 154, 109, 0.58);
+      margin-bottom: 12px;
+      box-shadow: inset 0 0 0 3px rgba(255, 255, 255, 0.78);
+    }
+
+    .gold-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 18px auto;
+      max-width: 230px;
+    }
+
+    .gold-divider::before,
+    .gold-divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    /* =========================================================================
+       9. HERO SECTION, TWO CEREMONY PILLS & LIVE COUNTDOWN
+       ========================================================================= */
+    .hero-card {
+      margin-top: 4px;
+      border-radius: 30px;
+      padding: clamp(40px, 6.2vw, 58px) clamp(20px, 5vw, 46px) clamp(32px, 5vw, 44px);
+      text-align: center;
+    }
+
+    .hero-corner-tl { top: -8px; left: -10px; width: clamp(86px, 22vw, 168px); }
+    .hero-corner-tr { top: -8px; right: -10px; width: clamp(86px, 22vw, 168px); }
+    .hero-corner-bl { bottom: -10px; left: -10px; width: clamp(84px, 21vw, 156px); }
+    .hero-corner-br { bottom: -10px; right: -10px; width: clamp(84px, 21vw, 156px); }
+
+    @media (max-width: 480px) {
+      .hero-card .parallax-wrap { opacity: 0.70; }
+    }
+
+    .hero-title {
+      font-size: clamp(34px, 8vw, 52px);
+      line-height: 1.09;
+      margin: 10px 0 10px;
+      letter-spacing: 0.01em;
+    }
+
+    .hero-amp {
+      display: block;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 0.68em;
+      color: var(--gold-text);
+      margin: 3px 0;
+    }
+
+    .hero-lead {
+      font-size: 16px;
+      color: var(--text-secondary);
+      max-width: 420px;
+      margin: 0 auto;
+    }
+
+    .hero-scripture {
+      max-width: 450px;
+      margin: 14px auto 0;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(19.5px, 4.2vw, 22.5px);
+      line-height: 1.45;
+      color: var(--text-secondary);
+    }
+
+    .hero-scripture-ref {
+      display: block;
+      margin-top: 6px;
+      font-family: var(--font-sans);
+      font-style: normal;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-text);
+    }
+
+    /* Prominent Two-Pill Ceremony Strip Directly ABOVE Countdown */
+    .hero-glance-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 26px auto 0;
+      max-width: 540px;
+    }
+
+    .glance-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 18px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(180deg, #FFFFFF 0%, var(--bg-ivory) 100%);
+      border: 1.25px solid var(--border-grand);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-primary);
+      box-shadow: 0 4px 12px -6px rgba(43, 40, 38, 0.16);
+      transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .glance-pill:hover {
+      background: var(--sage-soft);
+      border-color: var(--sage);
+      transform: translateY(-1px);
+    }
+
+    .glance-pill-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .glance-pill-dot.is-sage { background: var(--sage); }
+
+    .glance-pill-ceremony {
+      color: var(--gold-text);
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .glance-pill-ceremony.is-sage { color: var(--sage-dark); }
+
+    .countdown-box {
+      margin: 16px auto 0;
+      max-width: 480px;
+      padding: 20px 16px;
+      border-radius: 22px;
+    }
+
+    .countdown-heading {
+      position: relative;
+      z-index: 3;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--sage-dark);
+      margin-bottom: 12px;
+    }
+
+    .countdown-grid {
+      position: relative;
+      z-index: 3;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .countdown-cell {
+      background: var(--surface-white);
+      border: 1px solid rgba(181, 154, 109, 0.36);
+      border-radius: 14px;
+      padding: 10px 4px;
+      box-shadow: 0 2px 6px rgba(43, 40, 38, 0.03);
+    }
+
+    .countdown-num {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: clamp(27px, 6.2vw, 35px);
+      line-height: 1.05;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .countdown-unit {
+      display: block;
+      margin-top: 4px;
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    /* =========================================================================
+       10. GRAND, CONCISE SCHEDULE SECTION (CEREMONIAL HEADERS ABOVE EACH CARD)
+       ========================================================================= */
+    .margin-vine-left {
+      top: 12px;
+      left: -34px;
+      width: clamp(86px, 16vw, 130px);
+      opacity: 0.68;
+    }
+
+    .margin-vine-right {
+      bottom: 12px;
+      right: -34px;
+      width: clamp(86px, 16vw, 130px);
+      opacity: 0.68;
+    }
+
+    .schedule-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 30px;
+    }
+
+    @media (min-width: 720px) {
+      .schedule-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+        align-items: stretch;
+      }
+    }
+
+    .event-column {
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Grand Ceremonial Header Crowning Each Card */
+    .ceremony-crown-header {
+      text-align: center;
+      margin-bottom: 14px;
+      padding: 0 8px;
+    }
+
+    .ceremony-eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold-text);
+      padding: 4px 14px;
+      border-radius: var(--radius-pill);
+      background: rgba(244, 237, 224, 0.85);
+      border: 1px solid rgba(181, 154, 109, 0.44);
+      margin-bottom: 7px;
+    }
+
+    .ceremony-eyebrow.is-sage {
+      color: var(--sage-dark);
+      background: rgba(237, 242, 235, 0.90);
+      border-color: rgba(103, 123, 98, 0.36);
+    }
+
+    .ceremony-grand-title {
+      font-family: var(--font-serif);
+      font-size: clamp(32px, 6.8vw, 40px);
+      line-height: 1.08;
+      font-weight: 600;
+      color: var(--text-primary);
+      letter-spacing: 0.01em;
+    }
+
+    .ceremony-filigree-underline {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 6px auto 0;
+      max-width: 196px;
+    }
+
+    .ceremony-filigree-underline svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .event-card {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      border-radius: 26px;
+      padding: 22px 20px 20px;
+    }
+
+    .event-card-wedding {
+      background: linear-gradient(180deg, #FFFFFF 0%, #FDFBF8 55%, #FAF5EE 100%);
+    }
+
+    .event-card-reception {
+      background: linear-gradient(180deg, #FFFFFF 0%, #FDFBF9 55%, #F8F3F0 100%);
+    }
+
+    .event-top-bar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--blush-deep), var(--gold), var(--sage));
+      opacity: 0.86;
+      z-index: 3;
+    }
+
+    .event-card-inner {
+      position: relative;
+      z-index: 3;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 11px;
+    }
+
+    /* Streamlined Clickable Action Tiles */
+    .action-tile {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 13px 14px;
+      border-radius: 16px;
+      background: rgba(250, 248, 245, 0.94);
+      border: 1.5px solid var(--border-subtle);
+      text-align: left;
+      color: inherit;
+      transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+    }
+
+    .action-tile:hover {
+      background: var(--surface-white);
+      border-color: var(--sage);
+      box-shadow: 0 6px 18px -10px rgba(79, 97, 75, 0.35);
+      transform: translateY(-1px);
+    }
+
+    .action-tile:active { transform: scale(0.99); }
+
+    .action-tile.is-map-tile {
+      background: rgba(237, 242, 235, 0.94);
+      border-color: rgba(103, 123, 98, 0.36);
+    }
+
+    .action-tile.is-map-tile:hover {
+      background: #E4EDE1;
+      border-color: var(--sage);
+    }
+
+    .tile-icon {
+      flex-shrink: 0;
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: var(--surface-white);
+      border: 1px solid var(--border-subtle);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--sage-dark);
+    }
+
+    .action-tile.is-map-tile .tile-icon {
+      background: var(--sage);
+      border-color: var(--sage);
+      color: #FFFFFF;
+    }
+
+    .tile-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .meta-primary {
+      display: block;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.28;
+    }
+
+    .meta-note {
+      display: block;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      margin-top: 2px;
+      line-height: 1.38;
+    }
+
+    .tile-chip {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 5px 10px;
+      border-radius: var(--radius-pill);
+      background: var(--surface-white);
+      border: 1px solid var(--border-subtle);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--sage-dark);
+      white-space: nowrap;
+    }
+
+    .action-tile.is-map-tile .tile-chip {
+      background: var(--sage);
+      border-color: var(--sage);
+      color: #FFFFFF;
+    }
+
+    @media (max-width: 380px) {
+      .action-tile {
+        flex-wrap: wrap;
+        align-items: flex-start;
+      }
+      .tile-chip {
+        margin-left: 50px;
+      }
+    }
+
+    .location-subbar {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: -5px;
+    }
+
+    .copy-addr-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 36px;
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--text-secondary);
+      font-size: 12.5px;
+      font-weight: 600;
+      transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .copy-addr-btn:hover {
+      background: var(--gold-soft);
+      border-color: var(--gold);
+      color: var(--text-primary);
+    }
+
+    /* Compact Single-Row Meal / Parking Strip */
+    .meal-strip {
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 11px 13px;
+      border-radius: 13px;
+      background: rgba(250, 248, 245, 0.94);
+      border: 1px dashed var(--border-grand);
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      line-height: 1.4;
+    }
+
+    .meal-strip-icon {
+      flex-shrink: 0;
+      color: var(--gold-text);
+      display: inline-flex;
+    }
+
+    .lunch-map-inline {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-left: 6px;
+      padding: 3px 9px;
+      border-radius: var(--radius-pill);
+      background: var(--surface-white);
+      border: 1px solid var(--border-subtle);
+      color: var(--sage-dark);
+      font-size: 12.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 11px 16px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 600;
+      text-align: center;
+      transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--sage);
+      color: #FFFFFF;
+      border: 1px solid var(--sage);
+    }
+
+    .btn-primary:hover {
+      background: var(--sage-dark);
+      border-color: var(--sage-dark);
+    }
+
+    .btn-secondary {
+      background: var(--bg-ivory);
+      color: var(--text-primary);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .btn-secondary:hover {
+      background: var(--gold-soft);
+      border-color: var(--gold);
+    }
+
+    /* =========================================================================
+       11. "GOOD TO KNOW" STRIP (ATTIRE + TRAVEL NOTE + NEED HELP)
+       ========================================================================= */
+    .good-to-know-card {
+      margin-top: 24px;
+      border-radius: 26px;
+      padding: 22px 20px;
+    }
+
+    .gtk-grid {
+      position: relative;
+      z-index: 3;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 700px) {
+      .gtk-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+      }
+    }
+
+    .gtk-block {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .gtk-divider {
+      border-top: 1px dashed var(--border-subtle);
+      padding-top: 16px;
+    }
+
+    @media (min-width: 700px) {
+      .gtk-divider {
+        border-top: none;
+        padding-top: 0;
+        border-left: 1px dashed var(--border-subtle);
+        padding-left: 18px;
+      }
+    }
+
+    .gtk-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: var(--blush-soft);
+      color: #7D4A4A;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .gtk-icon.gold-tint {
+      background: var(--gold-soft);
+      color: var(--gold-text);
+    }
+
+    .gtk-icon.sage-tint {
+      background: var(--sage-soft);
+      color: var(--sage-dark);
+    }
+
+    .gtk-title {
+      font-size: 21px;
+      line-height: 1.2;
+      margin-bottom: 3px;
+    }
+
+    .gtk-body {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    .coord-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 9px;
+    }
+
+    .chip-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 38px;
+      padding: 6px 13px;
+      border-radius: var(--radius-pill);
+      font-size: 13.5px;
+      font-weight: 600;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-ivory);
+      color: var(--text-primary);
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .chip-btn:hover {
+      background: var(--gold-soft);
+      border-color: var(--gold);
+    }
+
+    .chip-btn.is-wa {
+      background: var(--wa-soft);
+      border-color: var(--wa-border);
+      color: var(--wa-green);
+    }
+
+    .chip-btn.is-wa:hover { background: #DCF0E3; }
+
+    /* =========================================================================
+       12. UNIFIED WHATSAPP-DIRECT SMART RSVP (DEFAULT COUNTS = 0)
+       ========================================================================= */
+    .rsvp-card {
+      border-radius: 28px;
+      padding: clamp(26px, 5vw, 36px) clamp(20px, 5vw, 34px);
+    }
+
+    .rsvp-inner {
+      position: relative;
+      z-index: 3;
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field-label {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .field-input,
+    .field-textarea {
+      width: 100%;
+      min-height: 48px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1.5px solid rgba(43, 40, 38, 0.16);
+      background: rgba(250, 248, 245, 0.94);
+      color: var(--text-primary);
+      font-size: 16px;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .field-input:focus,
+    .field-textarea:focus {
+      outline: none;
+      border-color: var(--sage);
+      background: var(--surface-white);
+    }
+
+    .field-textarea {
+      min-height: 80px;
+      resize: vertical;
+    }
+
+    .attendance-toggle {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .toggle-option {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 50px;
+      padding: 12px 10px;
+      border-radius: 14px;
+      border: 1.5px solid rgba(43, 40, 38, 0.14);
+      background: rgba(250, 248, 245, 0.94);
+      color: var(--text-secondary);
+      font-size: 15px;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .toggle-option.is-active {
+      background: var(--sage-soft);
+      border-color: var(--sage);
+      color: var(--sage-dark);
+      box-shadow: 0 4px 12px rgba(103, 123, 98, 0.14);
+    }
+
+    .toggle-option.is-decline.is-active {
+      background: var(--blush-soft);
+      border-color: var(--blush-deep);
+      color: #7D4A4A;
+    }
+
+    .counters-panel {
+      margin-top: 16px;
+      padding: 15px;
+      border-radius: 18px;
+      background: rgba(250, 248, 245, 0.94);
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .counters-panel.is-hidden { display: none; }
+
+    .helper-note {
+      font-size: 14px;
+      color: var(--text-secondary);
+      background: var(--surface-white);
+      border-left: 3px solid var(--gold);
+      padding: 8px 12px;
+      border-radius: 8px;
+    }
+
+    .counter-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: var(--surface-white);
+      border: 1px solid var(--border-card);
+    }
+
+    .counter-info-title {
+      display: block;
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .counter-info-sub {
+      display: block;
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    .stepper-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .stepper-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border-subtle);
+      background: var(--bg-ivory);
+      color: var(--text-primary);
+      font-size: 22px;
+      font-weight: 600;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .stepper-btn:hover {
+      background: var(--sage-soft);
+      border-color: var(--sage);
+    }
+
+    .stepper-value {
+      min-width: 28px;
+      text-align: center;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .rsvp-submit-btn {
+      width: 100%;
+      min-height: 54px;
+      margin-top: 18px;
+      padding: 12px 18px;
+      border-radius: 14px;
+      border: none;
+      background: linear-gradient(135deg, var(--wa-green) 0%, var(--wa-green-dark) 100%);
+      color: #FFFFFF;
+      font-size: 16.5px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      box-shadow: 0 10px 22px -8px rgba(21, 85, 46, 0.45);
+      transition: transform 0.15s ease, filter 0.2s ease;
+    }
+
+    .rsvp-submit-btn:hover { filter: brightness(1.06); }
+    .rsvp-submit-btn:active { transform: scale(0.99); }
+
+    .rsvp-routing-hint {
+      margin-top: 10px;
+      text-align: center;
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    .form-error-msg {
+      display: none;
+      margin-top: 12px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      background: #FDF2F2;
+      border: 1px solid #E5B4B4;
+      color: #8A3333;
+      font-size: 14.5px;
+      font-weight: 500;
+    }
+
+    .form-error-msg.is-visible { display: block; }
+
+    .rsvp-confirmation {
+      display: none;
+      text-align: center;
+      padding: 12px 6px;
+    }
+
+    .rsvp-confirmation.is-visible { display: block; }
+
+    .confirm-badge {
+      width: 56px;
+      height: 56px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      background: var(--wa-soft);
+      color: var(--wa-green);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .confirm-summary {
+      margin: 16px auto 20px;
+      max-width: 440px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: var(--bg-ivory);
+      border: 1px solid var(--border-subtle);
+      font-size: 14.5px;
+      color: var(--text-secondary);
+      text-align: left;
+      white-space: pre-line;
+      line-height: 1.55;
+    }
+
+    .confirm-btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    /* =========================================================================
+       13. FOOTER (WITH FLORAL BOUQUETS, GARLAND & SUBTLE RINGS ACCENTS)
+       ========================================================================= */
+    .invite-footer {
+      margin-top: 10px;
+      padding: 40px 22px 36px;
+      border-radius: 28px;
+      text-align: center;
+    }
+
+    .footer-corner-bl { bottom: -10px; left: -12px; width: clamp(92px, 22vw, 148px); }
+    .footer-corner-br { bottom: -10px; right: -12px; width: clamp(92px, 22vw, 148px); }
+
+    .footer-rings-emblem {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 10px;
+      opacity: 0.90;
+    }
+
+    .footer-names {
+      font-size: clamp(28px, 6vw, 38px);
+      margin-top: 6px;
+    }
+
+    .footer-blessing {
+      margin-top: 8px;
+      font-size: 15.5px;
+      color: var(--text-secondary);
+      max-width: 380px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* =========================================================================
+       14. MODALS (CALENDAR SHEET & HIDDEN HOST SHARE DRAWER) + TOAST
+       ========================================================================= */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(43, 40, 38, 0.52);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-backdrop.is-open { display: flex; }
+
+    .modal-dialog {
+      width: 100%;
+      max-width: 560px;
+      max-height: 88vh;
+      overflow-y: auto;
+      background: var(--surface-white);
+      border-radius: 24px;
+      border: 1.5px solid var(--border-grand);
+      box-shadow: 0 28px 64px -16px rgba(43, 40, 38, 0.28);
+      padding: 22px 20px 24px;
+    }
+
+    .modal-dialog.compact { max-width: 420px; }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-subtle);
+      margin-bottom: 16px;
+    }
+
+    .modal-close-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-ivory);
+      color: var(--text-primary);
+      font-size: 20px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .share-card {
+      padding: 16px;
+      border-radius: 16px;
+      background: var(--bg-ivory);
+      border: 1px solid var(--border-subtle);
+      margin-bottom: 14px;
+    }
+
+    .share-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .share-url-box {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--surface-white);
+      border: 1px solid var(--border-card);
+      font-size: 13px;
+      color: var(--text-secondary);
+      word-break: break-all;
+      margin-bottom: 12px;
+    }
+
+    .share-btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn-sm {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 40px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      border: 1px solid var(--border-subtle);
+      background: var(--surface-white);
+      color: var(--text-primary);
+    }
+
+    .btn-sm.is-sage {
+      background: var(--sage);
+      border-color: var(--sage);
+      color: #FFFFFF;
+    }
+
+    .btn-sm.is-whatsapp {
+      background: var(--wa-soft);
+      border-color: var(--wa-border);
+      color: var(--wa-green);
+    }
+
+    .host-config-banner {
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: #FFF9EC;
+      border: 1px solid #E5CE99;
+      font-size: 13.5px;
+      color: #6B501B;
+      line-height: 1.5;
+    }
+
+    #toastBox {
+      position: fixed;
+      top: 18px;
+      left: 50%;
+      transform: translate(-50%, -20px);
+      z-index: 200;
+      padding: 11px 18px;
+      border-radius: var(--radius-pill);
+      background: var(--text-primary);
+      color: #FFFFFF;
+      font-size: 14px;
+      font-weight: 500;
+      box-shadow: var(--shadow-float);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+      max-width: calc(100vw - 32px);
+      text-align: center;
+    }
+
+    #toastBox.is-visible {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .floral-sway, .floral-sway-rev, .floral-sway-bottom, .floral-sway-bottom-rev,
+      .open-invite-btn, .open-invite-btn::after, .curtain-drift-petal, .music-bar {
+        animation: none !important;
+      }
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body class="curtain-locked">
+
+  <!-- ====================================================================== -->
+  <!-- REUSABLE INLINE BOTANICAL, GARLAND, RINGS, BUTTERFLY & FILIGREE SVGs   -->
+  <!-- ====================================================================== -->
+  <svg width="0" height="0" style="position:absolute;overflow:hidden;" aria-hidden="true">
+    <defs>
+      <!-- Corner Blush, Peach & White Rose + Eucalyptus Bouquet -->
+      <g id="floralCornerBouquet">
+        <path d="M10 155 C34 118, 62 72, 118 28" stroke="#B59A6D" stroke-width="1.3" fill="none" stroke-linecap="round" opacity="0.7" />
+        <path d="M16 112 C48 106, 98 96, 152 62" stroke="#B59A6D" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.6" />
+        <g fill="#677B62" opacity="0.72">
+          <ellipse cx="46" cy="116" rx="18" ry="8" transform="rotate(-48 46 116)" />
+          <ellipse cx="74" cy="82" rx="19" ry="8.5" transform="rotate(-38 74 82)" />
+          <ellipse cx="106" cy="48" rx="16" ry="7" transform="rotate(-28 106 48)" />
+          <ellipse cx="136" cy="24" rx="13" ry="5.5" transform="rotate(-16 136 24)" />
+          <ellipse cx="94" cy="96" rx="17" ry="7.5" transform="rotate(-14 94 96)" />
+          <ellipse cx="132" cy="76" rx="15" ry="6.5" transform="rotate(-8 132 76)" />
+        </g>
+        <g fill="#92A68C" opacity="0.65">
+          <ellipse cx="28" cy="136" rx="15" ry="7" transform="rotate(-64 28 136)" />
+          <ellipse cx="64" cy="108" rx="16" ry="7" transform="rotate(-24 64 108)" />
+          <ellipse cx="118" cy="66" rx="14" ry="6" transform="rotate(-20 118 66)" />
+          <ellipse cx="152" cy="48" rx="11" ry="5" transform="rotate(-10 152 48)" />
+        </g>
+        <g transform="translate(52 54)">
+          <circle cx="-14" cy="-6" r="18" fill="#F5E3E3" />
+          <circle cx="14" cy="-10" r="17" fill="#F6DFD2" />
+          <circle cx="12" cy="14" r="18" fill="#EBCACA" />
+          <circle cx="-12" cy="13" r="16" fill="#EBCACA" />
+          <circle cx="0" cy="-15" r="15" fill="#F5E3E3" />
+          <circle cx="0" cy="2" r="16" fill="#D8A7A7" opacity="0.92" />
+          <path d="M-8 0 C-5 -8, 6 -8, 8 0 C6 7, -5 7, -7 2" stroke="#FAF8F5" stroke-width="1.4" fill="none" stroke-linecap="round" opacity="0.88" />
+          <circle cx="0" cy="1" r="4.5" fill="#C98E8E" />
+        </g>
+        <g transform="translate(106 30) scale(0.74)">
+          <circle cx="-10" cy="-4" r="12" fill="#FFFFFF" stroke="#EBCACA" stroke-width="1" />
+          <circle cx="10" cy="-4" r="12" fill="#FAF8F5" stroke="#EBCACA" stroke-width="1" />
+          <circle cx="7" cy="10" r="12" fill="#F6DFD2" />
+          <circle cx="-7" cy="10" r="12" fill="#F5E3E3" />
+          <circle cx="0" cy="-11" r="11" fill="#FFFFFF" stroke="#EBCACA" stroke-width="0.9" />
+          <circle cx="0" cy="2" r="5" fill="#B59A6D" opacity="0.85" />
+        </g>
+        <g transform="translate(32 106) scale(0.68)">
+          <circle cx="-8" cy="-4" r="12" fill="#F6DFD2" />
+          <circle cx="9" cy="-2" r="12" fill="#F5E3E3" />
+          <circle cx="0" cy="7" r="11" fill="#EBCACA" />
+          <circle cx="0" cy="0" r="4" fill="#B59A6D" />
+        </g>
+        <circle cx="146" cy="34" r="3" fill="#B59A6D" opacity="0.85" />
+        <circle cx="158" cy="64" r="2.6" fill="#B59A6D" opacity="0.75" />
+        <circle cx="76" cy="126" r="2.8" fill="#B59A6D" opacity="0.75" />
+        <circle cx="24" cy="154" r="2.6" fill="#D8A7A7" opacity="0.8" />
+      </g>
+
+      <!-- Side Margin Botanical Vine -->
+      <g id="floralMarginVine">
+        <path d="M24 10 C42 62, 16 122, 34 186 C44 218, 28 250, 22 280" stroke="#B59A6D" stroke-width="1.3" fill="none" stroke-linecap="round" opacity="0.72" />
+        <g fill="#677B62" opacity="0.68">
+          <ellipse cx="42" cy="48" rx="14" ry="6" transform="rotate(-24 42 48)" />
+          <ellipse cx="16" cy="90" rx="13" ry="5.5" transform="rotate(28 16 90)" />
+          <ellipse cx="44" cy="136" rx="15" ry="6.5" transform="rotate(-22 44 136)" />
+          <ellipse cx="18" cy="182" rx="13" ry="5.5" transform="rotate(26 18 182)" />
+          <ellipse cx="40" cy="228" rx="13" ry="5.5" transform="rotate(-18 40 228)" />
+        </g>
+        <g transform="translate(36 106) scale(0.62)">
+          <circle cx="-10" cy="-3" r="11" fill="#F5E3E3" />
+          <circle cx="10" cy="-3" r="11" fill="#F6DFD2" />
+          <circle cx="0" cy="8" r="11" fill="#D8A7A7" />
+          <circle cx="0" cy="0" r="4" fill="#B59A6D" />
+        </g>
+        <g transform="translate(26 208) scale(0.54)">
+          <circle cx="-9" cy="-2" r="10" fill="#FFFFFF" stroke="#EBCACA" stroke-width="1.2" />
+          <circle cx="9" cy="-2" r="10" fill="#F5E3E3" />
+          <circle cx="0" cy="7" r="10" fill="#EBCACA" />
+          <circle cx="0" cy="1" r="3.8" fill="#B59A6D" />
+        </g>
+      </g>
+
+      <!-- Draping Floral & Eucalyptus Garland Swag (White/Rose/Pink/Peach + Gold Threads) -->
+      <g id="drapingFloralGarland">
+        <!-- Double Suspended Curved Gold Threads -->
+        <path d="M12 10 Q145 78 278 24 Q400 84 522 24 Q655 78 788 10" stroke="#B59A6D" stroke-width="1.4" fill="none" opacity="0.72" />
+        <path d="M12 18 Q145 92 278 34 Q400 98 522 34 Q655 92 788 18" stroke="#B59A6D" stroke-width="0.9" stroke-dasharray="3 4" fill="none" opacity="0.48" />
+        <!-- Eucalyptus Leaves Draped Along Swags -->
+        <g fill="#677B62" opacity="0.68">
+          <ellipse cx="76" cy="38" rx="13" ry="5" transform="rotate(22 76 38)" />
+          <ellipse cx="122" cy="52" rx="14" ry="5.2" transform="rotate(6 122 52)" />
+          <ellipse cx="174" cy="48" rx="13" ry="5" transform="rotate(-14 174 48)" />
+          <ellipse cx="232" cy="36" rx="12" ry="4.6" transform="rotate(-24 232 36)" />
+          <ellipse cx="326" cy="46" rx="14" ry="5.2" transform="rotate(18 326 46)" />
+          <ellipse cx="372" cy="56" rx="13" ry="5" transform="rotate(6 372 56)" />
+          <ellipse cx="428" cy="56" rx="13" ry="5" transform="rotate(-6 428 56)" />
+          <ellipse cx="474" cy="46" rx="14" ry="5.2" transform="rotate(-18 474 46)" />
+          <ellipse cx="568" cy="36" rx="12" ry="4.6" transform="rotate(24 568 36)" />
+          <ellipse cx="626" cy="48" rx="13" ry="5" transform="rotate(14 626 48)" />
+          <ellipse cx="678" cy="52" rx="14" ry="5.2" transform="rotate(-6 678 52)" />
+          <ellipse cx="724" cy="38" rx="13" ry="5" transform="rotate(-22 724 38)" />
+        </g>
+        <g fill="#92A68C" opacity="0.58">
+          <ellipse cx="148" cy="60" rx="11" ry="4.4" transform="rotate(-6 148 60)" />
+          <ellipse cx="400" cy="66" rx="12" ry="4.5" />
+          <ellipse cx="652" cy="60" rx="11" ry="4.4" transform="rotate(6 652 60)" />
+        </g>
+        <!-- Left Swag Blossoms (Rose + White + Peach) -->
+        <g transform="translate(145 50) scale(0.68)">
+          <circle cx="-10" cy="-3" r="11" fill="#F5E3E3" />
+          <circle cx="10" cy="-3" r="11" fill="#F6DFD2" />
+          <circle cx="0" cy="8" r="11" fill="#D8A7A7" />
+          <circle cx="0" cy="0" r="4" fill="#B59A6D" />
+        </g>
+        <g transform="translate(278 26) scale(0.62)">
+          <circle cx="-9" cy="-3" r="11" fill="#FFFFFF" stroke="#EBCACA" stroke-width="1" />
+          <circle cx="9" cy="-3" r="11" fill="#F5E3E3" />
+          <circle cx="0" cy="8" r="10" fill="#EBCACA" />
+          <circle cx="0" cy="1" r="3.6" fill="#B59A6D" />
+        </g>
+        <!-- Center Swag Focal Rose Cluster + Tiny Gold Drops -->
+        <g transform="translate(400 54) scale(0.80)">
+          <circle cx="-13" cy="-4" r="13" fill="#FFFFFF" stroke="#EBCACA" stroke-width="1" />
+          <circle cx="13" cy="-4" r="13" fill="#F6DFD2" />
+          <circle cx="9" cy="10" r="13" fill="#F5E3E3" />
+          <circle cx="-9" cy="10" r="13" fill="#EBCACA" />
+          <circle cx="0" cy="1" r="9" fill="#D8A7A7" opacity="0.90" />
+          <circle cx="0" cy="1" r="3.5" fill="#B59A6D" />
+        </g>
+        <path d="M400 68 L400 84" stroke="#B59A6D" stroke-width="1" opacity="0.65" />
+        <circle cx="400" cy="86" r="2.6" fill="#B59A6D" opacity="0.82" />
+        <!-- Right Swag Blossoms -->
+        <g transform="translate(522 26) scale(0.62)">
+          <circle cx="-9" cy="-3" r="11" fill="#F5E3E3" />
+          <circle cx="9" cy="-3" r="11" fill="#FFFFFF" stroke="#EBCACA" stroke-width="1" />
+          <circle cx="0" cy="8" r="10" fill="#F6DFD2" />
+          <circle cx="0" cy="1" r="3.6" fill="#B59A6D" />
+        </g>
+        <g transform="translate(655 50) scale(0.68)">
+          <circle cx="-10" cy="-3" r="11" fill="#F6DFD2" />
+          <circle cx="10" cy="-3" r="11" fill="#F5E3E3" />
+          <circle cx="0" cy="8" r="11" fill="#D8A7A7" />
+          <circle cx="0" cy="0" r="4" fill="#B59A6D" />
+        </g>
+        <!-- Subtle Gold Pearl Beads along Garland -->
+        <circle cx="96" cy="44" r="2.2" fill="#B59A6D" opacity="0.72" />
+        <circle cx="204" cy="44" r="2.2" fill="#B59A6D" opacity="0.72" />
+        <circle cx="348" cy="52" r="2.2" fill="#B59A6D" opacity="0.72" />
+        <circle cx="452" cy="52" r="2.2" fill="#B59A6D" opacity="0.72" />
+        <circle cx="596" cy="44" r="2.2" fill="#B59A6D" opacity="0.72" />
+        <circle cx="704" cy="44" r="2.2" fill="#B59A6D" opacity="0.72" />
+      </g>
+
+      <!-- Slim Decorative Floral Garland Divider Between Sections -->
+      <g id="sectionGarlandDivider">
+        <path d="M18 24 Q120 42 220 22 Q320 42 422 24" stroke="#B59A6D" stroke-width="1.2" fill="none" opacity="0.65" />
+        <g fill="#677B62" opacity="0.62">
+          <ellipse cx="104" cy="28" rx="11" ry="4" transform="rotate(10 104 28)" />
+          <ellipse cx="152" cy="29" rx="10" ry="3.8" transform="rotate(-12 152 29)" />
+          <ellipse cx="288" cy="29" rx="10" ry="3.8" transform="rotate(12 288 29)" />
+          <ellipse cx="336" cy="28" rx="11" ry="4" transform="rotate(-10 336 28)" />
+        </g>
+        <g transform="translate(220 22) scale(0.58)">
+          <circle cx="-11" cy="-2" r="10" fill="#FFFFFF" stroke="#EBCACA" stroke-width="1" />
+          <circle cx="11" cy="-2" r="10" fill="#F6DFD2" />
+          <circle cx="0" cy="8" r="10" fill="#F5E3E3" />
+          <circle cx="0" cy="0" r="6" fill="#D8A7A7" />
+          <circle cx="0" cy="0" r="2.6" fill="#B59A6D" />
+        </g>
+        <circle cx="66" cy="26" r="2" fill="#B59A6D" opacity="0.7" />
+        <circle cx="186" cy="24" r="2.2" fill="#D8A7A7" opacity="0.8" />
+        <circle cx="254" cy="24" r="2.2" fill="#D8A7A7" opacity="0.8" />
+        <circle cx="374" cy="26" r="2" fill="#B59A6D" opacity="0.7" />
+      </g>
+
+      <!-- Fine Line-Art Intertwined Gold Wedding Rings with Diamond & Star Sparkles -->
+      <g id="intertwinedRingsArt">
+        <!-- Left Band (Double Contour for Luxury Bevel) -->
+        <circle cx="62" cy="68" r="34" stroke="#B59A6D" stroke-width="2.4" fill="none" />
+        <circle cx="62" cy="68" r="29.5" stroke="#B59A6D" stroke-width="0.9" fill="none" opacity="0.65" />
+        <!-- Right Band with Diamond Setting -->
+        <circle cx="102" cy="68" r="34" stroke="#B59A6D" stroke-width="2.4" fill="none" />
+        <circle cx="102" cy="68" r="29.5" stroke="#D8A7A7" stroke-width="0.9" fill="none" opacity="0.65" />
+        <!-- Diamond Crown atop Right Ring -->
+        <polygon points="102,22 110,30 102,38 94,30" fill="#FAF8F5" stroke="#B59A6D" stroke-width="1.4" />
+        <line x1="94" y1="30" x2="110" y2="30" stroke="#B59A6D" stroke-width="0.9" />
+        <!-- Delicate Four-Point Star Sparkles -->
+        <path d="M126 16 L128 22 L134 24 L128 26 L126 32 L124 26 L118 24 L124 22 Z" fill="#B59A6D" opacity="0.85" />
+        <path d="M32 30 L33.5 34 L37.5 35.5 L33.5 37 L32 41 L30.5 37 L26.5 35.5 L30.5 34 Z" fill="#B59A6D" opacity="0.72" />
+        <circle cx="82" cy="24" r="2.2" fill="#D8A7A7" opacity="0.82" />
+      </g>
+
+      <!-- Ornate Champagne-Gold Filigree Corner Flourish -->
+      <g id="goldFiligreeCorner">
+        <path d="M2 34 L2 7 C2 4, 4 2, 7 2 L34 2" stroke="#B59A6D" stroke-width="1.45" fill="none" stroke-linecap="round" />
+        <path d="M6 26 L6 9 C6 7, 7 6, 9 6 L26 6" stroke="#B59A6D" stroke-width="0.9" fill="none" opacity="0.72" />
+        <path d="M2 16 C8 16, 16 8, 16 2" stroke="#B59A6D" stroke-width="1.05" fill="none" />
+        <circle cx="10" cy="10" r="2" fill="#B59A6D" />
+        <circle cx="22" cy="11" r="1.2" fill="#B59A6D" opacity="0.8" />
+        <circle cx="11" cy="22" r="1.2" fill="#B59A6D" opacity="0.8" />
+      </g>
+
+      <!-- Subtle Static Pastel Blossom Cluster (White / Rose / Pink / Peach) -->
+      <g id="softPastelCluster">
+        <g transform="translate(36 36)">
+          <circle cx="-12" cy="-5" r="14" fill="#FFFFFF" stroke="#EBCACA" stroke-width="1" />
+          <circle cx="12" cy="-6" r="13" fill="#F6DFD2" />
+          <circle cx="9" cy="11" r="14" fill="#F5E3E3" />
+          <circle cx="-9" cy="10" r="13" fill="#EBCACA" />
+          <circle cx="0" cy="-12" r="12" fill="#FAF8F5" stroke="#EBCACA" stroke-width="0.9" />
+          <circle cx="0" cy="1" r="6" fill="#D8A7A7" opacity="0.85" />
+          <circle cx="0" cy="1" r="2.6" fill="#B59A6D" />
+        </g>
+        <g transform="translate(76 22) scale(0.62)">
+          <circle cx="-9" cy="-4" r="11" fill="#F6DFD2" />
+          <circle cx="9" cy="-4" r="11" fill="#F5E3E3" />
+          <circle cx="0" cy="8" r="11" fill="#FFFFFF" stroke="#EBCACA" stroke-width="1" />
+          <circle cx="0" cy="0" r="3.5" fill="#B59A6D" />
+        </g>
+        <g fill="#677B62" opacity="0.55">
+          <ellipse cx="64" cy="48" rx="12" ry="5" transform="rotate(-24 64 48)" />
+          <ellipse cx="18" cy="64" rx="11" ry="4.5" transform="rotate(-62 18 64)" />
+        </g>
+      </g>
+
+      <!-- Delicate Static Butterfly Accent -->
+      <g id="delicateButterfly">
+        <path d="M24 22 C15 8, 2 10, 6 22 C8 27, 17 26, 23 23 Z" fill="#EBCACA" stroke="#B59A6D" stroke-width="0.8" />
+        <path d="M24 22 C33 8, 46 10, 42 22 C40 27, 31 26, 25 23 Z" fill="#F6DFD2" stroke="#B59A6D" stroke-width="0.8" />
+        <path d="M23 25 C15 26, 10 34, 15 38 C19 40, 23 33, 24 27 Z" fill="#F5E3E3" stroke="#B59A6D" stroke-width="0.7" />
+        <path d="M25 25 C33 26, 38 34, 33 38 C29 40, 25 33, 24 27 Z" fill="#F5E3E3" stroke="#B59A6D" stroke-width="0.7" />
+        <line x1="24" y1="16" x2="24" y2="33" stroke="#83693E" stroke-width="1.3" stroke-linecap="round" />
+        <path d="M24 16 C22 12, 19 10, 17 10 M24 16 C26 12, 29 10, 31 10" stroke="#83693E" stroke-width="0.85" fill="none" stroke-linecap="round" />
+      </g>
+
+      <!-- Minimalist Christian Cross Emblem -->
+      <g id="christianCross">
+        <path d="M12 2.5V21.5M6.5 8.5H17.5" stroke="#83693E" stroke-width="1.75" stroke-linecap="round" />
+        <circle cx="12" cy="8.5" r="1.4" fill="#83693E" />
+      </g>
+    </defs>
+  </svg>
+
+  <!-- ====================================================================== -->
+  <!-- AMBIENT FIXED BACKGROUND LAYER: SUBTLE INTERTWINED WEDDING RINGS       -->
+  <!-- ====================================================================== -->
+  <div class="ambient-wedding-bg" aria-hidden="true">
+    <svg class="ambient-rings-mark ambient-rings-tl" viewBox="0 0 164 120"><use href="#intertwinedRingsArt" /></svg>
+    <svg class="ambient-rings-mark ambient-rings-mr" viewBox="0 0 164 120"><use href="#intertwinedRingsArt" /></svg>
+    <svg class="ambient-rings-mark ambient-rings-bl" viewBox="0 0 164 120"><use href="#intertwinedRingsArt" /></svg>
+  </div>
+
+  <!-- ====================================================================== -->
+  <!-- FOREGROUND MARGIN-LANED FLOATING PETALS CANVAS                         -->
+  <!-- ====================================================================== -->
+  <canvas id="petalCanvas" aria-hidden="true"></canvas>
+
+  <!-- ====================================================================== -->
+  <!-- 1. GRAND SPLIT-LINEN ENVELOPE CURTAIN (FIRST PAGE)                     -->
+  <!-- ====================================================================== -->
+  <div id="welcomeCurtain" role="dialog" aria-modal="true" aria-labelledby="curtainTeaserTitle">
+    <!-- Left Linen Panel: Damask Arch, Intertwined Rings Watermark & Butterflies -->
+    <div class="curtain-panel curtain-panel-left" aria-hidden="true">
+      <div class="curtain-panel-line"></div>
+      <svg class="curtain-panel-decor" viewBox="0 0 400 900" preserveAspectRatio="xMidYMid slice">
+        <path d="M36 860 L36 220 C36 90, 160 36, 360 36" stroke="#B59A6D" stroke-width="1.2" fill="none" opacity="0.28" />
+        <path d="M54 840 L54 234 C54 116, 166 56, 360 56" stroke="#B59A6D" stroke-width="0.9" stroke-dasharray="4 6" fill="none" opacity="0.24" />
+        <g transform="translate(80 410) scale(1.3)" opacity="0.16"><use href="#intertwinedRingsArt" /></g>
+        <g transform="translate(88 245) rotate(-18) scale(1.05)" opacity="0.26"><use href="#delicateButterfly" /></g>
+        <g transform="translate(150 660) rotate(14) scale(0.85)" opacity="0.22"><use href="#delicateButterfly" /></g>
+      </svg>
+    </div>
+
+    <!-- Right Linen Panel: Mirrored Damask Arch, Rings Watermark & Butterflies -->
+    <div class="curtain-panel curtain-panel-right" aria-hidden="true">
+      <div class="curtain-panel-line"></div>
+      <svg class="curtain-panel-decor" viewBox="0 0 400 900" preserveAspectRatio="xMidYMid slice">
+        <path d="M364 860 L364 220 C364 90, 240 36, 40 36" stroke="#B59A6D" stroke-width="1.2" fill="none" opacity="0.28" />
+        <path d="M346 840 L346 234 C346 116, 234 56, 40 56" stroke="#B59A6D" stroke-width="0.9" stroke-dasharray="4 6" fill="none" opacity="0.24" />
+        <g transform="translate(130 410) scale(1.3)" opacity="0.16"><use href="#intertwinedRingsArt" /></g>
+        <g transform="translate(248 240) rotate(16) scale(1.05)" opacity="0.26"><use href="#delicateButterfly" /></g>
+        <g transform="translate(190 650) rotate(-16) scale(0.85)" opacity="0.22"><use href="#delicateButterfly" /></g>
+      </svg>
+    </div>
+
+    <!-- Draping Top Floral & Eucalyptus Garland across Curtain -->
+    <svg class="curtain-top-garland" viewBox="0 0 800 105" aria-hidden="true">
+      <use href="#drapingFloralGarland" />
+    </svg>
+
+    <!-- Corner Rose & Eucalyptus Bouquets on Curtain -->
+    <div class="curtain-corner-wrap" aria-hidden="true">
+      <svg class="floral-corner curtain-corner-tl floral-sway" viewBox="0 0 180 180">
+        <use href="#floralCornerBouquet" />
+      </svg>
+      <svg class="floral-corner curtain-corner-tr floral-sway-rev" viewBox="0 0 180 180">
+        <g transform="translate(180,0) scale(-1,1)"><use href="#floralCornerBouquet" /></g>
+      </svg>
+      <svg class="floral-corner curtain-corner-bl floral-sway-bottom" viewBox="0 0 180 180">
+        <g transform="translate(0,180) scale(1,-1)"><use href="#floralCornerBouquet" /></g>
+      </svg>
+      <svg class="floral-corner curtain-corner-br floral-sway-bottom-rev" viewBox="0 0 180 180">
+        <g transform="translate(180,180) scale(-1,-1)"><use href="#floralCornerBouquet" /></g>
+      </svg>
+    </div>
+
+    <!-- Drifting Margin Petals on Entry Curtain -->
+    <svg class="curtain-drift-petal" style="top:16%; left:8%; width:22px; animation-delay:0s;" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 2 C18 7, 19 16, 12 22 C5 16, 6 7, 12 2 Z" fill="#D8A7A7" opacity="0.72" />
+    </svg>
+    <svg class="curtain-drift-petal" style="top:24%; right:10%; width:20px; animation-delay:2.1s;" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 2 C18 7, 19 16, 12 22 C5 16, 6 7, 12 2 Z" fill="#677B62" opacity="0.58" />
+    </svg>
+    <svg class="curtain-drift-petal" style="top:58%; left:7%; width:18px; animation-delay:3.8s;" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 2 C18 7, 19 16, 12 22 C5 16, 6 7, 12 2 Z" fill="#F6DFD2" opacity="0.88" />
+    </svg>
+    <svg class="curtain-drift-petal" style="top:52%; right:8%; width:20px; animation-delay:1.2s;" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 2 C18 7, 19 16, 12 22 C5 16, 6 7, 12 2 Z" fill="#D8A7A7" opacity="0.68" />
+    </svg>
+
+    <!-- Grand Redesigned Center Tile (NO P&T Monogram — Christian Cross + Rings & Floral Crest) -->
+    <div class="curtain-center-wrap">
+      <div class="curtain-arch-frame" aria-hidden="true"></div>
+
+      <svg class="ornate-corner ornate-tl" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+      <svg class="ornate-corner ornate-tr" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+      <svg class="ornate-corner ornate-bl" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+      <svg class="ornate-corner ornate-br" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+
+      <!-- Subtle Static Florals, Rings & Butterfly inside Curtain Tile -->
+      <div class="tile-static-art" aria-hidden="true">
+        <svg class="static-rings-watermark" style="top:34%; left:50%; transform:translateX(-50%); width:210px; opacity:0.10;" viewBox="0 0 164 120"><use href="#intertwinedRingsArt" /></svg>
+        <svg class="static-blossom" style="top:-8px; right:-8px; width:92px;" viewBox="0 0 100 100"><use href="#softPastelCluster" /></svg>
+        <svg class="static-blossom" style="bottom:-10px; left:-10px; width:96px; transform:rotate(180deg);" viewBox="0 0 100 100"><use href="#softPastelCluster" /></svg>
+        <svg class="static-butterfly" style="top:54px; left:24px; width:34px; transform:rotate(-16deg);" viewBox="0 0 48 48"><use href="#delicateButterfly" /></svg>
+      </div>
+
+      <!-- Gold Christian Cross & Intertwined Rings / Floral Crest -->
+      <div class="curtain-crest" aria-hidden="true">
+        <div class="curtain-crest-medallion">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+            <use href="#christianCross" />
+          </svg>
+        </div>
+        <svg class="curtain-crest-sprig" width="118" height="24" viewBox="0 0 118 24" fill="none">
+          <path d="M6 15 C24 15, 38 9, 59 9 C80 9, 94 15, 112 15" stroke="#B59A6D" stroke-width="1.15" stroke-linecap="round" />
+          <ellipse cx="28" cy="12" rx="6.5" ry="2.5" transform="rotate(-14 28 12)" fill="#677B62" opacity="0.68" />
+          <ellipse cx="90" cy="12" rx="6.5" ry="2.5" transform="rotate(14 90 12)" fill="#677B62" opacity="0.68" />
+          <!-- Miniature Intertwined Gold Rings Centerpiece -->
+          <circle cx="55.5" cy="11" r="5" stroke="#83693E" stroke-width="1.25" fill="#FAF8F5" />
+          <circle cx="62.5" cy="11" r="5" stroke="#B59A6D" stroke-width="1.25" fill="none" />
+        </svg>
+      </div>
+
+      <div class="eyebrow-label" style="position:relative; z-index:2;">Wedding Invitation</div>
+      <h2 id="curtainTeaserTitle" class="curtain-teaser-title" data-slot="shortPair">Pavan &amp; Twinkle</h2>
+
+      <div class="curtain-dates">
+        <span>11 &amp; 12 Feb 2027</span>
+        <span style="color:var(--gold);">&bull;</span>
+        <span>Hyderabad &amp; Karimnagar</span>
+      </div>
+
+      <div>
+        <button type="button" id="openInvitationBtn" class="open-invite-btn">
+          <span>Open Invitation</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14"></path>
+            <path d="m12 5 7 7-7 7"></path>
+          </svg>
+        </button>
+      </div>
+
+      <p class="curtain-music-note">Tap to open &amp; play gentle music</p>
+    </div>
+  </div>
+
+  <!-- ====================================================================== -->
+  <!-- 2. STICKY TOP HEADER                                                   -->
+  <!-- ====================================================================== -->
+  <header class="sticky-header">
+    <div class="header-inner">
+      <a href="#top" id="monogramTrigger" class="brand-monogram" aria-label="Back to top">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span data-slot="monogram">P &amp; T</span>
+      </a>
+
+      <div class="header-right">
+        <span class="header-date-pill">11 &amp; 12 Feb 2027</span>
+        <button type="button" id="openHostModalBtn" class="host-share-btn" aria-haspopup="dialog">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="18" cy="5" r="3"></circle>
+            <circle cx="6" cy="12" r="3"></circle>
+            <circle cx="18" cy="19" r="3"></circle>
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+          </svg>
+          <span>Host Share</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Gracefully Draped Floral & Eucalyptus Garland Framing Top of Main Page -->
+  <div class="page-top-garland-wrap" aria-hidden="true">
+    <svg viewBox="0 0 800 105">
+      <use href="#drapingFloralGarland" />
+    </svg>
+  </div>
+
+  <!-- ====================================================================== -->
+  <!-- MAIN INVITATION CONTENT                                                -->
+  <!-- ====================================================================== -->
+  <main id="top" class="page-main">
+
+    <!-- 3. HERO SECTION WITH TWO CEREMONY PILLS ABOVE LIVE COUNTDOWN -->
+    <section id="hero" class="invite-section reveal-section is-visible" style="padding-top:10px;">
+      <div class="hero-card grand-tile">
+        <svg class="ornate-corner ornate-tl" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+        <svg class="ornate-corner ornate-tr" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+        <svg class="ornate-corner ornate-bl" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+        <svg class="ornate-corner ornate-br" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+
+        <!-- Subtle Static Pastels, Butterflies & Intertwined Wedding Rings Watermark -->
+        <div class="tile-static-art" aria-hidden="true">
+          <svg class="static-rings-watermark" style="top:92px; left:50%; transform:translateX(-50%); width:230px; opacity:0.11;" viewBox="0 0 164 120"><use href="#intertwinedRingsArt" /></svg>
+          <svg class="static-butterfly" style="top:96px; left:10%; width:38px; transform:rotate(-18deg);" viewBox="0 0 48 48"><use href="#delicateButterfly" /></svg>
+          <svg class="static-butterfly" style="top:140px; right:9%; width:32px; transform:rotate(22deg);" viewBox="0 0 48 48"><use href="#delicateButterfly" /></svg>
+          <svg class="static-blossom" style="top:46%; left:-18px; width:96px;" viewBox="0 0 100 100"><use href="#softPastelCluster" /></svg>
+          <svg class="static-blossom" style="top:44%; right:-18px; width:96px; transform:scaleX(-1);" viewBox="0 0 100 100"><use href="#softPastelCluster" /></svg>
+        </div>
+
+        <!-- GPU-Composited Parallax Corner Bouquets -->
+        <div class="parallax-wrap hero-corner-tl" data-parallax="0.04" aria-hidden="true">
+          <svg class="floral-sway" viewBox="0 0 180 180"><use href="#floralCornerBouquet" /></svg>
+        </div>
+        <div class="parallax-wrap hero-corner-tr" data-parallax="0.04" aria-hidden="true">
+          <svg class="floral-sway-rev" viewBox="0 0 180 180"><g transform="translate(180,0) scale(-1,1)"><use href="#floralCornerBouquet" /></g></svg>
+        </div>
+        <div class="parallax-wrap hero-corner-bl" data-parallax="-0.03" aria-hidden="true">
+          <svg class="floral-sway-bottom" viewBox="0 0 180 180"><g transform="translate(0,180) scale(1,-1)"><use href="#floralCornerBouquet" /></g></svg>
+        </div>
+        <div class="parallax-wrap hero-corner-br" data-parallax="-0.03" aria-hidden="true">
+          <svg class="floral-sway-bottom-rev" viewBox="0 0 180 180"><g transform="translate(180,180) scale(-1,-1)"><use href="#floralCornerBouquet" /></g></svg>
+        </div>
+
+        <div class="section-content">
+          <div class="cross-emblem" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <use href="#christianCross" />
+            </svg>
+          </div>
+
+          <div class="eyebrow-label">With the Grace of God</div>
+
+          <h1 class="hero-title">
+            <span data-slot="primaryName">Kandi Pavan Kumar</span>
+            <span class="hero-amp">&amp;</span>
+            <span data-slot="secondaryName">Oragala Twinkle Yadav</span>
+          </h1>
+
+          <p class="hero-lead">
+            Joyfully invite you to celebrate our wedding and bless our new beginning.
+          </p>
+
+          <div class="gold-divider" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+              <use href="#christianCross" />
+            </svg>
+          </div>
+
+          <blockquote class="hero-scripture">
+            &ldquo;Therefore what God has joined together, let no one separate.&rdquo;
+            <span class="hero-scripture-ref">Mark 10:9</span>
+          </blockquote>
+
+          <!-- Two-Pill Ceremony Strip Explicitly Naming Wedding & Reception ABOVE Countdown -->
+          <div class="hero-glance-strip" aria-label="Wedding and Reception dates and cities">
+            <a href="#schedule" class="glance-pill">
+              <span class="glance-pill-dot" aria-hidden="true"></span>
+              <span><span class="glance-pill-ceremony">Wedding</span> &bull; 11 Feb &bull; Hyderabad</span>
+            </a>
+            <a href="#schedule" class="glance-pill">
+              <span class="glance-pill-dot is-sage" aria-hidden="true"></span>
+              <span><span class="glance-pill-ceremony is-sage">Reception</span> &bull; 12 Feb &bull; Karimnagar</span>
+            </a>
+          </div>
+
+          <!-- Ornate Double-Gold Bordered Live Countdown Box -->
+          <div class="countdown-box grand-tile grand-tile-ivory" aria-live="polite">
+            <svg class="ornate-corner is-sm ornate-tl" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+            <svg class="ornate-corner is-sm ornate-tr" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+            <svg class="ornate-corner is-sm ornate-bl" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+            <svg class="ornate-corner is-sm ornate-br" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+            <div class="tile-static-art" aria-hidden="true">
+              <svg class="static-blossom" style="top:-16px; left:-14px; width:74px; opacity:0.14;" viewBox="0 0 100 100"><use href="#softPastelCluster" /></svg>
+              <svg class="static-butterfly" style="bottom:6px; right:10px; width:28px; opacity:0.16; transform:rotate(-12deg);" viewBox="0 0 48 48"><use href="#delicateButterfly" /></svg>
+            </div>
+
+            <div id="countdownHeading" class="countdown-heading">Counting down to Holy Matrimony</div>
+            <div id="countdownGrid" class="countdown-grid">
+              <div class="countdown-cell">
+                <span id="cdDays" class="countdown-num">00</span>
+                <span class="countdown-unit">Days</span>
+              </div>
+              <div class="countdown-cell">
+                <span id="cdHours" class="countdown-num">00</span>
+                <span class="countdown-unit">Hours</span>
+              </div>
+              <div class="countdown-cell">
+                <span id="cdMins" class="countdown-num">00</span>
+                <span class="countdown-unit">Mins</span>
+              </div>
+              <div class="countdown-cell">
+                <span id="cdSecs" class="countdown-num">00</span>
+                <span class="countdown-unit">Secs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Soft Decorative Floral Garland Divider -->
+    <div class="section-garland-divider" aria-hidden="true">
+      <svg viewBox="0 0 440 48"><use href="#sectionGarlandDivider" /></svg>
+    </div>
+
+    <!-- 4. GRAND, CONCISE & SCANNABLE SCHEDULE SECTION (HEADERS ABOVE EACH CARD) -->
+    <section id="schedule" class="invite-section reveal-section">
+      <div class="parallax-wrap margin-vine-left" data-parallax="0.05" aria-hidden="true">
+        <svg class="floral-sway" viewBox="0 0 70 290"><use href="#floralMarginVine" /></svg>
+      </div>
+      <div class="parallax-wrap margin-vine-right" data-parallax="-0.05" aria-hidden="true">
+        <svg class="floral-sway-rev" viewBox="0 0 70 290"><g transform="translate(70,0) scale(-1,1)"><use href="#floralMarginVine" /></g></svg>
+      </div>
+
+      <div class="section-content">
+        <div class="section-header">
+          <div class="eyebrow-label">Celebration Schedule</div>
+          <h2 class="section-title">When &amp; Where</h2>
+          <p class="section-subtitle">Tap a date to save to calendar, or tap a venue for Google Maps.</p>
+        </div>
+
+        <div class="schedule-grid">
+          <!-- COLUMN 1: THE WEDDING (DAY 1 • HYDERABAD) -->
+          <div class="event-column">
+            <!-- Grand Ceremonial Header Crowning Wedding Card -->
+            <div class="ceremony-crown-header">
+              <span class="ceremony-eyebrow">Day 1 &bull; Hyderabad</span>
+              <h3 class="ceremony-grand-title">The Wedding</h3>
+              <div class="ceremony-filigree-underline" aria-hidden="true">
+                <svg viewBox="0 0 210 22" fill="none">
+                  <path d="M8 11 H78 M132 11 H202" stroke="#B59A6D" stroke-width="1.15" stroke-linecap="round" opacity="0.82" />
+                  <circle cx="84" cy="11" r="1.8" fill="#B59A6D" />
+                  <circle cx="126" cy="11" r="1.8" fill="#B59A6D" />
+                  <!-- Intertwined Wedding Rings Filigree Ornament -->
+                  <circle cx="100.5" cy="11" r="6.5" stroke="#83693E" stroke-width="1.4" />
+                  <circle cx="109.5" cy="11" r="6.5" stroke="#B59A6D" stroke-width="1.4" />
+                  <polygon points="105,1.5 107.2,4.2 105,6.8 102.8,4.2" fill="#B59A6D" />
+                </svg>
+              </div>
+            </div>
+
+            <article class="event-card event-card-wedding grand-tile">
+              <div class="event-top-bar" aria-hidden="true"></div>
+              <svg class="ornate-corner is-sm ornate-tl" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+              <svg class="ornate-corner is-sm ornate-tr" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+              <svg class="ornate-corner is-sm ornate-bl" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+              <svg class="ornate-corner is-sm ornate-br" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+
+              <!-- Contextual Low-Opacity Wedding Backdrop: Sanctuary Arch, Intertwined Rings & Unity Candles -->
+              <svg class="tile-backdrop-scene" viewBox="0 0 360 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <radialGradient id="sanctuaryGlow" cx="50%" cy="25%" r="65%">
+                  <stop offset="0%" stop-color="#F4EDE0" stop-opacity="0.95" />
+                  <stop offset="68%" stop-color="#F6DFD2" stop-opacity="0.35" />
+                  <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+                </radialGradient>
+                <rect width="360" height="360" fill="url(#sanctuaryGlow)" />
+                <path d="M40 350 L40 148 C40 76, 112 24, 180 14 C248 24, 320 76, 320 148 L320 350" stroke="#B59A6D" stroke-width="2" fill="none" opacity="0.62" />
+                <path d="M58 350 L58 156 C58 92, 122 44, 180 34 C238 44, 302 92, 302 156 L302 350" stroke="#B59A6D" stroke-width="1.1" stroke-dasharray="5 5" fill="none" opacity="0.48" />
+                <!-- Intertwined Wedding Rings Watermark -->
+                <g transform="translate(212 224) scale(0.84)" opacity="0.62">
+                  <use href="#intertwinedRingsArt" />
+                </g>
+                <!-- Glowing Unity Candles -->
+                <g transform="translate(36 226)" opacity="0.58">
+                  <rect x="10" y="28" width="12" height="38" rx="2" stroke="#B59A6D" stroke-width="1.5" fill="#FAF8F5" />
+                  <rect x="28" y="18" width="14" height="48" rx="2" stroke="#B59A6D" stroke-width="1.5" fill="#FAF8F5" />
+                  <path d="M16 24 C13 20, 16 15, 16 15 C16 15, 19 20, 16 24 Z" fill="#D8A7A7" />
+                  <path d="M35 14 C32 9, 35 4, 35 4 C35 4, 38 9, 35 14 Z" fill="#B59A6D" />
+                </g>
+              </svg>
+
+              <div class="tile-static-art" aria-hidden="true">
+                <svg class="static-blossom" style="top:-14px; right:-14px; width:82px;" viewBox="0 0 100 100"><use href="#softPastelCluster" /></svg>
+                <svg class="static-butterfly" style="bottom:62px; right:12px; width:28px; transform:rotate(-15deg);" viewBox="0 0 48 48"><use href="#delicateButterfly" /></svg>
+              </div>
+
+              <div class="event-card-inner">
+                <!-- Clickable Date & Time Tile -> Calendar Modal -->
+                <button
+                  type="button"
+                  class="action-tile"
+                  data-calendar-event="wedding"
+                  aria-label="Add Wedding on Thu, 11 Feb 2027 at 11:00 AM to Calendar"
+                >
+                  <span class="tile-icon" aria-hidden="true">
+                    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                      <line x1="16" y1="2" x2="16" y2="6"></line>
+                      <line x1="8" y1="2" x2="8" y2="6"></line>
+                      <line x1="3" y1="10" x2="21" y2="10"></line>
+                      <line x1="12" y1="14" x2="12" y2="18"></line>
+                      <line x1="10" y1="16" x2="14" y2="16"></line>
+                    </svg>
+                  </span>
+                  <span class="tile-body">
+                    <span class="meta-primary">Thu, 11 Feb 2027</span>
+                    <span class="meta-note">11:00 AM (Seated 10:45 AM)</span>
+                  </span>
+                  <span class="tile-chip">Add to Calendar &rsaquo;</span>
+                </button>
+
+                <!-- Clickable Location Tile -> Google Maps -->
+                <a
+                  href="https://maps.app.goo.gl/yYFjJq9xHwWuAnBG7?g_st=ac"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="action-tile is-map-tile"
+                  aria-label="Open MB Bethel Church, Hyderabad in Google Maps"
+                >
+                  <span class="tile-icon" aria-hidden="true">
+                    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                  </span>
+                  <span class="tile-body">
+                    <span class="meta-primary">MB Bethel Church</span>
+                    <span class="meta-note">Golconda X Roads, Hyderabad</span>
+                  </span>
+                  <span class="tile-chip">Maps &nearr;</span>
+                </a>
+
+                <div class="location-subbar">
+                  <button
+                    type="button"
+                    class="copy-addr-btn"
+                    data-copy-address="Mennonite Brethren Bethel Church, Golconda X Roads, Zamistanpur, Hyderabad"
+                    aria-label="Copy Hyderabad church full address"
+                  >
+                    <svg width="13.5" height="13.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                    <span>Copy Address</span>
+                  </button>
+                </div>
+
+                <!-- Compact Single-Row Meal Note -->
+                <div class="meal-strip">
+                  <span class="meal-strip-icon" aria-hidden="true">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path>
+                      <path d="M7 2v20"></path>
+                      <path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path>
+                    </svg>
+                  </span>
+                  <span>
+                    <span id="weddingLunchNote">Fellowship Lunch follows nearby (venue TBA)</span>
+                    <a id="weddingLunchMapLink" href="#" target="_blank" rel="noopener noreferrer" class="lunch-map-inline" style="display:none;">Map &nearr;</a>
+                  </span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- COLUMN 2: THE RECEPTION (DAY 2 • KARIMNAGAR) -->
+          <div class="event-column">
+            <!-- Grand Ceremonial Header Crowning Reception Card -->
+            <div class="ceremony-crown-header">
+              <span class="ceremony-eyebrow is-sage">Day 2 &bull; Karimnagar</span>
+              <h3 class="ceremony-grand-title">The Reception</h3>
+              <div class="ceremony-filigree-underline" aria-hidden="true">
+                <svg viewBox="0 0 210 22" fill="none">
+                  <path d="M8 11 H80 M130 11 H202" stroke="#B59A6D" stroke-width="1.15" stroke-linecap="round" opacity="0.82" />
+                  <circle cx="86" cy="11" r="1.8" fill="#B59A6D" />
+                  <circle cx="124" cy="11" r="1.8" fill="#B59A6D" />
+                  <!-- Festive Gold Diamond & Botanical Filigree Ornament -->
+                  <path d="M105 3 L107.6 8.4 L113 11 L107.6 13.6 L105 19 L102.4 13.6 L97 11 L102.4 8.4 Z" fill="#B59A6D" opacity="0.92" />
+                  <circle cx="94" cy="11" r="1.3" fill="#677B62" />
+                  <circle cx="116" cy="11" r="1.3" fill="#677B62" />
+                </svg>
+              </div>
+            </div>
+
+            <article class="event-card event-card-reception grand-tile">
+              <div class="event-top-bar" aria-hidden="true"></div>
+              <svg class="ornate-corner is-sm ornate-tl" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+              <svg class="ornate-corner is-sm ornate-tr" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+              <svg class="ornate-corner is-sm ornate-bl" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+              <svg class="ornate-corner is-sm ornate-br" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+
+              <!-- Contextual Low-Opacity Reception Backdrop: Banquet Chandelier, Glowing Lanterns/Candles & Garland -->
+              <svg class="tile-backdrop-scene" viewBox="0 0 360 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <radialGradient id="banquetGlow" cx="50%" cy="22%" r="68%">
+                  <stop offset="0%" stop-color="#F6DFD2" stop-opacity="0.92" />
+                  <stop offset="66%" stop-color="#F5E3E3" stop-opacity="0.42" />
+                  <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+                </radialGradient>
+                <rect width="360" height="360" fill="url(#banquetGlow)" />
+                <!-- Draped Banquet String Lights & Floral Garland Accent -->
+                <path d="M0 32 Q90 80 180 44 Q270 80 360 32" stroke="#B59A6D" stroke-width="1.35" fill="none" opacity="0.65" />
+                <path d="M0 54 Q90 100 180 64 Q270 100 360 54" stroke="#B59A6D" stroke-width="0.9" fill="none" opacity="0.45" />
+                <circle cx="56" cy="54" r="6" fill="#F4EDE0" stroke="#B59A6D" stroke-width="1" opacity="0.72" />
+                <circle cx="118" cy="66" r="8" fill="#F6DFD2" stroke="#B59A6D" stroke-width="1" opacity="0.65" />
+                <circle cx="242" cy="66" r="8" fill="#F6DFD2" stroke="#B59A6D" stroke-width="1" opacity="0.65" />
+                <circle cx="304" cy="54" r="6" fill="#F4EDE0" stroke="#B59A6D" stroke-width="1" opacity="0.72" />
+                <!-- Banquet Chandelier Silhouette -->
+                <g transform="translate(180 12)" stroke="#B59A6D" fill="none" opacity="0.60">
+                  <line x1="0" y1="0" x2="0" y2="28" stroke-width="1.4" />
+                  <path d="M-34 38 Q0 54 34 38" stroke-width="1.35" />
+                  <path d="M-20 50 Q0 62 20 50" stroke-width="1.1" />
+                  <circle cx="-32" cy="34" r="2.8" fill="#B59A6D" />
+                  <circle cx="0" cy="42" r="3.2" fill="#D8A7A7" />
+                  <circle cx="32" cy="34" r="2.8" fill="#B59A6D" />
+                </g>
+                <!-- Glowing Lantern & Celebration Candles -->
+                <g transform="translate(274 226)" opacity="0.58">
+                  <rect x="8" y="24" width="12" height="36" rx="2" stroke="#B59A6D" stroke-width="1.4" fill="#FAF8F5" />
+                  <rect x="26" y="16" width="14" height="44" rx="2" stroke="#B59A6D" stroke-width="1.4" fill="#FAF8F5" />
+                  <path d="M14 20 C11 16, 14 11, 14 11 C14 11, 17 16, 14 20 Z" fill="#B59A6D" />
+                  <path d="M33 12 C30 8, 33 3, 33 3 C33 3, 36 8, 33 12 Z" fill="#D8A7A7" />
+                </g>
+              </svg>
+
+              <div class="tile-static-art" aria-hidden="true">
+                <svg class="static-blossom" style="top:-14px; left:-14px; width:82px; transform:scaleX(-1);" viewBox="0 0 100 100"><use href="#softPastelCluster" /></svg>
+                <svg class="static-butterfly" style="bottom:64px; left:14px; width:28px; transform:rotate(18deg);" viewBox="0 0 48 48"><use href="#delicateButterfly" /></svg>
+              </div>
+
+              <div class="event-card-inner">
+                <!-- Clickable Date & Time Tile -> Calendar Modal -->
+                <button
+                  type="button"
+                  class="action-tile"
+                  data-calendar-event="reception"
+                  aria-label="Add Reception on Fri, 12 Feb 2027 at 11:00 AM to Calendar"
+                >
+                  <span class="tile-icon" aria-hidden="true">
+                    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                      <line x1="16" y1="2" x2="16" y2="6"></line>
+                      <line x1="8" y1="2" x2="8" y2="6"></line>
+                      <line x1="3" y1="10" x2="21" y2="10"></line>
+                      <line x1="12" y1="14" x2="12" y2="18"></line>
+                      <line x1="10" y1="16" x2="14" y2="16"></line>
+                    </svg>
+                  </span>
+                  <span class="tile-body">
+                    <span class="meta-primary">Fri, 12 Feb 2027</span>
+                    <span class="meta-note">11:00 AM onwards</span>
+                  </span>
+                  <span class="tile-chip">Add to Calendar &rsaquo;</span>
+                </button>
+
+                <!-- Clickable Location Tile -> Google Maps -->
+                <a
+                  href="https://maps.app.goo.gl/EaS7psJhNyTDz65f9"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="action-tile is-map-tile"
+                  aria-label="Open S.V.R AC Banquet Hall, Karimnagar in Google Maps"
+                >
+                  <span class="tile-icon" aria-hidden="true">
+                    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                  </span>
+                  <span class="tile-body">
+                    <span class="meta-primary">S.V.R AC Banquet Hall</span>
+                    <span class="meta-note">Theegalaguttapally, Karimnagar</span>
+                  </span>
+                  <span class="tile-chip">Maps &nearr;</span>
+                </a>
+
+                <div class="location-subbar">
+                  <button
+                    type="button"
+                    class="copy-addr-btn"
+                    data-copy-address="S.V.R AC Banquet Hall, Opp. Bharat Petrol Pump, Theegalaguttapally, Karimnagar"
+                    aria-label="Copy Karimnagar banquet hall full address"
+                  >
+                    <svg width="13.5" height="13.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                    <span>Copy Address</span>
+                  </button>
+                </div>
+
+                <!-- Compact Single-Row Meal & Parking Note -->
+                <div class="meal-strip">
+                  <span class="meal-strip-icon" aria-hidden="true">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path>
+                      <path d="M7 2v20"></path>
+                      <path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path>
+                    </svg>
+                  </span>
+                  <span>Lunch follows at venue &bull; On-site parking</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- 5. "GOOD TO KNOW" STRIP (ATTIRE + TRAVEL NOTE + NEED HELP) -->
+        <div class="good-to-know-card grand-tile">
+          <svg class="ornate-corner is-sm ornate-tl" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+          <svg class="ornate-corner is-sm ornate-tr" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+          <svg class="ornate-corner is-sm ornate-bl" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+          <svg class="ornate-corner is-sm ornate-br" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+          <div class="tile-static-art" aria-hidden="true">
+            <svg class="static-blossom" style="bottom:-22px; right:-12px; width:84px;" viewBox="0 0 100 100"><use href="#softPastelCluster" /></svg>
+            <svg class="static-butterfly" style="top:12px; right:34%; width:28px; transform:rotate(14deg);" viewBox="0 0 48 48"><use href="#delicateButterfly" /></svg>
+          </div>
+
+          <div class="gtk-grid">
+            <!-- Block 1: Attire -->
+            <div class="gtk-block">
+              <span class="gtk-icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"></path>
+                </svg>
+              </span>
+              <div>
+                <h3 class="gtk-title">Attire</h3>
+                <p class="gtk-body">
+                  Modest daytime festive attire—pastels, silk sarees, kurtas, or suits.
+                </p>
+              </div>
+            </div>
+
+            <!-- Block 2: Travel Note -->
+            <div class="gtk-block gtk-divider">
+              <span class="gtk-icon gold-tint" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"></path>
+                  <circle cx="7" cy="17" r="2"></circle>
+                  <path d="M9 17h6"></path>
+                  <circle cx="17" cy="17" r="2"></circle>
+                </svg>
+              </span>
+              <div>
+                <h3 class="gtk-title">Travel Note</h3>
+                <p class="gtk-body">
+                  Karimnagar is ~3&ndash;3.5 hrs from Hyderabad by road; contact us for route or stay help.
+                </p>
+              </div>
+            </div>
+
+            <!-- Block 3: Need Help? -->
+            <div class="gtk-block gtk-divider">
+              <span class="gtk-icon sage-tint" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </span>
+              <div>
+                <h3 class="gtk-title">Need Help?</h3>
+                <p class="gtk-body">
+                  Contact <strong data-slot="coordName">[Groom Coordinator Name]</strong>.
+                </p>
+                <div class="coord-actions">
+                  <a id="coordCallLink" href="tel:+919999999991" class="chip-btn"><span>Call</span></a>
+                  <a id="coordWaHelpLink" href="#" target="_blank" rel="noopener noreferrer" class="chip-btn is-wa"><span>WhatsApp</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Soft Decorative Floral Garland Divider -->
+    <div class="section-garland-divider" aria-hidden="true">
+      <svg viewBox="0 0 440 48"><use href="#sectionGarlandDivider" /></svg>
+    </div>
+
+    <!-- 6. UNIFIED WHATSAPP-DIRECT SMART RSVP (DEFAULT COUNTS = 0) -->
+    <section id="rsvp" class="invite-section reveal-section" style="padding-top:16px;">
+      <div class="parallax-wrap margin-vine-left" data-parallax="0.04" aria-hidden="true">
+        <svg class="floral-sway" viewBox="0 0 70 290"><use href="#floralMarginVine" /></svg>
+      </div>
+      <div class="parallax-wrap margin-vine-right" data-parallax="-0.04" aria-hidden="true">
+        <svg class="floral-sway-rev" viewBox="0 0 70 290"><g transform="translate(70,0) scale(-1,1)"><use href="#floralMarginVine" /></g></svg>
+      </div>
+
+      <div class="section-content">
+        <div class="section-header">
+          <div class="eyebrow-label">Kindly Respond</div>
+          <h2 class="section-title">Confirm Your Presence</h2>
+          <p class="section-subtitle">Share your household headcount via WhatsApp.</p>
+        </div>
+
+        <div class="rsvp-card grand-tile">
+          <svg class="ornate-corner ornate-tl" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+          <svg class="ornate-corner ornate-tr" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+          <svg class="ornate-corner ornate-bl" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+          <svg class="ornate-corner ornate-br" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+
+          <div class="tile-static-art" aria-hidden="true">
+            <svg class="static-blossom" style="top:-14px; right:-10px; width:96px;" viewBox="0 0 100 100"><use href="#softPastelCluster" /></svg>
+            <svg class="static-blossom" style="bottom:-14px; left:-10px; width:96px; transform:rotate(180deg);" viewBox="0 0 100 100"><use href="#softPastelCluster" /></svg>
+            <svg class="static-butterfly" style="top:22px; left:26px; width:30px; transform:rotate(-16deg);" viewBox="0 0 48 48"><use href="#delicateButterfly" /></svg>
+          </div>
+
+          <div class="rsvp-inner">
+            <form id="rsvpForm" novalidate>
+              <div class="field-group">
+                <label for="guestName" class="field-label">Full Name / Family Name *</label>
+                <input
+                  id="guestName"
+                  name="guestName"
+                  type="text"
+                  class="field-input"
+                  placeholder="e.g., Mr. & Mrs. Samuel Rao"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+
+              <div class="field-group" style="margin-top:16px;">
+                <span class="field-label">Will you be able to join us?</span>
+                <div class="attendance-toggle" role="group" aria-label="Attendance selection">
+                  <button type="button" id="attendYesBtn" class="toggle-option is-active" aria-pressed="true">
+                    <span>&#10003;</span>
+                    <span>Joyfully Attending</span>
+                  </button>
+                  <button type="button" id="attendNoBtn" class="toggle-option is-decline" aria-pressed="false">
+                    <span>&times;</span>
+                    <span>Unable to Attend</span>
+                  </button>
+                </div>
+              </div>
+
+              <div id="eventCountersPanel" class="counters-panel">
+                <div class="helper-note">
+                  One message per household is enough &mdash; select guest count for the day(s) you plan to attend.
+                </div>
+
+                <div class="counter-row">
+                  <div>
+                    <span class="counter-info-title">Wedding &amp; Lunch</span>
+                    <span class="counter-info-sub">Thu, 11 Feb 2027 &bull; Hyderabad</span>
+                  </div>
+                  <div class="stepper-controls">
+                    <button type="button" class="stepper-btn" data-step-event="wedding" data-step-delta="-1" aria-label="Decrease Wedding guest count">&minus;</button>
+                    <span id="countWedding" class="stepper-value">0</span>
+                    <button type="button" class="stepper-btn" data-step-event="wedding" data-step-delta="1" aria-label="Increase Wedding guest count">+</button>
+                  </div>
+                </div>
+
+                <div class="counter-row">
+                  <div>
+                    <span class="counter-info-title">Reception &amp; Lunch</span>
+                    <span class="counter-info-sub">Fri, 12 Feb 2027 &bull; Karimnagar</span>
+                  </div>
+                  <div class="stepper-controls">
+                    <button type="button" class="stepper-btn" data-step-event="reception" data-step-delta="-1" aria-label="Decrease Reception guest count">&minus;</button>
+                    <span id="countReception" class="stepper-value">0</span>
+                    <button type="button" class="stepper-btn" data-step-event="reception" data-step-delta="1" aria-label="Increase Reception guest count">+</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="field-group" style="margin-top:16px;">
+                <label for="guestMessage" class="field-label">Blessings or Note (Optional)</label>
+                <textarea
+                  id="guestMessage"
+                  name="guestMessage"
+                  class="field-textarea"
+                  placeholder="Share a warm wish or prayer..."
+                ></textarea>
+              </div>
+
+              <div id="formErrorMsg" class="form-error-msg" role="alert"></div>
+
+              <button type="submit" id="rsvpSubmitBtn" class="rsvp-submit-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+                <span>Confirm on WhatsApp</span>
+              </button>
+
+              <p class="rsvp-routing-hint">
+                Sends directly to <strong data-slot="coordName">[Groom Coordinator Name]</strong> (<span data-slot="sideLabel">Groom Side</span>).
+              </p>
+            </form>
+
+            <!-- Warm Confirmation State after WhatsApp Launches -->
+            <div id="rsvpConfirmation" class="rsvp-confirmation" aria-live="polite">
+              <div class="confirm-badge" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </div>
+              <h3 class="font-serif" style="font-size:32px; line-height:1.15;">Ready to Send on WhatsApp</h3>
+              <p id="confirmSubtitle" style="margin-top:8px; color:var(--text-secondary);">
+                Tap <strong>Send</strong> inside WhatsApp to complete your RSVP.
+              </p>
+              <div id="confirmSummary" class="confirm-summary"></div>
+              <div class="confirm-btn-row">
+                <a id="reopenWaBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary" style="background:var(--wa-green); border-color:var(--wa-green);">
+                  <span>Open WhatsApp Again</span>
+                </a>
+                <button type="button" id="copyRsvpMsgBtn" class="btn-secondary">
+                  <span>Copy Message</span>
+                </button>
+                <button type="button" id="editRsvpBtn" class="btn-secondary">
+                  <span>Edit</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Soft Decorative Floral Garland Divider -->
+    <div class="section-garland-divider" aria-hidden="true">
+      <svg viewBox="0 0 440 48"><use href="#sectionGarlandDivider" /></svg>
+    </div>
+
+    <!-- 7. FOOTER (CORNER FLORAL BOUQUETS + SUBTLE RINGS & GARLAND ACCENTS) -->
+    <footer class="invite-footer grand-tile reveal-section">
+      <svg class="ornate-corner ornate-tl" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+      <svg class="ornate-corner ornate-tr" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+      <svg class="ornate-corner ornate-bl" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+      <svg class="ornate-corner ornate-br" viewBox="0 0 36 36" aria-hidden="true"><use href="#goldFiligreeCorner" /></svg>
+
+      <div class="tile-static-art" aria-hidden="true">
+        <svg class="static-rings-watermark" style="top:14px; left:50%; transform:translateX(-50%); width:190px; opacity:0.10;" viewBox="0 0 164 120"><use href="#intertwinedRingsArt" /></svg>
+        <svg class="static-butterfly" style="top:18px; right:18%; width:30px; transform:rotate(14deg);" viewBox="0 0 48 48"><use href="#delicateButterfly" /></svg>
+        <svg class="static-butterfly" style="top:22px; left:18%; width:26px; transform:rotate(-18deg);" viewBox="0 0 48 48"><use href="#delicateButterfly" /></svg>
+      </div>
+
+      <svg class="floral-corner footer-corner-bl floral-sway-bottom" viewBox="0 0 180 180" aria-hidden="true">
+        <g transform="translate(0,180) scale(1,-1)"><use href="#floralCornerBouquet" /></g>
+      </svg>
+      <svg class="floral-corner footer-corner-br floral-sway-bottom-rev" viewBox="0 0 180 180" aria-hidden="true">
+        <g transform="translate(180,180) scale(-1,-1)"><use href="#floralCornerBouquet" /></g>
+      </svg>
+
+      <div class="section-content">
+        <div class="footer-rings-emblem" aria-hidden="true">
+          <svg width="56" height="40" viewBox="0 0 164 120">
+            <use href="#intertwinedRingsArt" />
+          </svg>
+        </div>
+        <div class="eyebrow-label">With Love &amp; Prayers</div>
+        <h2 class="footer-names" data-slot="shortPair">Pavan &amp; Twinkle</h2>
+        <p class="footer-blessing">
+          Thank you for your love, presence, and blessings.
+        </p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ====================================================================== -->
+  <!-- SINGLE UNIFIED STICKY BOTTOM DOCK (SCHEDULE | RSVP | MUSIC TOGGLE)     -->
+  <!-- ====================================================================== -->
+  <nav class="sticky-bottom-nav" aria-label="Quick navigation and music controls">
+    <a href="#schedule" id="navScheduleLink" class="bottom-nav-link is-active">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+        <line x1="16" y1="2" x2="16" y2="6"></line>
+        <line x1="8" y1="2" x2="8" y2="6"></line>
+        <line x1="3" y1="10" x2="21" y2="10"></line>
+      </svg>
+      <span>Schedule</span>
+    </a>
+
+    <a href="#rsvp" id="navRsvpLink" class="bottom-nav-link">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20 6 9 17l-5-5"></path>
+      </svg>
+      <span>RSVP</span>
+    </a>
+
+    <span class="dock-divider" aria-hidden="true"></span>
+
+    <button type="button" id="musicToggleBtn" class="dock-music-btn" aria-pressed="false" aria-label="Toggle wedding music">
+      <span id="musicBars" class="music-bars is-hidden" aria-hidden="true">
+        <span class="music-bar"></span>
+        <span class="music-bar"></span>
+        <span class="music-bar"></span>
+      </span>
+      <svg id="musicIconPaused" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M9 18V5l12-2v13"></path>
+        <circle cx="6" cy="18" r="3"></circle>
+        <circle cx="18" cy="16" r="3"></circle>
+      </svg>
+      <span id="musicToggleLabel" class="dock-music-label">Music</span>
+    </button>
+  </nav>
+
+  <!-- ====================================================================== -->
+  <!-- ADD TO CALENDAR MODAL (GOOGLE CALENDAR + .ICS DOWNLOAD)                -->
+  <!-- ====================================================================== -->
+  <div id="calendarModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="calendarModalTitle">
+    <div class="modal-dialog compact">
+      <div class="modal-header">
+        <div>
+          <div class="eyebrow-label" style="font-size:12px;">Save the Date</div>
+          <h3 id="calendarModalTitle" class="font-serif" style="font-size:26px; margin-top:2px;">Add to Calendar</h3>
+        </div>
+        <button type="button" class="modal-close-btn" data-close-modal="calendarModal" aria-label="Close calendar dialog">&times;</button>
+      </div>
+
+      <p id="calendarEventSummary" style="margin:0 0 18px; font-size:15px; color:var(--text-secondary);"></p>
+
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <a id="googleCalLink" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary">
+          <span>Open in Google Calendar</span>
+        </a>
+        <button type="button" id="downloadIcsBtn" class="btn-secondary">
+          <span>Download Calendar File (.ics for Apple / Outlook)</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================================================================== -->
+  <!-- HOST-ONLY SHARE DRAWER (OPEN VIA ?host=true OR TRIPLE-TAP MONOGRAM)    -->
+  <!-- ====================================================================== -->
+  <div id="hostModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="hostModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <div class="eyebrow-label" style="font-size:12px;">Host Share Controls</div>
+          <h3 id="hostModalTitle" class="font-serif" style="font-size:28px; margin-top:2px;">Family Side Links</h3>
+        </div>
+        <button type="button" class="modal-close-btn" data-close-modal="hostModal" aria-label="Close host share drawer">&times;</button>
+      </div>
+
+      <div id="placeholderReminder" class="host-config-banner" style="margin-bottom:16px; display:none;">
+        <strong>Quick Host Reminder:</strong> Coordinator WhatsApp numbers are currently set to placeholders. Update <code>INVITE_CONFIG</code> at the top of the <code>&lt;script&gt;</code> block before sharing.
+      </div>
+
+      <div class="share-card">
+        <div class="share-card-head">
+          <div>
+            <strong style="font-size:16px;">Groom Side Link</strong>
+            <div style="font-size:13.5px; color:var(--text-muted);">
+              Kandi Pavan Kumar &amp; Oragala Twinkle Yadav &bull; RSVP to <span id="hostGroomCoord"></span>
+            </div>
+          </div>
+          <button type="button" class="btn-sm" id="previewGroomBtn">Preview</button>
+        </div>
+        <div id="groomShareUrl" class="share-url-box"></div>
+        <div class="share-btn-row">
+          <button type="button" class="btn-sm is-sage" id="copyGroomUrlBtn">Copy Link</button>
+          <button type="button" class="btn-sm is-whatsapp" id="waGroomBtn">Share on WhatsApp</button>
+        </div>
+      </div>
+
+      <div class="share-card" style="margin-bottom:6px;">
+        <div class="share-card-head">
+          <div>
+            <strong style="font-size:16px;">Bride Side Link</strong>
+            <div style="font-size:13.5px; color:var(--text-muted);">
+              Oragala Twinkle Yadav &amp; Kandi Pavan Kumar &bull; RSVP to <span id="hostBrideCoord"></span>
+            </div>
+          </div>
+          <button type="button" class="btn-sm" id="previewBrideBtn">Preview</button>
+        </div>
+        <div id="brideShareUrl" class="share-url-box"></div>
+        <div class="share-btn-row">
+          <button type="button" class="btn-sm is-sage" id="copyBrideUrlBtn">Copy Link</button>
+          <button type="button" class="btn-sm is-whatsapp" id="waBrideBtn">Share on WhatsApp</button>
+        </div>
+      </div>
+
+      <p style="font-size:12.5px; color:var(--text-muted); margin-top:12px;">
+        Tip: Guests never see this drawer. Open it anytime by adding <code>?host=true</code> to the URL or tapping the top-left monogram 3 times.
+      </p>
+    </div>
+  </div>
+
+  <!-- TOAST MESSAGE BOX -->
+  <div id="toastBox" role="status" aria-live="polite"></div>
+
+  <!-- ====================================================================== -->
+  <!-- SELF-CONTAINED APPLICATION SCRIPT                                      -->
+  <!-- ====================================================================== -->
+  <script>
+    (function () {
+      "use strict";
+
+      /* =====================================================================
+         1. QUICK-EDIT HOST CONFIGURATION (EDIT ALL PLACEHOLDERS HERE!)
+         ===================================================================== */
+      const INVITE_CONFIG = {
+        coordinators: {
+          groom: {
+            name: "[Groom Coordinator Name]",
+            // Country code + 10-digit WhatsApp number with NO '+' or spaces (e.g., "919848012345")
+            whatsappNumber: "919999999991",
+            displayPhone: "+91 99999 99991",
+          },
+          bride: {
+            name: "[Bride Coordinator Name]",
+            // Country code + 10-digit WhatsApp number with NO '+' or spaces (e.g., "919848054321")
+            whatsappNumber: "919999999992",
+            displayPhone: "+91 99999 99992",
+          },
+        },
+        weddingDayLunch: {
+          // Once finalized, fill venueName & mapUrl below — the invitation updates automatically!
+          venueName: "",
+          mapUrl: "",
+          pendingNote: "Fellowship Lunch follows nearby (venue TBA)",
+        },
+        // Optional: Paste a direct MP3/M4A instrumental URL here. Leave blank to use the built-in harp/piano music.
+        customAudioUrl: "",
+      };
+
+      const SIDE_CONFIG = {
+        groom: {
+          sideKey: "groom",
+          label: "Groom Side",
+          primaryName: "Kandi Pavan Kumar",
+          secondaryName: "Oragala Twinkle Yadav",
+          monogram: "P & T",
+          shortPair: "Pavan & Twinkle",
+          pageTitle: "Kandi Pavan Kumar & Oragala Twinkle Yadav — Wedding Invitation",
+        },
+        bride: {
+          sideKey: "bride",
+          label: "Bride Side",
+          primaryName: "Oragala Twinkle Yadav",
+          secondaryName: "Kandi Pavan Kumar",
+          monogram: "T & P",
+          shortPair: "Twinkle & Pavan",
+          pageTitle: "Oragala Twinkle Yadav & Kandi Pavan Kumar — Wedding Invitation",
+        },
+      };
+
+      const EVENTS = {
+        wedding: {
+          id: "wedding",
+          shortTitle: "The Wedding",
+          fullTitle: "Pavan & Twinkle — Wedding Ceremony (Holy Matrimony)",
+          dateDisplay: "Thu, 11 Feb 2027 • 11:00 AM",
+          venue: "Mennonite Brethren Bethel Church, Golconda X Roads, Zamistanpur, Hyderabad",
+          mapUrl: "https://maps.app.goo.gl/yYFjJq9xHwWuAnBG7?g_st=ac",
+          isoStart: "2027-02-11T11:00:00+05:30",
+          utcStart: "20270211T053000Z",
+          utcEnd: "20270211T083000Z",
+          icsFilename: "Pavan_Twinkle_Wedding_11Feb2027.ics",
+          description: "Holy Matrimony of Kandi Pavan Kumar & Oragala Twinkle Yadav. Seated by 10:45 AM. Fellowship lunch follows nearby. Map: https://maps.app.goo.gl/yYFjJq9xHwWuAnBG7?g_st=ac",
+        },
+        reception: {
+          id: "reception",
+          shortTitle: "The Reception",
+          fullTitle: "Pavan & Twinkle — Reception & Lunch",
+          dateDisplay: "Fri, 12 Feb 2027 • 11:00 AM",
+          venue: "S.V.R AC Banquet Hall, Opp. Bharat Petrol Pump, Theegalaguttapally, Karimnagar",
+          mapUrl: "https://maps.app.goo.gl/EaS7psJhNyTDz65f9",
+          isoStart: "2027-02-12T11:00:00+05:30",
+          utcStart: "20270212T053000Z",
+          utcEnd: "20270212T090000Z",
+          icsFilename: "Pavan_Twinkle_Reception_12Feb2027.ics",
+          description: "Reception & Celebratory Lunch for Kandi Pavan Kumar & Oragala Twinkle Yadav. Map: https://maps.app.goo.gl/EaS7psJhNyTDz65f9",
+        },
+      };
+
+      const state = {
+        activeSide: "groom",
+        isHostMode: false,
+        curtainOpened: false,
+        isAttending: true,
+        counts: { wedding: 0, reception: 0 }, // Default 0 prevents accidental double-headcount
+        selectedCalendarEvent: "wedding",
+        lastRsvpText: "",
+        lastRsvpUrl: "",
+        lastFocusedElement: null,
+      };
+
+      /* =====================================================================
+         2. UTILITIES (TOAST, SAFE CLIPBOARD, MODAL SCROLL LOCK & FOCUS)
+         ===================================================================== */
+      let toastTimer = null;
+      function showToast(message) {
+        const box = document.getElementById("toastBox");
+        if (!box) return;
+        box.textContent = message;
+        box.classList.add("is-visible");
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          box.classList.remove("is-visible");
+        }, 2800);
+      }
+
+      function copyTextSafely(text) {
+        try {
+          const textarea = document.createElement("textarea");
+          textarea.value = text;
+          textarea.setAttribute("readonly", "");
+          textarea.style.position = "fixed";
+          textarea.style.left = "-9999px";
+          document.body.appendChild(textarea);
+          textarea.select();
+          textarea.setSelectionRange(0, text.length);
+          const ok = document.execCommand("copy");
+          document.body.removeChild(textarea);
+          if (ok) return true;
+        } catch (err) {}
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text);
+            return true;
+          }
+        } catch (err) {}
+        return false;
+      }
+
+      function openModalById(modalId) {
+        const modal = document.getElementById(modalId);
+        if (!modal) return;
+        state.lastFocusedElement = document.activeElement;
+        modal.classList.add("is-open");
+        document.body.classList.add("modal-open");
+        const closeBtn = modal.querySelector(".modal-close-btn");
+        if (closeBtn) closeBtn.focus();
+      }
+
+      function closeModalById(modalId) {
+        const modal = document.getElementById(modalId);
+        if (!modal) return;
+        modal.classList.remove("is-open");
+        const anyOpen = document.querySelector(".modal-backdrop.is-open");
+        if (!anyOpen) {
+          document.body.classList.remove("modal-open");
+          if (state.lastFocusedElement && typeof state.lastFocusedElement.focus === "function") {
+            state.lastFocusedElement.focus();
+            state.lastFocusedElement = null;
+          }
+        }
+      }
+
+      /* =====================================================================
+         3. FAMILY SIDE ROUTING & LUNCH CONFIGURATION
+         ===================================================================== */
+      function detectUrlParams() {
+        try {
+          const params = new URLSearchParams(window.location.search);
+          const rawSide = (params.get("side") || "").trim().toLowerCase();
+          const rawHost = (params.get("host") || "").trim().toLowerCase();
+          return {
+            side: rawSide === "bride" ? "bride" : "groom",
+            host: rawHost === "true" || rawHost === "1",
+          };
+        } catch (err) {
+          return { side: "groom", host: false };
+        }
+      }
+
+      function getActiveCoordinator() {
+        return INVITE_CONFIG.coordinators[state.activeSide] || INVITE_CONFIG.coordinators.groom;
+      }
+
+      function buildShareUrl(sideKey) {
+        try {
+          const base = window.location.href.split("?")[0].split("#")[0];
+          if (base && (base.startsWith("http://") || base.startsWith("https://"))) {
+            return base + "?side=" + sideKey;
+          }
+        } catch (err) {}
+        return "https://your-wedding-link.vercel.app/?side=" + sideKey;
+      }
+
+      function buildWhatsAppInviteMessage(sideKey) {
+        const cfg = SIDE_CONFIG[sideKey] || SIDE_CONFIG.groom;
+        const link = buildShareUrl(sideKey);
+        return (
+          "With God's grace, we invite you to celebrate the Wedding & Reception of " +
+          cfg.shortPair + ".\n\n" +
+          "Wedding: Thu, 11 Feb 2027 • 11:00 AM (Hyderabad)\n" +
+          "Reception: Fri, 12 Feb 2027 • 11:00 AM (Karimnagar)\n\n" +
+          "Schedule, maps & RSVP:\n" + link
+        );
+      }
+
+      function applyWeddingLunchConfig() {
+        const lunchCfg = INVITE_CONFIG.weddingDayLunch;
+        const noteEl = document.getElementById("weddingLunchNote");
+        const mapLinkEl = document.getElementById("weddingLunchMapLink");
+        if (!noteEl) return;
+
+        if (lunchCfg.venueName && lunchCfg.venueName.trim()) {
+          noteEl.textContent = "Fellowship Lunch at " + lunchCfg.venueName.trim();
+          if (mapLinkEl && lunchCfg.mapUrl && lunchCfg.mapUrl.trim()) {
+            mapLinkEl.href = lunchCfg.mapUrl.trim();
+            mapLinkEl.style.display = "inline-flex";
+          }
+        } else {
+          noteEl.textContent = lunchCfg.pendingNote;
+          if (mapLinkEl) mapLinkEl.style.display = "none";
+        }
+      }
+
+      function applyFamilySide(sideKey, updateHistory) {
+        const normalized = sideKey === "bride" ? "bride" : "groom";
+        state.activeSide = normalized;
+        const cfg = SIDE_CONFIG[normalized];
+        const coord = getActiveCoordinator();
+
+        document.title = cfg.pageTitle;
+        document.querySelectorAll('[data-slot="primaryName"]').forEach(function (el) { el.textContent = cfg.primaryName; });
+        document.querySelectorAll('[data-slot="secondaryName"]').forEach(function (el) { el.textContent = cfg.secondaryName; });
+        document.querySelectorAll('[data-slot="monogram"]').forEach(function (el) { el.textContent = cfg.monogram; });
+        document.querySelectorAll('[data-slot="shortPair"]').forEach(function (el) { el.textContent = cfg.shortPair; });
+        document.querySelectorAll('[data-slot="coordName"]').forEach(function (el) { el.textContent = coord.name; });
+        document.querySelectorAll('[data-slot="sideLabel"]').forEach(function (el) { el.textContent = cfg.label; });
+
+        const callLink = document.getElementById("coordCallLink");
+        const waHelpLink = document.getElementById("coordWaHelpLink");
+        const cleanDigits = String(coord.whatsappNumber || "").replace(/\D/g, "");
+
+        if (callLink) callLink.href = "tel:+" + cleanDigits;
+        if (waHelpLink) {
+          const helpMsg = "Hello " + coord.name + ", I have a question regarding " + cfg.shortPair + "'s wedding.";
+          waHelpLink.href = "https://wa.me/" + cleanDigits + "?text=" + encodeURIComponent(helpMsg);
+        }
+
+        const groomUrlEl = document.getElementById("groomShareUrl");
+        const brideUrlEl = document.getElementById("brideShareUrl");
+        const hostGroomCoord = document.getElementById("hostGroomCoord");
+        const hostBrideCoord = document.getElementById("hostBrideCoord");
+        const placeholderBanner = document.getElementById("placeholderReminder");
+
+        if (groomUrlEl) groomUrlEl.textContent = buildShareUrl("groom");
+        if (brideUrlEl) brideUrlEl.textContent = buildShareUrl("bride");
+        if (hostGroomCoord) {
+          hostGroomCoord.textContent = INVITE_CONFIG.coordinators.groom.name + " (" + INVITE_CONFIG.coordinators.groom.displayPhone + ")";
+        }
+        if (hostBrideCoord) {
+          hostBrideCoord.textContent = INVITE_CONFIG.coordinators.bride.name + " (" + INVITE_CONFIG.coordinators.bride.displayPhone + ")";
+        }
+        if (placeholderBanner) {
+          const hasPlaceholder =
+            INVITE_CONFIG.coordinators.groom.whatsappNumber === "919999999991" ||
+            INVITE_CONFIG.coordinators.bride.whatsappNumber === "919999999992";
+          placeholderBanner.style.display = hasPlaceholder ? "block" : "none";
+        }
+
+        if (updateHistory) {
+          try {
+            const url = new URL(window.location.href);
+            url.searchParams.set("side", normalized);
+            window.history.replaceState({}, "", url.toString());
+          } catch (err) {}
+        }
+      }
+
+      /* =====================================================================
+         4. WEDDING MUSIC ENGINE (AUTO-PAUSE ON TAB SWITCH + SYNTH FALLBACK)
+         ===================================================================== */
+      const musicEngine = (function () {
+        let htmlAudio = null;
+        let usingExternalAudio = false;
+        let audioCtx = null;
+        let masterGain = null;
+        let isPlaying = false;
+        let pausedByVisibility = false;
+        let stepTimer = null;
+        let stepIndex = 0;
+
+        const PROGRESSION = [
+          { bass: 146.83, notes: [293.66, 369.99, 440.00, 587.33] },
+          { bass: 110.00, notes: [220.00, 277.18, 329.63, 440.00] },
+          { bass: 123.47, notes: [246.94, 293.66, 369.99, 493.88] },
+          { bass: 92.50,  notes: [185.00, 220.00, 277.18, 369.99] },
+          { bass: 98.00,  notes: [196.00, 246.94, 293.66, 392.00] },
+          { bass: 146.83, notes: [293.66, 369.99, 440.00, 587.33] },
+          { bass: 98.00,  notes: [196.00, 246.94, 293.66, 392.00] },
+          { bass: 110.00, notes: [220.00, 277.18, 329.63, 440.00] },
+        ];
+
+        function ensureContext() {
+          try {
+            const Ctx = window.AudioContext || window.webkitAudioContext;
+            if (!Ctx) return false;
+            if (!audioCtx) {
+              audioCtx = new Ctx();
+              masterGain = audioCtx.createGain();
+              masterGain.gain.setValueAtTime(0.0001, audioCtx.currentTime);
+              masterGain.connect(audioCtx.destination);
+            }
+            return true;
+          } catch (err) {
+            return false;
+          }
+        }
+
+        function playHarpPluck(freq, time, duration, volume) {
+          if (!audioCtx || !masterGain) return;
+          try {
+            const osc = audioCtx.createOscillator();
+            const overtone = audioCtx.createOscillator();
+            const overtoneGain = audioCtx.createGain();
+            const env = audioCtx.createGain();
+
+            osc.type = "triangle";
+            osc.frequency.setValueAtTime(freq, time);
+            overtone.type = "sine";
+            overtone.frequency.setValueAtTime(freq * 2, time);
+            overtoneGain.gain.setValueAtTime(0.14, time);
+
+            env.gain.setValueAtTime(0.0001, time);
+            env.gain.linearRampToValueAtTime(volume, time + 0.045);
+            env.gain.exponentialRampToValueAtTime(0.0001, time + duration);
+
+            osc.connect(env);
+            overtone.connect(overtoneGain);
+            overtoneGain.connect(env);
+            env.connect(masterGain);
+
+            osc.start(time);
+            overtone.start(time);
+            osc.stop(time + duration + 0.06);
+            overtone.stop(time + duration + 0.06);
+          } catch (err) {}
+        }
+
+        function playSoftPad(freq, time, duration) {
+          if (!audioCtx || !masterGain) return;
+          try {
+            const osc = audioCtx.createOscillator();
+            const env = audioCtx.createGain();
+            osc.type = "sine";
+            osc.frequency.setValueAtTime(freq, time);
+
+            env.gain.setValueAtTime(0.0001, time);
+            env.gain.linearRampToValueAtTime(0.045, time + 0.65);
+            env.gain.exponentialRampToValueAtTime(0.0001, time + duration);
+
+            osc.connect(env);
+            env.connect(masterGain);
+            osc.start(time);
+            osc.stop(time + duration + 0.08);
+          } catch (err) {}
+        }
+
+        function scheduleStep() {
+          if (!isPlaying || !audioCtx || usingExternalAudio) return;
+          const barIdx = Math.floor(stepIndex / 4) % PROGRESSION.length;
+          const beatInBar = stepIndex % 4;
+          const chord = PROGRESSION[barIdx];
+          const now = audioCtx.currentTime;
+
+          if (beatInBar === 0) playSoftPad(chord.bass, now, 3.6);
+          playHarpPluck(chord.notes[beatInBar], now, 2.2, beatInBar === 0 ? 0.072 : 0.055);
+          if (beatInBar === 2) playHarpPluck(chord.notes[3] * 1.5, now + 0.02, 2.3, 0.026);
+          stepIndex += 1;
+        }
+
+        function syncUI() {
+          const btn = document.getElementById("musicToggleBtn");
+          const bars = document.getElementById("musicBars");
+          const pausedIcon = document.getElementById("musicIconPaused");
+          const label = document.getElementById("musicToggleLabel");
+          if (!btn || !bars || !pausedIcon || !label) return;
+
+          btn.setAttribute("aria-pressed", String(isPlaying));
+          if (isPlaying) {
+            bars.classList.remove("is-hidden");
+            pausedIcon.style.display = "none";
+            label.textContent = "On";
+          } else {
+            bars.classList.add("is-hidden");
+            pausedIcon.style.display = "inline-block";
+            label.textContent = "Music";
+          }
+        }
+
+        function startSynth() {
+          usingExternalAudio = false;
+          if (!ensureContext()) return;
+          if (audioCtx.state === "suspended" && typeof audioCtx.resume === "function") {
+            audioCtx.resume().catch(function () {});
+          }
+          if (isPlaying) return;
+          isPlaying = true;
+          masterGain.gain.cancelScheduledValues(audioCtx.currentTime);
+          masterGain.gain.setTargetAtTime(0.68, audioCtx.currentTime, 0.25);
+
+          scheduleStep();
+          stepTimer = setInterval(scheduleStep, 860);
+          syncUI();
+        }
+
+        function start() {
+          if (isPlaying) return;
+          pausedByVisibility = false;
+          const customUrl = (INVITE_CONFIG.customAudioUrl || "").trim();
+          if (customUrl) {
+            try {
+              if (!htmlAudio) {
+                htmlAudio = new Audio(customUrl);
+                htmlAudio.loop = true;
+                htmlAudio.volume = 0.35;
+              }
+              const playPromise = htmlAudio.play();
+              if (playPromise && typeof playPromise.then === "function") {
+                playPromise
+                  .then(function () {
+                    usingExternalAudio = true;
+                    isPlaying = true;
+                    syncUI();
+                  })
+                  .catch(function () { startSynth(); });
+                return;
+              }
+              usingExternalAudio = true;
+              isPlaying = true;
+              syncUI();
+              return;
+            } catch (err) {}
+          }
+          startSynth();
+        }
+
+        function pause(isAuto) {
+          if (!isAuto) pausedByVisibility = false;
+          isPlaying = false;
+          if (htmlAudio && usingExternalAudio) {
+            try { htmlAudio.pause(); } catch (err) {}
+          }
+          if (stepTimer) {
+            clearInterval(stepTimer);
+            stepTimer = null;
+          }
+          try {
+            if (audioCtx && masterGain) {
+              masterGain.gain.cancelScheduledValues(audioCtx.currentTime);
+              masterGain.gain.setTargetAtTime(0.0001, audioCtx.currentTime, 0.16);
+            }
+          } catch (err) {}
+          syncUI();
+        }
+
+        function toggle() {
+          if (isPlaying) pause(false);
+          else start();
+        }
+
+        // Auto-pause cleanly when user switches apps/tabs, and resume on return
+        document.addEventListener("visibilitychange", function () {
+          if (document.hidden) {
+            if (isPlaying) {
+              pausedByVisibility = true;
+              pause(true);
+            }
+          } else if (pausedByVisibility) {
+            pausedByVisibility = false;
+            start();
+          }
+        });
+
+        return { start: start, pause: pause, toggle: toggle, syncUI: syncUI };
+      })();
+
+      /* =====================================================================
+         5. SEQUENCED CURTAIN REVEAL (TILE FADE -> CURTAIN ROLL -> DISPLAY NONE)
+         ===================================================================== */
+      function hideCurtainImmediately() {
+        const curtain = document.getElementById("welcomeCurtain");
+        if (curtain) {
+          curtain.style.display = "none";
+          curtain.setAttribute("aria-hidden", "true");
+        }
+        document.body.classList.remove("curtain-locked");
+        state.curtainOpened = true;
+      }
+
+      function shouldBypassCurtain() {
+        try {
+          if (window.sessionStorage && sessionStorage.getItem("invite_opened") === "1") {
+            return true;
+          }
+        } catch (err) {}
+        const hash = (window.location.hash || "").toLowerCase();
+        return hash === "#schedule" || hash === "#rsvp";
+      }
+
+      function openInvitation() {
+        if (state.curtainOpened) return;
+        state.curtainOpened = true;
+
+        try {
+          if (window.sessionStorage) sessionStorage.setItem("invite_opened", "1");
+        } catch (err) {}
+
+        try {
+          musicEngine.start();
+        } catch (err) {}
+
+        const curtain = document.getElementById("welcomeCurtain");
+        if (!curtain) {
+          document.body.classList.remove("curtain-locked");
+          return;
+        }
+
+        // Phase 1: Fade out & gently scale down center tile (~380ms)
+        curtain.classList.add("is-fading-tile");
+
+        // Phase 2: Slide left & right linen curtain panels apart (~920ms)
+        setTimeout(function () {
+          curtain.classList.add("is-sliding");
+          document.body.classList.remove("curtain-locked");
+          const hero = document.getElementById("hero");
+          if (hero) hero.classList.add("is-visible");
+
+          // Phase 3: Remove curtain from GPU compositing once slide finishes
+          setTimeout(function () {
+            curtain.style.display = "none";
+            curtain.setAttribute("aria-hidden", "true");
+          }, 980);
+        }, 380);
+      }
+
+      /* =====================================================================
+         6. FOREGROUND PETAL CANVAS (REDUCED-MOTION & OFF-SCREEN PAUSE)
+         ===================================================================== */
+      function initPetalCanvas() {
+        const prefersReduced =
+          window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        if (prefersReduced) return;
+
+        const canvas = document.getElementById("petalCanvas");
+        if (!canvas || !canvas.getContext) return;
+        const ctx = canvas.getContext("2d");
+        if (!ctx) return;
+
+        let width = window.innerWidth;
+        let height = window.innerHeight;
+        let dpr = Math.min(window.devicePixelRatio || 1, 2);
+        let particles = [];
+        let rafId = null;
+
+        const PALETTE = {
+          blush: ["#D8A7A7", "#EBCACA", "#F6DFD2", "#F5E3E3"],
+          cream: ["#FAF8F5", "#F4EDE0", "#F7EAE3"],
+          sage: ["#677B62", "#8CA086", "#A3B49D"],
+        };
+
+        function pickMarginLanedX(w) {
+          const marginWidth = w < 640 ? w * 0.14 : Math.max(w * 0.18, (w - 780) / 2);
+          const r = Math.random();
+          if (r < 0.44) return Math.random() * marginWidth;
+          if (r < 0.88) return w - Math.random() * marginWidth;
+          return marginWidth + Math.random() * Math.max(40, w - marginWidth * 2);
+        }
+
+        function createParticle(startAnywhereY) {
+          const typeRoll = Math.random();
+          let kind = "rosePetal";
+          let color = PALETTE.blush[Math.floor(Math.random() * PALETTE.blush.length)];
+          let size = 6.5 + Math.random() * 6;
+
+          if (typeRoll > 0.78) {
+            kind = "leaf";
+            color = PALETTE.sage[Math.floor(Math.random() * PALETTE.sage.length)];
+            size = 6 + Math.random() * 5.5;
+          } else if (typeRoll > 0.62) {
+            kind = "blossom";
+            color = Math.random() > 0.45 ? "#EBCACA" : "#F6DFD2";
+            size = 5 + Math.random() * 3.8;
+          } else if (typeRoll > 0.45) {
+            kind = "creamPetal";
+            color = PALETTE.cream[Math.floor(Math.random() * PALETTE.cream.length)];
+            size = 6 + Math.random() * 5;
+          }
+
+          return {
+            x: pickMarginLanedX(width),
+            y: startAnywhereY ? Math.random() * height : -20 - Math.random() * 80,
+            kind: kind,
+            color: color,
+            size: size,
+            speedY: 0.42 + Math.random() * 0.65,
+            swayAmp: 0.28 + Math.random() * 0.62,
+            swaySpeed: 0.008 + Math.random() * 0.013,
+            phase: Math.random() * Math.PI * 2,
+            rot: Math.random() * Math.PI * 2,
+            rotSpeed: (Math.random() - 0.5) * 0.02,
+            baseOpacity: 0.52 + Math.random() * 0.32,
+          };
+        }
+
+        function resizeCanvas() {
+          width = window.innerWidth;
+          height = window.innerHeight;
+          dpr = Math.min(window.devicePixelRatio || 1, 2);
+          canvas.width = Math.floor(width * dpr);
+          canvas.height = Math.floor(height * dpr);
+          canvas.style.width = width + "px";
+          canvas.style.height = height + "px";
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+          const targetCount = width < 640 ? 24 : 38;
+          if (particles.length === 0) {
+            for (let i = 0; i < targetCount; i++) particles.push(createParticle(true));
+          } else if (particles.length < targetCount) {
+            while (particles.length < targetCount) particles.push(createParticle(true));
+          } else if (particles.length > targetCount) {
+            particles.length = targetCount;
+          }
+        }
+
+        function computeReadableAlpha(p) {
+          const centerHalf = Math.min(360, width * 0.36);
+          const distFromCenter = Math.abs(p.x - width / 2);
+          if (distFromCenter < centerHalf) return Math.min(p.baseOpacity, 0.22);
+          return p.baseOpacity;
+        }
+
+        function drawParticle(p) {
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          ctx.rotate(p.rot);
+          ctx.globalAlpha = computeReadableAlpha(p);
+
+          if (p.kind === "blossom") {
+            ctx.fillStyle = p.color;
+            for (let i = 0; i < 5; i++) {
+              ctx.save();
+              ctx.rotate((i * Math.PI * 2) / 5);
+              ctx.beginPath();
+              ctx.ellipse(0, -p.size * 0.62, p.size * 0.42, p.size * 0.62, 0, 0, Math.PI * 2);
+              ctx.fill();
+              ctx.restore();
+            }
+            ctx.fillStyle = "#B59A6D";
+            ctx.beginPath();
+            ctx.arc(0, 0, p.size * 0.25, 0, Math.PI * 2);
+            ctx.fill();
+          } else if (p.kind === "leaf") {
+            ctx.fillStyle = p.color;
+            ctx.beginPath();
+            ctx.moveTo(0, -p.size);
+            ctx.quadraticCurveTo(p.size * 0.72, 0, 0, p.size);
+            ctx.quadraticCurveTo(-p.size * 0.72, 0, 0, -p.size);
+            ctx.fill();
+          } else {
+            ctx.fillStyle = p.color;
+            ctx.beginPath();
+            ctx.moveTo(0, -p.size);
+            ctx.bezierCurveTo(p.size * 0.9, -p.size * 0.55, p.size * 0.75, p.size * 0.75, 0, p.size);
+            ctx.bezierCurveTo(-p.size * 0.75, p.size * 0.75, -p.size * 0.9, -p.size * 0.55, 0, -p.size);
+            ctx.fill();
+            if (p.kind === "creamPetal") {
+              ctx.strokeStyle = "rgba(216, 167, 167, 0.45)";
+              ctx.lineWidth = 0.8;
+              ctx.stroke();
+            }
+          }
+          ctx.restore();
+        }
+
+        function tick() {
+          if (document.hidden) {
+            rafId = null;
+            return;
+          }
+          ctx.clearRect(0, 0, width, height);
+          for (let i = 0; i < particles.length; i++) {
+            const p = particles[i];
+            p.phase += p.swaySpeed;
+            p.y += p.speedY;
+            p.x += Math.sin(p.phase) * p.swayAmp;
+            p.rot += p.rotSpeed;
+
+            if (p.y > height + 30) particles[i] = createParticle(false);
+            drawParticle(p);
+          }
+          rafId = window.requestAnimationFrame(tick);
+        }
+
+        function startLoop() {
+          if (!rafId && !document.hidden) {
+            rafId = window.requestAnimationFrame(tick);
+          }
+        }
+
+        document.addEventListener("visibilitychange", function () {
+          if (document.hidden) {
+            if (rafId) {
+              window.cancelAnimationFrame(rafId);
+              rafId = null;
+            }
+          } else {
+            startLoop();
+          }
+        });
+
+        resizeCanvas();
+        window.addEventListener("resize", resizeCanvas);
+        startLoop();
+      }
+
+      /* =====================================================================
+         7. SCROLL REVEAL, GPU-COMPOSITED PARALLAX & BOTTOM DOCK SCROLL-SPY
+         ===================================================================== */
+      function initScrollEffects() {
+        const sections = Array.prototype.slice.call(document.querySelectorAll(".reveal-section"));
+
+        try {
+          if ("IntersectionObserver" in window) {
+            document.body.classList.add("js-animations-ready");
+            const observer = new IntersectionObserver(
+              function (entries) {
+                entries.forEach(function (entry) {
+                  if (entry.isIntersecting) {
+                    entry.target.classList.add("is-visible");
+                    observer.unobserve(entry.target);
+                  }
+                });
+              },
+              { threshold: 0.08, rootMargin: "0px 0px -24px 0px" }
+            );
+
+            sections.forEach(function (sec) {
+              const rect = sec.getBoundingClientRect();
+              if (rect.top < window.innerHeight * 0.95) sec.classList.add("is-visible");
+              else observer.observe(sec);
+            });
+          }
+        } catch (err) {}
+
+        setTimeout(function () {
+          sections.forEach(function (sec) { sec.classList.add("is-visible"); });
+        }, 1200);
+
+        const navSchedule = document.getElementById("navScheduleLink");
+        const navRsvp = document.getElementById("navRsvpLink");
+        const rsvpSec = document.getElementById("rsvp");
+
+        function updateScrollSpy() {
+          if (!navSchedule || !navRsvp || !rsvpSec) return;
+          const rsvpTop = rsvpSec.getBoundingClientRect().top;
+          const isRsvpActive = rsvpTop <= window.innerHeight * 0.45;
+          navSchedule.classList.toggle("is-active", !isRsvpActive);
+          navRsvp.classList.toggle("is-active", isRsvpActive);
+        }
+
+        const prefersReduced =
+          window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        const parallaxNodes = prefersReduced
+          ? []
+          : Array.prototype.slice.call(document.querySelectorAll("[data-parallax]"));
+
+        let rafPending = false;
+        window.addEventListener(
+          "scroll",
+          function () {
+            if (rafPending) return;
+            rafPending = true;
+            window.requestAnimationFrame(function () {
+              const scrollY = window.scrollY || window.pageYOffset || 0;
+              for (let i = 0; i < parallaxNodes.length; i++) {
+                const el = parallaxNodes[i];
+                const speed = parseFloat(el.getAttribute("data-parallax")) || 0;
+                const offset = Math.max(-22, Math.min(22, scrollY * speed));
+                el.style.transform = "translate3d(0, " + offset.toFixed(1) + "px, 0)";
+              }
+              updateScrollSpy();
+              rafPending = false;
+            });
+          },
+          { passive: true }
+        );
+
+        updateScrollSpy();
+      }
+
+      /* =====================================================================
+         8. LIVE COUNTDOWN (WEDDING -> RECEPTION -> CELEBRATED)
+         ===================================================================== */
+      function updateCountdown() {
+        const headingEl = document.getElementById("countdownHeading");
+        const daysEl = document.getElementById("cdDays");
+        const hoursEl = document.getElementById("cdHours");
+        const minsEl = document.getElementById("cdMins");
+        const secsEl = document.getElementById("cdSecs");
+        if (!headingEl || !daysEl) return;
+
+        const now = Date.now();
+        const wedTime = new Date(EVENTS.wedding.isoStart).getTime();
+        const recTime = new Date(EVENTS.reception.isoStart).getTime();
+
+        let targetTime = wedTime;
+        let label = "Counting down to Holy Matrimony";
+
+        if (now >= wedTime && now < recTime) {
+          targetTime = recTime;
+          label = "Counting down to the Reception";
+        } else if (now >= recTime) {
+          headingEl.textContent = "Thank you for celebrating with us!";
+          daysEl.textContent = "00";
+          hoursEl.textContent = "00";
+          minsEl.textContent = "00";
+          secsEl.textContent = "00";
+          return;
+        }
+
+        const diff = Math.max(0, targetTime - now);
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const mins = Math.floor((diff / (1000 * 60)) % 60);
+        const secs = Math.floor((diff / 1000) % 60);
+
+        headingEl.textContent = label;
+        daysEl.textContent = String(days).padStart(2, "0");
+        hoursEl.textContent = String(hours).padStart(2, "0");
+        minsEl.textContent = String(mins).padStart(2, "0");
+        secsEl.textContent = String(secs).padStart(2, "0");
+      }
+
+      /* =====================================================================
+         9. ADD TO CALENDAR (GOOGLE CALENDAR + .ICS DOWNLOAD)
+         ===================================================================== */
+      function openCalendarModal(eventKey) {
+        const ev = EVENTS[eventKey];
+        if (!ev) return;
+        state.selectedCalendarEvent = eventKey;
+
+        const titleEl = document.getElementById("calendarModalTitle");
+        const summaryEl = document.getElementById("calendarEventSummary");
+        const gcalEl = document.getElementById("googleCalLink");
+
+        if (titleEl) titleEl.textContent = ev.shortTitle;
+        if (summaryEl) summaryEl.textContent = ev.dateDisplay + " — " + ev.venue;
+        if (gcalEl) {
+          const params = new URLSearchParams({
+            action: "TEMPLATE",
+            text: ev.fullTitle,
+            dates: ev.utcStart + "/" + ev.utcEnd,
+            location: ev.venue,
+            details: ev.description,
+          });
+          gcalEl.href = "https://calendar.google.com/calendar/render?" + params.toString();
+        }
+
+        openModalById("calendarModal");
+      }
+
+      function downloadSelectedIcs() {
+        const ev = EVENTS[state.selectedCalendarEvent];
+        if (!ev) return;
+        const lines = [
+          "BEGIN:VCALENDAR",
+          "VERSION:2.0",
+          "PRODID:-//Pavan & Twinkle Wedding//EN",
+          "CALSCALE:GREGORIAN",
+          "BEGIN:VEVENT",
+          "UID:" + ev.id + "-pavan-twinkle-2027@wedding.local",
+          "DTSTAMP:" + ev.utcStart,
+          "DTSTART:" + ev.utcStart,
+          "DTEND:" + ev.utcEnd,
+          "SUMMARY:" + ev.fullTitle,
+          "LOCATION:" + ev.venue,
+          "DESCRIPTION:" + ev.description,
+          "END:VEVENT",
+          "END:VCALENDAR",
+        ].join("\r\n");
+
+        try {
+          const blob = new Blob([lines], { type: "text/calendar;charset=utf-8" });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement("a");
+          a.href = url;
+          a.download = ev.icsFilename;
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+          showToast("Calendar file downloaded.");
+        } catch (err) {
+          showToast("Unable to download file—please use Google Calendar above.");
+        }
+      }
+
+      /* =====================================================================
+         10. UNIFIED WHATSAPP-DIRECT RSVP FLOW (DEFAULT COUNTS = 0)
+         ===================================================================== */
+      function setAttendanceMode(attending) {
+        state.isAttending = attending;
+        const yesBtn = document.getElementById("attendYesBtn");
+        const noBtn = document.getElementById("attendNoBtn");
+        const panel = document.getElementById("eventCountersPanel");
+
+        if (yesBtn) {
+          yesBtn.classList.toggle("is-active", attending);
+          yesBtn.setAttribute("aria-pressed", String(attending));
+        }
+        if (noBtn) {
+          noBtn.classList.toggle("is-active", !attending);
+          noBtn.setAttribute("aria-pressed", String(!attending));
+        }
+        if (panel) panel.classList.toggle("is-hidden", !attending);
+      }
+
+      function adjustEventCount(eventKey, delta) {
+        if (eventKey !== "wedding" && eventKey !== "reception") return;
+        const nextVal = Math.max(0, Math.min(20, (state.counts[eventKey] || 0) + delta));
+        state.counts[eventKey] = nextVal;
+
+        const el = document.getElementById(eventKey === "wedding" ? "countWedding" : "countReception");
+        if (el) el.textContent = String(nextVal);
+      }
+
+      function showFormError(msg) {
+        const el = document.getElementById("formErrorMsg");
+        if (!el) return;
+        if (!msg) {
+          el.textContent = "";
+          el.classList.remove("is-visible");
+        } else {
+          el.textContent = msg;
+          el.classList.add("is-visible");
+        }
+      }
+
+      function handleRsvpSubmit(event) {
+        event.preventDefault();
+        showFormError("");
+
+        const nameInput = document.getElementById("guestName");
+        const msgInput = document.getElementById("guestMessage");
+
+        const name = nameInput ? nameInput.value.trim() : "";
+        const note = msgInput ? msgInput.value.trim() : "";
+
+        if (!name) {
+          showFormError("Please enter your name or family name.");
+          if (nameInput) nameInput.focus();
+          return;
+        }
+
+        const weddingCount = state.isAttending ? state.counts.wedding : 0;
+        const receptionCount = state.isAttending ? state.counts.reception : 0;
+
+        if (state.isAttending && weddingCount === 0 && receptionCount === 0) {
+          showFormError("Please select at least 1 guest for the Wedding or Reception, or tap Unable to Attend.");
+          return;
+        }
+
+        const cfg = SIDE_CONFIG[state.activeSide];
+        const coord = getActiveCoordinator();
+        const phoneDigits = String(coord.whatsappNumber || "").replace(/\D/g, "");
+
+        const lines = [
+          "Wedding RSVP — " + cfg.shortPair + " (" + cfg.label + ")",
+          "Guest: " + name,
+          "Status: " + (state.isAttending ? "Joyfully Attending" : "Unable to Attend"),
+        ];
+
+        if (state.isAttending) {
+          lines.push("Wedding & Lunch (11 Feb): " + weddingCount + (weddingCount === 1 ? " guest" : " guests"));
+          lines.push("Reception & Lunch (12 Feb): " + receptionCount + (receptionCount === 1 ? " guest" : " guests"));
+        }
+        if (note) lines.push("Note: " + note);
+
+        const messageText = lines.join("\n");
+        const waUrl = "https://wa.me/" + phoneDigits + "?text=" + encodeURIComponent(messageText);
+
+        state.lastRsvpText = messageText;
+        state.lastRsvpUrl = waUrl;
+
+        window.open(waUrl, "_blank", "noopener,noreferrer");
+
+        const formEl = document.getElementById("rsvpForm");
+        const confirmEl = document.getElementById("rsvpConfirmation");
+        const summaryEl = document.getElementById("confirmSummary");
+        const reopenBtn = document.getElementById("reopenWaBtn");
+
+        if (formEl) formEl.style.display = "none";
+        if (confirmEl) confirmEl.classList.add("is-visible");
+        if (summaryEl) summaryEl.textContent = messageText;
+        if (reopenBtn) reopenBtn.href = waUrl;
+
+        showToast("Opening WhatsApp to send your RSVP...");
+      }
+
+      /* =====================================================================
+         11. EVENT LISTENERS & INITIALIZATION
+         ===================================================================== */
+      function openHostModal() {
+        applyFamilySide(state.activeSide, false);
+        openModalById("hostModal");
+      }
+
+      function bindUIEvents() {
+        const openBtn = document.getElementById("openInvitationBtn");
+        if (openBtn) openBtn.addEventListener("click", openInvitation);
+
+        const musicBtn = document.getElementById("musicToggleBtn");
+        if (musicBtn) musicBtn.addEventListener("click", function () { musicEngine.toggle(); });
+
+        const monogramTrigger = document.getElementById("monogramTrigger");
+        if (monogramTrigger) {
+          let tapCount = 0;
+          let tapResetTimer = null;
+          monogramTrigger.addEventListener("click", function () {
+            tapCount += 1;
+            if (tapResetTimer) clearTimeout(tapResetTimer);
+            if (tapCount >= 3) {
+              tapCount = 0;
+              openHostModal();
+            } else {
+              tapResetTimer = setTimeout(function () { tapCount = 0; }, 900);
+            }
+          });
+        }
+
+        const hostBtn = document.getElementById("openHostModalBtn");
+        if (hostBtn) hostBtn.addEventListener("click", openHostModal);
+
+        document.querySelectorAll("[data-calendar-event]").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            openCalendarModal(btn.getAttribute("data-calendar-event"));
+          });
+        });
+
+        document.querySelectorAll("[data-copy-address]").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            const addr = btn.getAttribute("data-copy-address") || "";
+            if (addr) {
+              copyTextSafely(addr);
+              showToast("Venue address copied!");
+            }
+          });
+        });
+
+        const icsBtn = document.getElementById("downloadIcsBtn");
+        if (icsBtn) icsBtn.addEventListener("click", downloadSelectedIcs);
+
+        document.querySelectorAll("[data-close-modal]").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            closeModalById(btn.getAttribute("data-close-modal"));
+          });
+        });
+
+        document.querySelectorAll(".modal-backdrop").forEach(function (backdrop) {
+          backdrop.addEventListener("click", function (e) {
+            if (e.target === backdrop) closeModalById(backdrop.id);
+          });
+        });
+
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape") {
+            document.querySelectorAll(".modal-backdrop.is-open").forEach(function (m) {
+              closeModalById(m.id);
+            });
+          }
+        });
+
+        const previewGroomBtn = document.getElementById("previewGroomBtn");
+        const previewBrideBtn = document.getElementById("previewBrideBtn");
+        const copyGroomBtn = document.getElementById("copyGroomUrlBtn");
+        const copyBrideBtn = document.getElementById("copyBrideUrlBtn");
+        const waGroomBtn = document.getElementById("waGroomBtn");
+        const waBrideBtn = document.getElementById("waBrideBtn");
+
+        if (previewGroomBtn) {
+          previewGroomBtn.addEventListener("click", function () {
+            applyFamilySide("groom", true);
+            closeModalById("hostModal");
+            showToast("Previewing Groom Side invitation.");
+          });
+        }
+        if (previewBrideBtn) {
+          previewBrideBtn.addEventListener("click", function () {
+            applyFamilySide("bride", true);
+            closeModalById("hostModal");
+            showToast("Previewing Bride Side invitation.");
+          });
+        }
+        if (copyGroomBtn) {
+          copyGroomBtn.addEventListener("click", function () {
+            copyTextSafely(buildShareUrl("groom"));
+            showToast("Groom side link copied!");
+          });
+        }
+        if (copyBrideBtn) {
+          copyBrideBtn.addEventListener("click", function () {
+            copyTextSafely(buildShareUrl("bride"));
+            showToast("Bride side link copied!");
+          });
+        }
+        if (waGroomBtn) {
+          waGroomBtn.addEventListener("click", function () {
+            window.open("https://wa.me/?text=" + encodeURIComponent(buildWhatsAppInviteMessage("groom")), "_blank", "noopener,noreferrer");
+          });
+        }
+        if (waBrideBtn) {
+          waBrideBtn.addEventListener("click", function () {
+            window.open("https://wa.me/?text=" + encodeURIComponent(buildWhatsAppInviteMessage("bride")), "_blank", "noopener,noreferrer");
+          });
+        }
+
+        const yesBtn = document.getElementById("attendYesBtn");
+        const noBtn = document.getElementById("attendNoBtn");
+        if (yesBtn) yesBtn.addEventListener("click", function () { setAttendanceMode(true); });
+        if (noBtn) noBtn.addEventListener("click", function () { setAttendanceMode(false); });
+
+        document.querySelectorAll("[data-step-event]").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            const evKey = btn.getAttribute("data-step-event");
+            const delta = parseInt(btn.getAttribute("data-step-delta"), 10) || 0;
+            adjustEventCount(evKey, delta);
+          });
+        });
+
+        const rsvpForm = document.getElementById("rsvpForm");
+        if (rsvpForm) rsvpForm.addEventListener("submit", handleRsvpSubmit);
+
+        const copyRsvpBtn = document.getElementById("copyRsvpMsgBtn");
+        if (copyRsvpBtn) {
+          copyRsvpBtn.addEventListener("click", function () {
+            if (state.lastRsvpText) {
+              copyTextSafely(state.lastRsvpText);
+              showToast("RSVP text copied!");
+            }
+          });
+        }
+
+        const editRsvpBtn = document.getElementById("editRsvpBtn");
+        if (editRsvpBtn) {
+          editRsvpBtn.addEventListener("click", function () {
+            const formEl = document.getElementById("rsvpForm");
+            const confirmEl = document.getElementById("rsvpConfirmation");
+            if (formEl) formEl.style.display = "block";
+            if (confirmEl) confirmEl.classList.remove("is-visible");
+            showFormError("");
+          });
+        }
+      }
+
+      function init() {
+        try {
+          if (shouldBypassCurtain()) {
+            hideCurtainImmediately();
+          }
+
+          const urlInfo = detectUrlParams();
+          state.isHostMode = urlInfo.host;
+          if (state.isHostMode) {
+            const hostBtn = document.getElementById("openHostModalBtn");
+            if (hostBtn) hostBtn.classList.add("is-visible");
+          }
+
+          applyWeddingLunchConfig();
+          applyFamilySide(urlInfo.side, false);
+          bindUIEvents();
+          setAttendanceMode(true);
+          updateCountdown();
+          setInterval(updateCountdown, 1000);
+          musicEngine.syncUI();
+          initPetalCanvas();
+          initScrollEffects();
+        } catch (err) {
+          document.body.classList.remove("curtain-locked");
+        }
+      }
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+</body>
+</html>
